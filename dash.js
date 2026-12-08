@@ -308,7 +308,7 @@ function renderPhotos() {
   $('#freeze').onclick = () => {
     const man = {};
     for (const it of ITEMS) { const p = T.photoFor(it); if (p) man[it.id] = { fichier: p.fichier, url: p.url, page: p.page, auteur: p.auteur, licence: p.licence, licence_url: p.licence_url, origine: p.origine || '' }; }
-    T.download(T.Q === 'QV' ? 'photos-villes.js' : 'photos.js', '/* Manifeste des photos figées — ' + new Date().toLocaleString('fr-BE') + ' — ' + Object.keys(man).length + ' photos */\nwindow.' + T.Q + '_PHOTOS = ' + JSON.stringify(man, null, 1).replace(/</g, '\\u003c') + ';\n', 'text/javascript');
+    T.download(({QV:'photos-villes.js',QM:'photos-monuments.js'})[T.Q] || 'photos.js', '/* Manifeste des photos figées — ' + new Date().toLocaleString('fr-BE') + ' — ' + Object.keys(man).length + ' photos */\nwindow.' + T.Q + '_PHOTOS = ' + JSON.stringify(man, null, 1).replace(/</g, '\\u003c') + ';\n', 'text/javascript');
   };
   $('#credits').onclick = () => {
     const rows = ['id;proposition;fichier;auteur;licence;page'];
@@ -398,7 +398,7 @@ function renderExport() {
   $('#exBackup').onclick = () => T.download('tour-du-monde_sauvegarde-projet_' + T.stamp() + '.json', JSON.stringify(backup(), null, 1));
   $('#exCsv').onclick = () => T.download('tour-du-monde_' + T.Q + '_toutes-reponses_' + T.stamp() + '.csv', wideCsv(), 'text/csv');
   $('#exDb').onclick = () => T.download('tour-du-monde_base-' + T.Q + '_v' + DB.meta.version_base + '.json', JSON.stringify(DB, null, 1));
-  $('#exDbCsv').onclick = async () => { const r = await fetch(T.Q === 'QV' ? 'base-villes.csv' : 'base-q1.csv'); T.download('tour-du-monde_base-' + T.Q + '_v' + DB.meta.version_base + '.csv', await r.text(), 'text/csv'); };
+  $('#exDbCsv').onclick = async () => { const r = await fetch(({QV:'base-villes.csv',QM:'base-monuments.csv'})[T.Q] || 'base-q1.csv'); T.download('tour-du-monde_base-' + T.Q + '_v' + DB.meta.version_base + '.csv', await r.text(), 'text/csv'); };
   $('#exQ2').onclick = () => T.download('tour-du-monde_preparation-Q2_' + T.stamp() + '.json', JSON.stringify(q2Seed(), null, 1));
   $('#cpSum').onclick = () => { navigator.clipboard.writeText($('#sumTxt').value).then(() => { $('#cpSum').textContent = 'Copié ✓'; }, () => { $('#sumTxt').select(); }); };
 }

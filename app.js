@@ -3,7 +3,10 @@
 'use strict';
 const T = window.TDM, DB = T.DB, ITEMS = DB.items, N = ITEMS.length;
 const $ = s => document.querySelector(s);
-const LIBRES = DB.meta.questionnaire === 'QV' ? [
+const LIBRES = DB.meta.questionnaire === 'QM' ? [
+  'Y a-t-il un monument ou un lieu célèbre que tu rêves de voir et qui n\'était pas dans les photos ?',
+  'Qu\'est-ce qui te donne le plus envie quand tu vois un monument : son histoire, son architecture, l\'ambiance autour ?',
+] : DB.meta.questionnaire === 'QV' ? [
   'Y a-t-il une ville que tu rêves de découvrir et qui n\'était pas dans les photos ?',
   'Qu\'est-ce qui te plaît le plus quand tu visites une grande ville ?',
   'Y a-t-il un type de ville ou d\'ambiance que tu préfères éviter ?',

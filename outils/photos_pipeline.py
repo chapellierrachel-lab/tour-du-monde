@@ -22,7 +22,8 @@ NCAND = 5
 # Jeu de données : 'q1' (découverte, par défaut) ou 'villes'
 SET = os.environ.get('JEU', 'q1')
 CONF = {'q1': dict(base='base-q1.json', cand='candidats.json', choix='choix.json', final='final.json', planches='planches', js='photos.js', var='Q1_PHOTOS'),
-        'villes': dict(base='base-villes.json', cand='candidats-villes.json', choix='choix-villes.json', final='final-villes.json', planches='planches-villes', js='photos-villes.js', var='QV_PHOTOS')}[SET]
+        'villes': dict(base='base-villes.json', cand='candidats-villes.json', choix='choix-villes.json', final='final-villes.json', planches='planches-villes', js='photos-villes.js', var='QV_PHOTOS'),
+        'monuments': dict(base='base-monuments.json', cand='candidats-monuments.json', choix='choix-monuments.json', final='final-monuments.json', planches='planches-monuments', js='photos-monuments.js', var='QM_PHOTOS')}[SET]
 
 
 def get(url, params=None, tries=6, **kw):

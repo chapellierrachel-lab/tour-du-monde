@@ -1,0 +1,159 @@
+# Questionnaire 3 — le monument phare de chaque grande ville (même ordre que les villes V-0001…V-0158)
+IT | Trevi Fountain | Trevi Fountain | Fontaine de Trevi | Latium | Rome | 41.90 | 12.49 | MONU | ARCH,RELI |  |  | 
+IT | Florence Cathedral | Florence Cathedral dome | Cathédrale Santa Maria del Fiore | Toscane | Florence | 43.77 | 11.25 | MONU | MUSE |  |  | 
+IT | Santa Maria della Salute | Grand Canal Venice Santa Maria della Salute | Grand Canal et Santa Maria della Salute | Vénétie | Venise | 45.44 | 12.33 | MONU | BATE |  |  | 
+IT | Milan Cathedral | Milan Cathedral facade Piazza del Duomo | Duomo de Milan | Lombardie | Milan | 45.46 | 9.19 | MONU |  |  |  | 
+IT | Castel dell'Ovo | Castel dell'Ovo Naples | Castel dell'Ovo et baie de Naples | Campanie | Naples | 40.85 | 14.27 | MONU | GAST |  |  | 
+IT | Two Towers, Bologna | Two Towers Bologna Asinelli | Les deux tours de Bologne | Émilie-Romagne | Bologne | 44.49 | 11.34 | MONU | GAST |  |  | 
+IT | Palermo Cathedral | Palermo Cathedral | Cathédrale de Palerme | Sicile | Palerme | 38.12 | 13.36 | MONU |  |  |  | 
+IT | Mole Antonelliana | Mole Antonelliana Turin | Mole Antonelliana | Piémont | Turin | 45.07 | 7.69 | MONU | AUTO |  |  | 
+IT | Verona Arena | Verona Arena | Arènes de Vérone | Vénétie | Vérone | 45.44 | 10.99 | MONU |  |  |  | 
+AT | St. Stephen's Cathedral, Vienna | St. Stephen's Cathedral Vienna | Cathédrale Saint-Étienne | - | Vienne | 48.21 | 16.37 | MONU | PALA |  |  | 
+AT | Hohensalzburg Fortress | Hohensalzburg Fortress Salzburg | Forteresse de Hohensalzburg | Salzbourg | Salzbourg | 47.80 | 13.04 | MONU |  |  |  | 
+CZ | Charles Bridge | Charles Bridge Prague | Pont Charles | Bohême | Prague | 50.09 | 14.42 | MONU |  |  |  | 
+HU | Hungarian Parliament Building | Hungarian Parliament Building | Parlement hongrois | - | Budapest | 47.50 | 19.04 | MONU | THER |  |  | 
+CH | Grossmünster | Grossmünster Zurich | Grossmünster | Zurich | Zurich | 47.37 | 8.54 | MONU | EAU |  |  | 
+CH | Chapel Bridge | Chapel Bridge Lucerne | Pont de la Chapelle | Lucerne | Lucerne | 47.05 | 8.31 | MONU | EAU |  |  | 
+CH | Jet d'Eau | Jet d'Eau Geneva | Jet d'eau de Genève | Genève | Genève | 46.20 | 6.15 | MONU | EAU |  |  | 
+MC | Monte Carlo Casino | Monte Carlo Casino | Casino de Monte-Carlo | - | Monaco | 43.74 | 7.42 | MONU | AUTO |  |  | 
+GR | Parthenon | Parthenon Acropolis Athens | Parthénon et Acropole | Attique | Athènes | 37.98 | 23.73 | MONU | ARCH |  |  | 
+GR | White Tower of Thessaloniki | White Tower Thessaloniki | Tour Blanche | Macédoine | Thessalonique | 40.63 | 22.95 | MONU |  |  |  | 
+HR | Diocletian's Palace | Diocletian's Palace Split Peristyle | Palais de Dioclétien | Dalmatie | Split | 43.51 | 16.44 | MONU | PLAG |  |  | 
+HR | St. Mark's Church, Zagreb | St. Mark's Church Zagreb | Église Saint-Marc | - | Zagreb | 45.81 | 15.98 | MONU |  |  |  | 
+SI | Triple Bridge | Triple Bridge Ljubljana Franciscan Church | Triple pont et église franciscaine | - | Ljubljana | 46.05 | 14.51 | MONU |  |  |  | 
+ME | Kotor | Kotor old town bay | Vieille ville et baie de Kotor | - | Kotor | 42.42 | 18.77 | MONU |  |  |  | 
+BA | Sebilj in Sarajevo | Sebilj Sarajevo | Fontaine Sebilj (Baščaršija) | - | Sarajevo | 43.86 | 18.41 | MONU |  |  |  | 
+RS | Church of Saint Sava | Church of Saint Sava Belgrade | Temple de Saint-Sava | - | Belgrade | 44.82 | 20.46 | MONU |  |  |  | 
+RO | Palace of the Parliament | Palace of the Parliament Bucharest | Palais du Parlement | - | Bucarest | 44.43 | 26.10 | MONU |  |  |  | 
+RO | Black Church | Black Church Brasov | Église Noire et place du Conseil | Transylvanie | Brașov | 45.64 | 25.59 | MONU |  |  |  | 
+BG | Alexander Nevsky Cathedral, Sofia | Alexander Nevsky Cathedral Sofia | Cathédrale Alexandre-Nevski | - | Sofia | 42.70 | 23.32 | MONU | RELI |  |  | 
+SK | Bratislava Castle | Bratislava Castle | Château de Bratislava | - | Bratislava | 48.14 | 17.11 | MONU |  |  |  | 
+MT | St. John's Co-Cathedral | St. John's Co-Cathedral Valletta | Co-cathédrale Saint-Jean | - | La Valette | 35.90 | 14.51 | MONU |  |  |  | 
+NO | Oslo Opera House | Oslo Opera House | Opéra d'Oslo | - | Oslo | 59.91 | 10.75 | MONU |  |  |  | 
+NO | Bryggen | Bryggen Bergen | Bryggen | Vestland | Bergen | 60.39 | 5.32 | MONU | EAU |  |  | 
+SE | Stortorget | Stortorget Stockholm | Stortorget (Gamla stan) | - | Stockholm | 59.33 | 18.07 | MONU | EAU |  |  | 
+IS | Hallgrímskirkja | Hallgrímskirkja | Hallgrímskirkja | - | Reykjavik | 64.15 | -21.94 | MONU |  |  |  | 
+TR | Hagia Sophia | Hagia Sophia | Sainte-Sophie | - | Istanbul | 41.01 | 28.97 | MONU | RELI,MARC |  |  | 
+TR | Kaleiçi | Kaleiçi Antalya harbour | Vieux port de Kaleiçi | Antalya | Antalya | 36.88 | 30.70 | MONU | PLAG |  |  | 
+GE | Narikala | Narikala Tbilisi | Forteresse de Narikala | - | Tbilissi | 41.69 | 44.80 | MONU |  |  |  | 
+AM | Yerevan Cascade | Yerevan Cascade | Cascade d'Erevan | - | Erevan | 40.18 | 44.51 | MONU |  |  |  | 
+RU | Saint Basil's Cathedral | Saint Basil's Cathedral | Cathédrale Saint-Basile | - | Moscou | 55.75 | 37.62 | MONU |  |  |  | 
+RU | Winter Palace | Winter Palace Saint Petersburg | Palais d'Hiver (Ermitage) | - | Saint-Pétersbourg | 59.94 | 30.31 | MONU | PALA |  |  | 
+PT | Portas da Cidade | Portas da Cidade Ponta Delgada | Portes de la ville | Açores | Ponta Delgada | 37.74 | -25.67 | MONU |  |  |  | 
+AE | Burj Khalifa | Burj Khalifa | Burj Khalifa | Dubaï | Dubaï | 25.20 | 55.27 | MONU |  |  |  | 
+AE | Sheikh Zayed Grand Mosque | Sheikh Zayed Grand Mosque | Grande Mosquée Cheikh Zayed | Abou Dabi | Abou Dabi | 24.47 | 54.37 | MONU |  |  |  | 
+QA | Museum of Islamic Art, Doha | Museum of Islamic Art Doha | Musée d'art islamique | - | Doha | 25.29 | 51.53 | MONU |  |  |  | 
+OM | Sultan Qaboos Grand Mosque | Sultan Qaboos Grand Mosque | Grande Mosquée du Sultan Qaboos | - | Mascate | 23.61 | 58.59 | MONU |  |  |  | 
+JO | Amman Citadel | Temple of Hercules Amman Citadel | Citadelle d'Amman (temple d'Hercule) | - | Amman | 31.95 | 35.93 | MONU | ARCH |  |  | 
+SA | Al-Balad, Jeddah | Al-Balad Jeddah historic houses | Maisons historiques d'Al-Balad | La Mecque | Djeddah | 21.49 | 39.19 | MONU |  |  |  | 
+SA | Kingdom Centre | Kingdom Centre Riyadh | Kingdom Centre | Riyad | Riyad | 24.71 | 46.68 | MONU |  |  |  | 
+EG | Giza pyramid complex | Giza pyramids | Pyramides de Gizeh | - | Le Caire | 30.04 | 31.24 | MONU |  |  |  | 
+EG | Mosque-Madrasa of Sultan Hassan | Sultan Hassan Mosque Cairo | Mosquée du sultan Hassan | - | Le Caire | 30.05 | 31.26 | MONU | RELI |  |  | 
+EG | Citadel of Qaitbay | Citadel of Qaitbay Alexandria | Citadelle de Qaitbay | - | Alexandrie | 31.20 | 29.92 | MONU |  |  |  | 
+EG | Philae | Philae temple | Temple de Philae | Assouan | Assouan | 24.09 | 32.90 | MONU | BATE |  |  | 
+MA | Jemaa el-Fnaa | Jemaa el-Fnaa | Place Jemaa el-Fna | Marrakech-Safi | Marrakech | 31.63 | -7.99 | MONU | MARC |  |  | 
+MA | Bab Bou Jeloud | Bab Boujloud Fes | Porte Bab Boujloud | Fès-Meknès | Fès | 34.06 | -4.97 | MONU | ARTI |  |  | 
+MA | Hassan II Mosque | Hassan II Mosque | Mosquée Hassan-II | Casablanca-Settat | Casablanca | 33.59 | -7.62 | MONU |  |  |  | 
+MA | Kasbah of Tangier | Tangier Kasbah | Kasbah de Tanger | Tanger-Tétouan | Tanger | 35.78 | -5.81 | MONU |  |  |  | 
+TN | Al-Zaytuna Mosque | Zitouna Mosque Tunis | Mosquée Zitouna | - | Tunis | 36.80 | 10.17 | MONU |  |  |  | 
+ZA | Table Mountain | Table Mountain Cape Town | Montagne de la Table | Cap-Occidental | Le Cap | -33.92 | 18.42 | MONU | MONT |  |  | 
+ZA | Nelson Mandela Bridge | Nelson Mandela Bridge Johannesburg | Pont Nelson-Mandela | Gauteng | Johannesburg | -26.20 | 28.05 | MONU |  |  |  | 
+KE | Kenyatta International Convention Centre | Kenyatta International Convention Centre Nairobi | Centre de conférences Kenyatta | - | Nairobi | -1.29 | 36.82 | MONU |  |  |  | 
+SN | African Renaissance Monument | African Renaissance Monument | Monument de la Renaissance africaine | - | Dakar | 14.69 | -17.45 | MONU |  |  |  | 
+RE | Saint-Denis, Réunion | Saint-Denis Reunion cathedral | Cathédrale de Saint-Denis | La Réunion | Saint-Denis | -20.88 | 55.45 | MONU |  |  |  | 
+MU | Caudan Waterfront | Caudan Waterfront Port Louis | Caudan Waterfront | - | Port-Louis | -20.16 | 57.50 | MONU |  |  |  | 
+CN | Forbidden City | Forbidden City | Cité interdite | Pékin | Pékin | 39.90 | 116.40 | MONU | PALA |  |  | 
+CN | The Bund | The Bund Shanghai | Le Bund et Pudong | Shanghai | Shanghai | 31.23 | 121.47 | MONU |  |  |  | 
+CN | Victoria Harbour | Victoria Harbour Hong Kong skyline | Baie Victoria | Hong Kong | Hong Kong | 22.28 | 114.16 | MONU |  |  |  | 
+CN | Hongyadong | Hongyadong Chongqing | Hongyadong | Chongqing | Chongqing | 29.56 | 106.55 | MONU |  |  |  | 
+CN | Bell Tower of Xi'an | Bell Tower Xi'an | Tour de la Cloche | Shaanxi | Xi'an | 34.26 | 108.94 | MONU | ARCH |  |  | 
+CN | Wenshu Monastery | Wenshu Monastery Chengdu | Monastère Wenshu | Sichuan | Chengdu | 30.66 | 104.07 | MONU | GAST |  |  | 
+CN | Leifeng Pagoda | Leifeng Pagoda West Lake | Pagode Leifeng et lac de l'Ouest | Zhejiang | Hangzhou | 30.25 | 120.15 | MONU | EAU |  |  | 
+CN | Ping An Finance Center | Ping An Finance Centre Shenzhen | Ping An Finance Centre | Guangdong | Shenzhen | 22.54 | 114.06 | MONU |  |  |  | 
+CN | Ruins of Saint Paul's | Ruins of St. Paul's Macau | Ruines de Saint-Paul | Macao | Macao | 22.20 | 113.54 | MONU |  |  |  | 
+CN | Humble Administrator's Garden | Humble Administrator's Garden | Jardin de l'Humble Administrateur | Jiangsu | Suzhou | 31.30 | 120.62 | MONU |  |  |  | 
+JP | Shibuya Crossing | Shibuya Crossing | Carrefour de Shibuya | Kantō | Tokyo | 35.68 | 139.69 | MONU |  |  |  | 
+JP | Fushimi Inari-taisha | Fushimi Inari torii | Torii de Fushimi Inari | Kansai | Kyoto | 35.01 | 135.77 | MONU | RELI |  |  | 
+JP | Dōtonbori | Dotonbori Osaka | Dōtonbori | Kansai | Osaka | 34.69 | 135.50 | MONU | GAST |  |  | 
+JP | Hiroshima Peace Memorial | Hiroshima Peace Memorial Genbaku Dome | Dôme de Genbaku | Chūgoku | Hiroshima | 34.39 | 132.46 | MONU | MUSE |  |  | 
+JP | Kenroku-en | Kenroku-en Kanazawa | Jardin Kenroku-en | Chūbu | Kanazawa | 36.57 | 136.66 | MONU | ARTI |  |  | 
+JP | Sapporo Clock Tower | Sapporo Clock Tower | Tour de l'horloge de Sapporo | Hokkaidō | Sapporo | 43.06 | 141.35 | MONU |  |  |  | 
+KR | Gyeongbokgung | Gyeongbokgung | Palais Gyeongbokgung | - | Séoul | 37.57 | 126.98 | MONU |  |  |  | 
+KR | Gamcheon Culture Village | Gamcheon Culture Village | Village culturel de Gamcheon | - | Busan | 35.18 | 129.08 | MONU | PLAG |  |  | 
+TW | Taipei 101 | Taipei 101 | Taipei 101 | - | Taipei | 25.03 | 121.57 | MONU |  |  |  | 
+TH | Grand Palace | Wat Phra Kaew Grand Palace | Grand Palais (Wat Phra Kaew) | - | Bangkok | 13.75 | 100.50 | MONU | RELI |  |  | 
+TH | Wat Phra That Doi Suthep | Wat Phra That Doi Suthep | Wat Phra That Doi Suthep | Chiang Mai | Chiang Mai | 18.79 | 98.99 | MONU | RELI |  |  | 
+VN | Temple of Literature, Hanoi | Temple of Literature Hanoi | Temple de la Littérature | - | Hanoï | 21.03 | 105.85 | MONU | GAST |  |  | 
+VN | Notre-Dame Cathedral Basilica of Saigon | Notre-Dame Cathedral Saigon | Cathédrale Notre-Dame de Saïgon | - | Hô Chi Minh-Ville | 10.78 | 106.70 | MONU |  |  |  | 
+VN | Japanese Covered Bridge | Japanese Covered Bridge Hoi An | Pont couvert japonais | Quảng Nam | Hội An | 15.88 | 108.33 | MONU | ARTI |  |  | 
+LA | Wat Xieng Thong | Wat Xieng Thong | Wat Xieng Thong | Luang Prabang | Luang Prabang | 19.89 | 102.14 | MONU | RELI |  |  | 
+KH | Royal Palace, Phnom Penh | Royal Palace Phnom Penh | Palais royal de Phnom Penh | - | Phnom Penh | 11.56 | 104.93 | MONU |  |  |  | 
+MY | Petronas Towers | Petronas Towers | Tours Petronas | - | Kuala Lumpur | 3.15 | 101.70 | MONU |  |  |  | 
+MY | Christ Church, Malacca | Christ Church Malacca | Église rouge (place hollandaise) | Malacca | Malacca | 2.20 | 102.25 | MONU |  |  |  | 
+SG | Marina Bay Sands | Marina Bay Sands | Marina Bay Sands | - | Singapour | 1.29 | 103.85 | MONU |  |  |  | 
+ID | Kraton Ngayogyakarta Hadiningrat | Kraton Yogyakarta | Kraton de Yogyakarta | Java | Yogyakarta | -7.80 | 110.36 | MONU | ARTI |  |  | 
+ID | National Monument (Indonesia) | Monas Jakarta National Monument | Monument national (Monas) | Java | Jakarta | -6.20 | 106.85 | MONU |  |  |  | 
+PH | Manila Cathedral | Manila Cathedral | Cathédrale de Manille | - | Manille | 14.59 | 120.98 | MONU |  |  |  | 
+IN | Lotus Temple | Lotus Temple Delhi | Temple du Lotus | - | Delhi | 28.61 | 77.21 | MONU |  |  |  | 
+IN | Jama Masjid, Delhi | Jama Masjid Delhi | Jama Masjid | - | Delhi | 28.65 | 77.23 | MONU | MARC |  |  | 
+IN | Chhatrapati Shivaji Terminus | Chhatrapati Shivaji Terminus | Gare Chhatrapati-Shivaji | Maharashtra | Bombay | 19.08 | 72.88 | MONU |  |  |  | 
+IN | Hawa Mahal | Hawa Mahal | Palais des Vents (Hawa Mahal) | Rajasthan | Jaipur | 26.91 | 75.79 | MONU | PALA |  |  | 
+IN | City Palace, Udaipur | City Palace Udaipur Lake Pichola | City Palace sur le lac Pichola | Rajasthan | Udaipur | 24.58 | 73.68 | MONU | PALA,EAU |  |  | 
+IN | Howrah Bridge | Howrah Bridge | Pont Howrah | Bengale-Occidental | Calcutta | 22.57 | 88.36 | MONU |  |  |  | 
+LK | Jami Ul-Alfar Mosque | Jami Ul-Alfar Mosque Colombo | Mosquée rouge Jami Ul-Alfar | - | Colombo | 6.93 | 79.85 | MONU |  |  |  | 
+NP | Boudhanath | Boudhanath stupa | Stupa de Boudhanath | - | Katmandou | 27.70 | 85.31 | MONU | RELI |  |  | 
+MN | Gandantegchinlen Monastery | Gandan Monastery Ulaanbaatar | Monastère de Gandan | - | Oulan-Bator | 47.92 | 106.92 | MONU |  |  |  | 
+UZ | Registan | Registan Samarkand | Place du Registan | Samarcande | Samarcande | 39.65 | 66.96 | MONU | ARCH |  |  | 
+UZ | Kalyan Minaret | Po-i-Kalyan Bukhara | Minaret Kalon | Boukhara | Boukhara | 39.77 | 64.42 | MONU | ARCH |  |  | 
+UZ | Khast Imam Complex | Khast Imam Tashkent | Complexe Hazrati Imam | - | Tachkent | 41.30 | 69.24 | MONU |  |  |  | 
+KZ | Ascension Cathedral, Almaty | Ascension Cathedral Almaty | Cathédrale de l'Ascension | - | Almaty | 43.24 | 76.89 | MONU | MONT |  |  | 
+KZ | Bayterek | Bayterek tower Astana | Tour Baïterek | - | Astana | 51.17 | 71.45 | MONU |  |  |  | 
+US | Statue of Liberty | Statue of Liberty | Statue de la Liberté | New York | New York | 40.71 | -74.01 | MONU |  |  |  | 
+US | Las Vegas Strip | Las Vegas Strip night | Le Strip de Las Vegas | Nevada | Las Vegas | 36.17 | -115.14 | MONU | SPEC |  |  | 
+US | Willis Tower | Chicago River skyline Willis Tower | Willis Tower et rivière de Chicago | Illinois | Chicago | 41.88 | -87.63 | MONU |  |  |  | 
+US | Washington Monument | Washington Monument National Mall | Washington Monument | District de Columbia | Washington | 38.90 | -77.04 | MONU | MUSE |  |  | 
+US | Massachusetts State House | Massachusetts State House | Massachusetts State House | Massachusetts | Boston | 42.36 | -71.06 | MONU |  |  |  | 
+US | Independence Hall | Independence Hall Philadelphia | Independence Hall | Pennsylvanie | Philadelphie | 39.95 | -75.17 | MONU |  |  |  | 
+US | Ocean Drive | Ocean Drive Miami Beach art deco | Façades Art déco d'Ocean Drive | Floride | Miami | 25.76 | -80.19 | MONU | PLAG |  |  | 
+US | Cinderella Castle | Cinderella Castle Magic Kingdom | Château de Cendrillon | Floride | Orlando | 28.54 | -81.38 | MONU | PARC |  |  | 
+US | St. Louis Cathedral, New Orleans | St. Louis Cathedral New Orleans | Cathédrale Saint-Louis | Louisiane | La Nouvelle-Orléans | 29.95 | -90.07 | MONU | SPEC |  |  | 
+US | Texas State Capitol | Texas State Capitol | Capitole du Texas | Texas | Austin | 30.27 | -97.74 | MONU | GAST |  |  | 
+US | San Antonio River Walk | San Antonio River Walk | River Walk | Texas | San Antonio | 29.42 | -98.49 | MONU |  |  |  | 
+US | Reunion Tower | Reunion Tower Dallas | Reunion Tower | Texas | Dallas | 32.78 | -96.80 | MONU |  |  |  | 
+US | Space Center Houston | Space Center Houston | Centre spatial de Houston | Texas | Houston | 29.76 | -95.37 | MONU |  |  |  | 
+US | Lower Broadway (Nashville) | Broadway Nashville neon | Honky-tonks de Broadway | Tennessee | Nashville | 36.16 | -86.78 | MONU | SPEC |  |  | 
+US | Beale Street | Beale Street Memphis | Beale Street | Tennessee | Memphis | 35.15 | -90.05 | MONU | SPEC |  |  | 
+US | Renaissance Center | Renaissance Center Detroit | Renaissance Center | Michigan | Détroit | 42.33 | -83.05 | MONU | AUTO |  |  | 
+US | Pike Place Market | Pike Place Market | Marché de Pike Place | Washington | Seattle | 47.61 | -122.33 | MONU |  |  |  | 
+US | Red Rocks Amphitheatre | Red Rocks Amphitheatre | Amphithéâtre de Red Rocks | Colorado | Denver | 39.74 | -104.99 | MONU | MONT |  |  | 
+US | Palace of the Governors | Palace of the Governors Santa Fe | Palais des Gouverneurs | Nouveau-Mexique | Santa Fe | 35.69 | -105.94 | MONU | ARTI |  |  | 
+US | Diamond Head | Waikiki Diamond Head | Waikiki et Diamond Head | Hawaï | Honolulu | 21.31 | -157.86 | MONU | PLAG |  |  | 
+CA | Notre-Dame Basilica (Montreal) | Notre-Dame Basilica Montreal | Basilique Notre-Dame de Montréal | Québec | Montréal | 45.50 | -73.57 | MONU |  |  |  | 
+CA | Château Frontenac | Chateau Frontenac | Château Frontenac | Québec | Québec | 46.81 | -71.21 | MONU |  |  |  | 
+CA | CN Tower | CN Tower | Tour CN | Ontario | Toronto | 43.65 | -79.38 | MONU |  |  |  | 
+CA | Canada Place | Canada Place Vancouver | Canada Place | Colombie-Britannique | Vancouver | 49.28 | -123.12 | MONU | MONT |  |  | 
+CA | Parliament Hill | Parliament Hill Ottawa | Colline du Parlement | Ontario | Ottawa | 45.42 | -75.70 | MONU |  |  |  | 
+MX | Mexico City Metropolitan Cathedral | Mexico City Metropolitan Cathedral | Cathédrale de Mexico (Zócalo) | - | Mexico | 19.43 | -99.13 | MONU | MUSE |  |  | 
+MX | Church of Santo Domingo de Guzmán (Oaxaca) | Santo Domingo de Guzman Oaxaca | Église Santo Domingo | Oaxaca | Oaxaca | 17.06 | -96.73 | MONU | GAST |  |  | 
+MX | Parroquia de San Miguel Arcángel | Parroquia San Miguel de Allende | Paroisse San Miguel Arcángel | Guanajuato | San Miguel de Allende | 20.91 | -100.74 | MONU |  |  |  | 
+MX | Mérida Cathedral, Yucatán | Merida Cathedral Yucatan | Cathédrale de Mérida | Yucatán | Mérida | 20.97 | -89.62 | MONU |  |  |  | 
+MX | Cancún | Cancun beach hotel zone | Plages de la zone hôtelière | Quintana Roo | Cancún | 21.16 | -86.85 | MONU | PLAG |  |  | 
+CU | El Capitolio | El Capitolio Havana | Capitole de La Havane | - | La Havane | 23.13 | -82.38 | MONU | AUTO |  |  | 
+PA | Miraflores Locks | Miraflores Locks Panama Canal | Écluses de Miraflores (canal de Panama) | - | Panama | 8.98 | -79.52 | MONU |  |  |  | 
+GT | Santa Catalina Arch | Santa Catalina Arch Antigua Guatemala | Arc de Santa Catalina | Sacatepéquez | Antigua | 14.56 | -90.73 | MONU | VOLC |  |  | 
+CR | National Theatre of Costa Rica | National Theatre Costa Rica | Théâtre national | - | San José | 9.93 | -84.08 | MONU |  |  |  | 
+BR | Christ the Redeemer (statue) | Christ the Redeemer statue | Christ Rédempteur | Rio de Janeiro | Rio de Janeiro | -22.91 | -43.17 | MONU | PLAG |  |  | 
+BR | São Paulo Cathedral | Sao Paulo Cathedral | Cathédrale da Sé | São Paulo | São Paulo | -23.55 | -46.63 | MONU |  |  |  | 
+BR | Pelourinho | Pelourinho Salvador | Pelourinho | Bahia | Salvador | -12.97 | -38.51 | MONU | FEST |  |  | 
+AR | Obelisco de Buenos Aires | Obelisco Buenos Aires | Obélisque de Buenos Aires | - | Buenos Aires | -34.60 | -58.38 | MONU | SPEC |  |  | 
+AR | Caminito | Caminito La Boca | Caminito | - | Buenos Aires | -34.64 | -58.36 | MONU | ARTI |  |  | 
+CL | La Moneda Palace | Palacio de La Moneda | Palais de La Moneda | - | Santiago | -33.45 | -70.67 | MONU | MONT |  |  | 
+CL | Valparaíso | Valparaiso colorful houses ascensor | Maisons colorées et ascenseurs | Valparaíso | Valparaíso | -33.05 | -71.62 | MONU |  |  |  | 
+PE | Cathedral Basilica of Lima | Lima Cathedral Plaza Mayor | Cathédrale de Lima (Plaza Mayor) | - | Lima | -12.05 | -77.04 | MONU | GAST |  |  | 
+PE | Cusco Cathedral | Cusco Cathedral Plaza de Armas | Cathédrale et Plaza de Armas | Cusco | Cuzco | -13.52 | -71.97 | MONU | ARCH |  |  | 
+BO | Mi Teleférico | Mi Teleferico La Paz | Téléphérique Mi Teleférico | La Paz | La Paz | -16.50 | -68.15 | MONU | MONT |  |  | 
+CO | Monserrate | Monserrate Bogota | Sanctuaire de Monserrate | - | Bogota | 4.71 | -74.07 | MONU |  |  |  | 
+CO | Plaza Botero | Plaza Botero Medellin | Place Botero | Antioquia | Medellín | 6.24 | -75.58 | MONU |  |  |  | 
+CO | Puerta del Reloj (Cartagena) | Torre del Reloj Cartagena | Tour de l'Horloge | Bolívar | Carthagène | 10.42 | -75.55 | MONU |  |  |  | 
+EC | Basílica del Voto Nacional | Basilica del Voto Nacional Quito | Basilique du Vœu national | Pichincha | Quito | -0.22 | -78.51 | MONU | RELI |  |  | 
+UY | Palacio Salvo | Palacio Salvo Montevideo | Palacio Salvo | - | Montevideo | -34.90 | -56.16 | MONU |  |  |  | 

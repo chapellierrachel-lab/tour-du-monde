@@ -19,13 +19,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons — Quality image"
 },
 "V-0002": {
-"fichier": "Florence Duomo from Michelangelo hill.jpg",
+"fichier": "Firenze - Piazzale Michelangelo, Firenze, Italy - April 6, 2015 02.jpg",
 "url": "photos/V-0002.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg",
-"auteur": "Petar Milošević",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-"origine": "Wikimedia Commons — Featured picture"
+"page": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+"auteur": "Giorgio Galeotti",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0",
+"origine": "Wikimedia Commons"
 },
 "V-0077": {
 "fichier": "Hiroshima Peace Memorial (Genbaku Dome), 20240817 1050 4231.jpg",
@@ -136,21 +136,21 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0003": {
-"fichier": "Canal Grande Chiesa della Salute e Dogana dal ponte dell Accademia.jpg",
+"fichier": "Palazzo Cavalli.jpg",
 "url": "photos/V-0003.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Canal_Grande_Chiesa_della_Salute_e_Dogana_dal_ponte_dell_Accademia.jpg",
-"auteur": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in ",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-"origine": "Wikimedia Commons — Featured picture"
+"page": "https://commons.wikimedia.org/wiki/File:Palazzo_Cavalli.jpg",
+"auteur": "Didier Descouens",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"origine": "Wikimedia Commons — Quality image"
 },
 "V-0075": {
-"fichier": "KyotoFushimiInariLarge.jpg",
+"fichier": "Yasaka-dori early morning with street lanterns and the Tower of Yasaka (Hokan-ji Temple), Kyoto, Japan.jpg",
 "url": "photos/V-0075.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
-"auteur": "Paul Vlaar",
-"licence": "CC BY-SA 3.0",
-"licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_(Hokan-ji_Temple),_Kyoto,_Japan.jpg",
+"auteur": "Basile Morin",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
 "origine": "Wikimedia Commons — Featured picture"
 },
 "V-0014": {
@@ -217,12 +217,12 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0031": {
-"fichier": "Oslo Opera house (2015)(2).jpg",
+"fichier": "14-09-02-oslo-RalfR-369.jpg",
 "url": "photos/V-0031.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Oslo_Opera_house_(2015)(2).jpg",
-"auteur": "Beata May",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:14-09-02-oslo-RalfR-369.jpg",
+"auteur": "Ralf Roletschek",
+"licence": "GFDL 1.2",
+"licence_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
 "origine": "Wikimedia Commons — Quality image"
 },
 "V-0054": {
@@ -244,9 +244,9 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons — Quality image"
 },
 "V-0065": {
-"fichier": "Pudong Shanghai November 2017 panorama.jpg",
+"fichier": "Pudong Shanghai November 2017 HDR panorama.jpg",
 "url": "photos/V-0065.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_panorama.jpg",
+"page": "https://commons.wikimedia.org/wiki/File:Pudong_Shanghai_November_2017_HDR_panorama.jpg",
 "auteur": "King of Hearts",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -343,13 +343,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons — Featured picture"
 },
 "V-0010": {
-"fichier": "Wien - Stephansdom (1).JPG",
+"fichier": "Palais Schwarzenberg Wien Sept 2020 1.jpg",
 "url": "photos/V-0010.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
-"auteur": "C.Stadler/Bwag",
+"page": "https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg_Wien_Sept_2020_1.jpg",
+"auteur": "Kasa Fue",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-"origine": "Wikimedia Commons — Quality image"
+"origine": "Wikimedia Commons"
 },
 "V-0116": {
 "fichier": "Miami skyline across Biscayne Bay 02.jpg",
@@ -406,21 +406,21 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0042": {
-"fichier": "Burj Khalifa (16260269606).jpg",
+"fichier": "Dubai Skyline mit Burj Khalifa (18241030269).jpg",
 "url": "photos/V-0042.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(16260269606).jpg",
-"auteur": "Laika ac",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg",
+"auteur": "Tim Reckmann from Hamm, Deutschland",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0",
 "origine": "Wikimedia Commons"
 },
 "V-0074": {
-"fichier": "Shibuya scramble crossing during Halloween 2023, actually less crowded than usual, high police presence 2.jpg",
+"fichier": "Skyscrapers of Shinjuku 2009 January.jpg",
 "url": "photos/V-0074.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Shibuya_scramble_crossing_during_Halloween_2023,_actually_less_crowded_than_usual,_high_police_presence_2.jpg",
-"auteur": "Syced",
-"licence": "CC0",
-"licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+"auteur": "Morio",
+"licence": "CC BY-SA 3.0",
+"licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
 "origine": "Wikimedia Commons"
 },
 "V-0058": {
@@ -442,13 +442,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0049": {
-"fichier": "All Gizah Pyramids.jpg",
+"fichier": "Cairo From Tower (cropped).jpg",
 "url": "photos/V-0049.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
-"auteur": "Ricardo Liberato",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-"origine": "Wikimedia Commons — Featured picture"
+"page": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_(cropped).jpg",
+"auteur": "Wael El Sisi",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+"origine": "Wikimedia Commons"
 },
 "V-0137": {
 "fichier": "ParroquiaSanMiguel2019P2.jpg",
@@ -496,13 +496,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons — Quality image"
 },
 "V-0035": {
-"fichier": "Hagia Sophia Mars 2013.jpg",
+"fichier": "Historical peninsula and modern skyline of Istanbul.jpg",
 "url": "photos/V-0035.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
-"auteur": "Arild Vågen",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-"origine": "Wikimedia Commons — Featured picture"
+"page": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+"auteur": "Hunanuk",
+"licence": "CC0",
+"licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"origine": "Wikimedia Commons"
 },
 "V-0091": {
 "fichier": "Malacca Malaysia Pittoresque-houses-along-Sungai-Melaka-01.jpg",
@@ -514,12 +514,12 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons — Quality image"
 },
 "V-0039": {
-"fichier": "Moscow - 2025 - Daytime view of St. Basil's Cathedral from Vasilyevsky Spusk.jpg",
+"fichier": "Вид на Исторический музей в сторону Красной площади.jpg",
 "url": "photos/V-0039.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025_-_Daytime_view_of_St._Basil%27s_Cathedral_from_Vasilyevsky_Spusk.jpg",
-"auteur": "Юрий Д.К.",
-"licence": "CC BY 4.0",
-"licence_url": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%B2_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D1%83_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B9_%D0%BF%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D0%B8.jpg",
+"auteur": "Олег Токарев",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
 "origine": "Wikimedia Commons — Featured picture"
 },
 "V-0144": {
@@ -568,13 +568,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0018": {
-"fichier": "Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill.jpg",
+"fichier": "Athens Acropolis at Daybreak.jpg",
 "url": "photos/V-0018.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
-"auteur": "A.Savin",
-"licence": "CC BY-SA 3.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-"origine": "Wikimedia Commons — Featured picture"
+"page": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg",
+"auteur": "Andrew Parlette",
+"licence": "CC BY 4.0",
+"licence_url": "https://creativecommons.org/licenses/by/4.0",
+"origine": "Wikimedia Commons"
 },
 "V-0055": {
 "fichier": "Sunshine on mosque Hassan II in Casablanca, Morocco - Flickr - Milamber's portfolio.jpg",
@@ -604,12 +604,12 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0001": {
-"fichier": "Fontaine Trevi - Rome.jpg",
+"fichier": "St Peter's Square, Vatican City - April 2007.jpg",
 "url": "photos/V-0001.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg",
-"auteur": "Wilfredo Rodríguez (Wilfredor)",
-"licence": "CC0",
-"licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg",
+"auteur": "Diliff",
+"licence": "CC BY-SA 3.0",
+"licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
 "origine": "Wikimedia Commons — Featured picture"
 },
 "V-0152": {
@@ -757,10 +757,10 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0092": {
-"fichier": "Cricket match and Marina Bay Sands Hotel in Singapore.jpg",
+"fichier": "Marina Bay Singapore-3499.jpg",
 "url": "photos/V-0092.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg",
-"auteur": "Basile Morin",
+"page": "https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg",
+"auteur": "Bijay Chaurasia",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
 "origine": "Wikimedia Commons — Featured picture"
@@ -838,13 +838,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0064": {
-"fichier": "Beijing forbidden city Belvedere of Embodying Benevolence-20071018-RM-142403.jpg",
+"fichier": "Southeast corner tower of Forbidden City and Beijing eastern skyline (20241127133425).jpg",
 "url": "photos/V-0064.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Beijing_forbidden_city_Belvedere_of_Embodying_Benevolence-20071018-RM-142403.jpg",
-"auteur": "Ermell",
+"page": "https://commons.wikimedia.org/wiki/File:Southeast_corner_tower_of_Forbidden_City_and_Beijing_eastern_skyline_(20241127133425).jpg",
+"auteur": "N509FZ",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-"origine": "Wikimedia Commons — Featured picture"
+"origine": "Wikimedia Commons"
 },
 "V-0007": {
 "fichier": "Palermo Cathedral - panoramio (1).jpg",
@@ -910,13 +910,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0083": {
-"fichier": "Temple of the Emerald Buddha.jpg",
+"fichier": "4Y1A1159 Bangkok (33536795515).jpg",
 "url": "photos/V-0083.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Emerald_Buddha.jpg",
-"auteur": "Nawit science",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-"origine": "Wikimedia Commons — Featured picture"
+"page": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg",
+"auteur": "Ninara from Helsinki, Finland",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0",
+"origine": "Wikimedia Commons"
 },
 "V-0145": {
 "fichier": "Ponte estaiada Octavio Frias - Sao Paulo.jpg",
@@ -928,12 +928,12 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons — Featured picture"
 },
 "V-0034": {
-"fichier": "Hallgrimskirkja church, Reykjavik (440948281).jpg",
+"fichier": "Reykjavík, view from Hallgrímskirkja (2).jpg",
 "url": "photos/V-0034.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_church,_Reykjavik_(440948281).jpg",
-"auteur": "Antony Stanley from Gloucester, UK",
-"licence": "CC BY-SA 2.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk,_view_from_Hallgr%C3%ADmskirkja_(2).jpg",
+"auteur": "Olga Ernst",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
 "origine": "Wikimedia Commons"
 },
 "V-0113": {
@@ -1225,13 +1225,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0099": {
-"fichier": "Hawa Mahal 2011.jpg",
+"fichier": "Jaipur 03-2016 39 Jal Mahal - Water Palace.jpg",
 "url": "photos/V-0099.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Hawa_Mahal_2011.jpg",
-"auteur": "Marcin Białek",
-"licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-"origine": "Wikimedia Commons — Quality image"
+"page": "https://commons.wikimedia.org/wiki/File:Jaipur_03-2016_39_Jal_Mahal_-_Water_Palace.jpg",
+"auteur": "A.Savin",
+"licence": "FAL",
+"licence_url": "http://artlibre.org/licence/lal/en",
+"origine": "Wikimedia Commons — Featured picture"
 },
 "V-0045": {
 "fichier": "Al Alam Palace.jpg",
@@ -1306,13 +1306,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0012": {
-"fichier": "Prague 07-2016 View from Petrinska Tower img2.jpg",
+"fichier": "Prague (6365119737).jpg",
 "url": "photos/V-0012.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img2.jpg",
-"auteur": "A.Savin",
-"licence": "FAL",
-"licence_url": "http://artlibre.org/licence/lal/en",
-"origine": "Wikimedia Commons — Featured picture"
+"page": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg",
+"auteur": "Moyan Brenn from Italy",
+"licence": "CC BY 2.0",
+"licence_url": "https://creativecommons.org/licenses/by/2.0",
+"origine": "Wikimedia Commons"
 },
 "V-0061": {
 "fichier": "African Renaissance Monument Dakar 2025.jpg",
@@ -1396,13 +1396,13 @@ window.QV_PHOTOS = {
 "origine": "Wikimedia Commons"
 },
 "V-0110": {
-"fichier": "View of Empire State Building from Rockefeller Center New York City dllu (cropped).jpg",
+"fichier": "Lower Manhattan from Jersey City November 2016 002.jpg",
 "url": "photos/V-0110.jpg",
-"page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
-"auteur": "Dllu",
+"page": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2016_002.jpg",
+"auteur": "King of Hearts",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-"origine": "Wikimedia Commons"
+"origine": "Wikimedia Commons — Featured picture"
 },
 "V-0124": {
 "fichier": "Skyline of Memphis, TN.jpg",
