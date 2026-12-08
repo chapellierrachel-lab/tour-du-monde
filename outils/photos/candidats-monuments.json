@@ -4075,7 +4075,73 @@
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"M-0150": [],
+"M-0150": [
+{
+"fichier": "Casa en cerro Alegre, Valparaíso.jpg",
+"tier": "gen",
+"w": 3264,
+"h": 2448,
+"mime": "image/jpeg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Casa_en_cerro_Alegre%2C_Valpara%C3%ADso.jpg/330px-Casa_en_cerro_Alegre%2C_Valpara%C3%ADso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/3/34/Casa_en_cerro_Alegre%2C_Valpara%C3%ADso.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:Casa_en_cerro_Alegre,_Valpara%C3%ADso.jpg",
+"auteur": "Alexxxos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"fichier": "Casa en calle Miramar, Cerro Alegre, Valparaíso 20201102 93.jpg",
+"tier": "gen",
+"w": 5549,
+"h": 3699,
+"mime": "image/jpeg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Casa_en_calle_Miramar%2C_Cerro_Alegre%2C_Valpara%C3%ADso_20201102_93.jpg/330px-Casa_en_calle_Miramar%2C_Cerro_Alegre%2C_Valpara%C3%ADso_20201102_93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Casa_en_calle_Miramar%2C_Cerro_Alegre%2C_Valpara%C3%ADso_20201102_93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:Casa_en_calle_Miramar,_Cerro_Alegre,_Valpara%C3%ADso_20201102_93.jpg",
+"auteur": "Carlos Figueroa Rojas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"fichier": "Casa de San Enrique con Templeman, Cerro Alegre, Valparaíso 20201102 116.jpg",
+"tier": "gen",
+"w": 5445,
+"h": 3630,
+"mime": "image/jpeg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Casa_de_San_Enrique_con_Templeman%2C_Cerro_Alegre%2C_Valpara%C3%ADso_20201102_116.jpg/330px-Casa_de_San_Enrique_con_Templeman%2C_Cerro_Alegre%2C_Valpara%C3%ADso_20201102_116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Casa_de_San_Enrique_con_Templeman%2C_Cerro_Alegre%2C_Valpara%C3%ADso_20201102_116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:Casa_de_San_Enrique_con_Templeman,_Cerro_Alegre,_Valpara%C3%ADso_20201102_116.jpg",
+"auteur": "Carlos Figueroa Rojas",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"fichier": "Casa en avenida Gran Bretaña, cerro Artillería, Valparaíso 20201102 37.jpg",
+"tier": "gen",
+"w": 5892,
+"h": 3928,
+"mime": "image/jpeg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Casa_en_avenida_Gran_Breta%C3%B1a%2C_cerro_Artiller%C3%ADa%2C_Valpara%C3%ADso_20201102_37.jpg/330px-Casa_en_avenida_Gran_Breta%C3%B1a%2C_cerro_Artiller%C3%ADa%2C_Valpara%C3%ADso_20201102_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Casa_en_avenida_Gran_Breta%C3%B1a%2C_cerro_Artiller%C3%ADa%2C_Valpara%C3%ADso_20201102_37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:Casa_en_avenida_Gran_Breta%C3%B1a,_cerro_Artiller%C3%ADa,_Valpara%C3%ADso_20201102_37.jpg",
+"auteur": "Carlos Figueroa",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"fichier": "Casa en cerro Alegre, Valparaíso.JPG",
+"tier": "gen",
+"w": 2448,
+"h": 3264,
+"mime": "image/jpeg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Casa_en_cerro_Alegre%2C_Valpara%C3%ADso.JPG/330px-Casa_en_cerro_Alegre%2C_Valpara%C3%ADso.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/4/49/Casa_en_cerro_Alegre%2C_Valpara%C3%ADso.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:Casa_en_cerro_Alegre,_Valpara%C3%ADso.JPG",
+"auteur": "Alexxxos",
+"licence": "CC BY-SA 3.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "M-0018": [
 {
 "fichier": "Attica 06-13 Athens 50 View from Philopappos - Acropolis Hill.jpg",
@@ -4238,40 +4304,40 @@
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
 },
 {
-"fichier": "View of Dallas from Reunion Tower August 2015 13.jpg",
+"fichier": "View of Old Red Museum from Reunion Tower August 2015 04.jpg",
 "tier": "gen",
 "w": 6000,
 "h": 4000,
 "mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/View_of_Dallas_from_Reunion_Tower_August_2015_13.jpg/330px-View_of_Dallas_from_Reunion_Tower_August_2015_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/1/11/View_of_Dallas_from_Reunion_Tower_August_2015_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:View_of_Dallas_from_Reunion_Tower_August_2015_13.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/View_of_Old_Red_Museum_from_Reunion_Tower_August_2015_04.jpg/330px-View_of_Old_Red_Museum_from_Reunion_Tower_August_2015_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/e/e7/View_of_Old_Red_Museum_from_Reunion_Tower_August_2015_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:View_of_Old_Red_Museum_from_Reunion_Tower_August_2015_04.jpg",
 "auteur": "Michael Barera",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
 },
 {
-"fichier": "View of Dallas from Reunion Tower August 2015 05.jpg",
+"fichier": "View of Riverfront Boulevard from Reunion Tower August 2015 03.jpg",
 "tier": "gen",
 "w": 6000,
 "h": 4000,
 "mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/View_of_Dallas_from_Reunion_Tower_August_2015_05.jpg/330px-View_of_Dallas_from_Reunion_Tower_August_2015_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/0/03/View_of_Dallas_from_Reunion_Tower_August_2015_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:View_of_Dallas_from_Reunion_Tower_August_2015_05.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/View_of_Riverfront_Boulevard_from_Reunion_Tower_August_2015_03.jpg/330px-View_of_Riverfront_Boulevard_from_Reunion_Tower_August_2015_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/View_of_Riverfront_Boulevard_from_Reunion_Tower_August_2015_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:View_of_Riverfront_Boulevard_from_Reunion_Tower_August_2015_03.jpg",
 "auteur": "Michael Barera",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
 },
 {
-"fichier": "View of Omni Dallas Hotel from Reunion Tower August 2015 10.jpg",
+"fichier": "View of Interstate 30 from Reunion Tower August 2015 08.jpg",
 "tier": "gen",
-"w": 5792,
-"h": 3736,
+"w": 5856,
+"h": 3808,
 "mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/View_of_Omni_Dallas_Hotel_from_Reunion_Tower_August_2015_10.jpg/330px-View_of_Omni_Dallas_Hotel_from_Reunion_Tower_August_2015_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/6/6a/View_of_Omni_Dallas_Hotel_from_Reunion_Tower_August_2015_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:View_of_Omni_Dallas_Hotel_from_Reunion_Tower_August_2015_10.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/View_of_Interstate_30_from_Reunion_Tower_August_2015_08.jpg/330px-View_of_Interstate_30_from_Reunion_Tower_August_2015_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/1/15/View_of_Interstate_30_from_Reunion_Tower_August_2015_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:View_of_Interstate_30_from_Reunion_Tower_August_2015_08.jpg",
 "auteur": "Michael Barera",
 "licence": "CC BY-SA 4.0",
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -5081,7 +5147,21 @@
 "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"M-0123": [],
+"M-0123": [
+{
+"fichier": "East on Lower Broadway, Aug 17.jpg",
+"tier": "gen",
+"w": 2592,
+"h": 1944,
+"mime": "image/jpeg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/East_on_Lower_Broadway%2C_Aug_17.jpg/330px-East_on_Lower_Broadway%2C_Aug_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/1/1c/East_on_Lower_Broadway%2C_Aug_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:East_on_Lower_Broadway,_Aug_17.jpg",
+"auteur": "An Errant Knight",
+"licence": "CC BY-SA 4.0",
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "M-0148": [
 {
 "fichier": "El caminito2 - Buenos Aires - Argentina.jpg",
@@ -9201,69 +9281,17 @@
 ],
 "M-0043": [
 {
-"fichier": "SZGM, Abu Dhabi (IMG 20230812 132052).jpg",
+"fichier": "Sheikh Zayed Mosque Silhouette.jpg",
 "tier": "gen",
-"w": 3056,
-"h": 4080,
+"w": 4032,
+"h": 2268,
 "mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/SZGM%2C_Abu_Dhabi_%28IMG_20230812_132052%29.jpg/330px-SZGM%2C_Abu_Dhabi_%28IMG_20230812_132052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/a/a7/SZGM%2C_Abu_Dhabi_%28IMG_20230812_132052%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:SZGM,_Abu_Dhabi_(IMG_20230812_132052).jpg",
-"auteur": "Matti Blume",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sheikh_Zayed_Mosque_Silhouette.jpg/330px-Sheikh_Zayed_Mosque_Silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"original": "https://upload.wikimedia.org/wikipedia/commons/0/01/Sheikh_Zayed_Mosque_Silhouette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+"page": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Mosque_Silhouette.jpg",
+"auteur": "PotatoWitch",
 "licence": "CC BY-SA 4.0",
-"licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
-},
-{
-"fichier": "Sheikh Zayed Grand Mosque @ Abu Dhabi (15856602738).jpg",
-"tier": "gen",
-"w": 3968,
-"h": 2976,
-"mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815856602738%29.jpg/330px-Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815856602738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815856602738%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15856602738).jpg",
-"auteur": "Guilhem Vellut from Annecy, France",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0"
-},
-{
-"fichier": "Sheikh Zayed Grand Mosque @ Abu Dhabi (16044120925).jpg",
-"tier": "gen",
-"w": 3968,
-"h": 2976,
-"mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2816044120925%29.jpg/330px-Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2816044120925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2816044120925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(16044120925).jpg",
-"auteur": "Guilhem Vellut from Annecy, France",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0"
-},
-{
-"fichier": "Sheikh Zayed Grand Mosque @ Abu Dhabi (15424395673).jpg",
-"tier": "gen",
-"w": 2976,
-"h": 3968,
-"mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815424395673%29.jpg/330px-Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815424395673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sheikh_Zayed_Grand_Mosque_%40_Abu_Dhabi_%2815424395673%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_Grand_Mosque_@_Abu_Dhabi_(15424395673).jpg",
-"auteur": "Guilhem Vellut from Annecy, France",
-"licence": "CC BY 2.0",
-"licence_url": "https://creativecommons.org/licenses/by/2.0"
-},
-{
-"fichier": "Cindy Kiro at Sheikh Zayed Grand Mosque Abu Dhabi 1.jpg",
-"tier": "gen",
-"w": 1536,
-"h": 2048,
-"mime": "image/jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cindy_Kiro_at_Sheikh_Zayed_Grand_Mosque_Abu_Dhabi_1.jpg/330px-Cindy_Kiro_at_Sheikh_Zayed_Grand_Mosque_Abu_Dhabi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-"original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cindy_Kiro_at_Sheikh_Zayed_Grand_Mosque_Abu_Dhabi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-"page": "https://commons.wikimedia.org/wiki/File:Cindy_Kiro_at_Sheikh_Zayed_Grand_Mosque_Abu_Dhabi_1.jpg",
-"auteur": "New Zealand Government, Office of the Governor-General",
-"licence": "CC BY 4.0",
-"licence_url": "https://creativecommons.org/licenses/by/4.0"
+"licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
 "M-0119": [
