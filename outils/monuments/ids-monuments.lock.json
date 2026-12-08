@@ -443,6 +443,8 @@
   "M-0268",
   "M-0274"
  ],
- "retires": [],
+ "retires": [
+  "M-0196"
+ ],
  "note": "v1 (M-0001…M-0158) remplacée le 2026-12-08 ; numéros réservés"
 }

@@ -36,7 +36,6 @@ AM | Yerevan Cascade | Yerevan Cascade | Cascade d'Erevan | - | Erevan | 40.18 |
 RU | Saint Basil's Cathedral | Saint Basil's Cathedral | Cathédrale Saint-Basile | - | Moscou | 55.75 | 37.62 | MONU |  |  |  | 
 RU | Peterhof Palace | Peterhof Grand Cascade | Grande Cascade de Peterhof | - | Saint-Pétersbourg | 59.94 | 30.31 | MONU | PALA |  |  | 
 PT | Church of São Sebastião (Ponta Delgada) | Igreja Matriz Ponta Delgada | Église São Sebastião | Açores | Ponta Delgada | 37.74 | -25.67 | MONU |  |  |  | 
-AE | Museum of the Future | Museum of the Future Dubai | Musée du Futur | Dubaï | Dubaï | 25.20 | 55.27 | MONU |  |  |  | 
 AE | Sheikh Zayed Grand Mosque | intitle:"Sheikh Zayed Grand Mosque" | Grande Mosquée Cheikh Zayed | Abou Dabi | Abou Dabi | 24.47 | 54.37 | MONU |  |  |  | 
 QA | Museum of Islamic Art, Doha | Museum of Islamic Art Doha | Musée d'art islamique | - | Doha | 25.29 | 51.53 | MONU |  |  |  | 
 OM | Sultan Qaboos Grand Mosque | intitle:"Sultan Qaboos Grand Mosque" | Grande Mosquée du Sultan Qaboos | - | Mascate | 23.61 | 58.59 | MONU |  |  |  | 
@@ -125,7 +124,7 @@ MX | Chapultepec Castle | Chapultepec Castle | Château de Chapultepec | - | Mex
 MX | Monte Albán | Monte Alban | Monte Albán | Oaxaca | Oaxaca | 17.06 | -96.73 | MONU | GAST |  |  | 
 CU | El Capitolio | El Capitolio Havana | Capitole de La Havane | - | La Havane | 23.13 | -82.38 | MONU | AUTO |  |  | 
 PA | Miraflores Locks | Miraflores Locks Panama Canal | Écluses de Miraflores (canal de Panama) | - | Panama | 8.98 | -79.52 | MONU |  |  |  | 
-GT | Church of La Merced, Antigua Guatemala | La Merced Antigua Guatemala | Église de La Merced | Sacatepéquez | Antigua | 14.56 | -90.73 | MONU | VOLC |  |  | 
+GT | Church of La Merced, Antigua Guatemala | La Merced Antigua Guatemala | Cerro de la Cruz, vue sur Antigua et le volcan Agua | Sacatepéquez | Antigua | 14.56 | -90.73 | MONU | VOLC |  |  | 
 BR | Christ the Redeemer (statue) | Christ the Redeemer statue | Christ Rédempteur | Rio de Janeiro | Rio de Janeiro | -22.91 | -43.17 | MONU | PLAG |  |  | 
 BR | São Paulo Cathedral | Sao Paulo Cathedral | Cathédrale da Sé | São Paulo | São Paulo | -23.55 | -46.63 | MONU |  |  |  | 
 BR | Church and Convent of São Francisco (Salvador) | Igreja de São Francisco Salvador interior | Église São Francisco | Bahia | Salvador | -12.97 | -38.51 | MONU | FEST |  |  | 
