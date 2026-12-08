@@ -110,11 +110,13 @@ def candidats(ids=None):
     items = [it for it in db['items'] if not ids or it['id'] in ids]
     path = os.path.join(PH, CONF['cand'])
     allc = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+    rq = os.path.join(PH, 'requetes-' + SET + '.json')
+    req = json.load(open(rq, encoding='utf-8')) if os.path.exists(rq) else {}
     titles = [it['photo_recherche']['wiki'] for it in items if it['photo_recherche']['wiki']]
     leads = lead_files(titles)
     linfo = file_infos([f.replace('_', ' ') for f in leads.values()])
     for k, it in enumerate(items):
-        q = it['photo_recherche']['commons']
+        q = req.get(it['id'], it['photo_recherche']['commons'])
         found, seen = [], set()
         def add(lst):
             for c in lst:
