@@ -165,3 +165,54 @@ CO | Medellín | Medellin city | Medellín | Antioquia | Medellín | 6.24 | -75.
 CO | Cartagena, Colombia | Cartagena old town street | Carthagène des Indes | Bolívar | Carthagène | 10.42 | -75.55 | VILLE | | | |
 EC | Quito | Quito old town | Quito | Pichincha | Quito | -0.22 | -78.51 | VILLE | RELI | | |
 UY | Montevideo | Montevideo city | Montevideo | - | Montevideo | -34.90 | -56.16 | VILLE | | | |
+# ---------- MONUMENTS URBAINS (ajout du 2026-12-08) ----------
+IT | Pantheon, Rome | Pantheon Rome interior oculus | Panthéon de Rome | Latium | Rome | 41.90 | 12.48 | MONU | ARCH,RELI | | |
+IT | Rialto Bridge | Rialto Bridge Venice | Pont du Rialto | Vénétie | Venise | 45.44 | 12.34 | MONU | | | |
+IT | St Mark's Basilica | St Mark's Basilica Venice | Basilique Saint-Marc | Vénétie | Venise | 45.43 | 12.34 | MONU | RELI | | |
+IT | Doge's Palace | Doge's Palace Venice | Palais des Doges | Vénétie | Venise | 45.43 | 12.34 | MONU | PALA | | |
+IT | Ponte Vecchio | Ponte Vecchio Florence | Ponte Vecchio | Toscane | Florence | 43.77 | 11.25 | MONU | | | |
+IT | Castel Sant'Angelo | Castel Sant'Angelo | Château Saint-Ange | Latium | Rome | 41.90 | 12.47 | MONU | PALA | | |
+IT | Piazza del Campo | Piazza del Campo Siena | Piazza del Campo de Sienne | Toscane | Sienne | 43.32 | 11.33 | MONU | VILLE | | |
+IT | Royal Palace of Caserta | Reggia di Caserta | Palais royal de Caserte | Campanie | Caserte | 41.07 | 14.33 | MONU | PALA | | |
+AT | Belvedere, Vienna | Upper Belvedere Vienna | Palais du Belvédère | - | Vienne | 48.19 | 16.38 | MONU | PALA,MUSE | | |
+AT | Hofburg | Hofburg Vienna | Palais de la Hofburg | - | Vienne | 48.21 | 16.37 | MONU | PALA | | |
+CZ | St. Vitus Cathedral | St. Vitus Cathedral Prague | Château de Prague et cathédrale Saint-Guy | - | Prague | 50.09 | 14.40 | MONU | RELI | | |
+HU | St. Stephen's Basilica | St. Stephen's Basilica Budapest | Basilique Saint-Étienne | - | Budapest | 47.50 | 19.05 | MONU | RELI | | |
+TR | Topkapı Palace | Topkapi Palace | Palais de Topkapı | - | Istanbul | 41.01 | 28.98 | MONU | PALA | | |
+TR | Galata Tower | Galata Tower | Tour de Galata | - | Istanbul | 41.03 | 28.97 | MONU | | | |
+TR | Süleymaniye Mosque | Suleymaniye Mosque | Mosquée Süleymaniye | - | Istanbul | 41.02 | 28.96 | MONU | RELI | | |
+TR | Dolmabahçe Palace | Dolmabahce Palace | Palais de Dolmabahçe | - | Istanbul | 41.04 | 29.00 | MONU | PALA | | |
+RU | Church of the Savior on Blood | Church of the Savior on Spilled Blood | Église du Sauveur-sur-le-Sang-Versé | - | Saint-Pétersbourg | 59.94 | 30.33 | MONU | RELI | | |
+SE | Stockholm City Hall | Stockholm City Hall | Hôtel de ville de Stockholm | - | Stockholm | 59.33 | 18.05 | MONU | | | |
+AE | Burj Al Arab | Burj Al Arab | Burj Al Arab | Dubaï | Dubaï | 25.14 | 55.19 | MONU | HEBE | | |
+EG | Mosque of Muhammad Ali | Mosque of Muhammad Ali Cairo Citadel | Citadelle et mosquée Mohamed-Ali | - | Le Caire | 30.03 | 31.26 | MONU | RELI | | |
+MA | Koutoubia Mosque | Koutoubia Mosque | Mosquée Koutoubia | Marrakech-Safi | Marrakech | 31.62 | -7.99 | MONU | RELI | | |
+MA | Bou Inania Madrasa (Fez) | Bou Inania Madrasa Fes | Médersa Bou Inania | Fès-Meknès | Fès | 34.06 | -4.98 | MONU | ARTI | | |
+IN | Qutb Minar | Qutb Minar | Qutb Minar | - | Delhi | 28.52 | 77.19 | MONU | ARCH | | |
+IN | Humayun's Tomb | Humayun's Tomb | Tombe de Humayun | - | Delhi | 28.59 | 77.25 | MONU | | | |
+IN | Gateway of India | Gateway of India Mumbai | Porte de l'Inde | Maharashtra | Bombay | 18.92 | 72.83 | MONU | | | |
+IN | Victoria Memorial, Kolkata | Victoria Memorial Kolkata | Victoria Memorial | Bengale-Occidental | Calcutta | 22.54 | 88.34 | MONU | MUSE | | |
+CN | Summer Palace | Summer Palace Beijing Kunming Lake | Palais d'Été | Pékin | Pékin | 40.00 | 116.27 | MONU | PALA | | |
+CN | Oriental Pearl Tower | Oriental Pearl Tower | Tour de la Perle de l'Orient | Shanghai | Shanghai | 31.24 | 121.50 | MONU | | | |
+CN | Yu Garden | Yu Garden Shanghai | Jardin Yu | Shanghai | Shanghai | 31.23 | 121.49 | MONU | | | |
+JP | Tokyo Skytree | Tokyo Skytree | Tokyo Skytree | Kantō | Tokyo | 35.71 | 139.81 | MONU | | | |
+JP | Tokyo Tower | Tokyo Tower | Tour de Tokyo | Kantō | Tokyo | 35.66 | 139.75 | MONU | | | |
+JP | Osaka Castle | Osaka Castle | Château d'Osaka | Kansai | Osaka | 34.69 | 135.53 | MONU | PALA | | |
+JP | Tōdai-ji | Todai-ji Daibutsuden | Temple Tōdai-ji | Kansai | Nara | 34.69 | 135.84 | MONU | RELI | | |
+JP | Meiji Shrine | Meiji Shrine | Sanctuaire Meiji | Kantō | Tokyo | 35.68 | 139.70 | MONU | RELI | | |
+TH | Wat Pho | Wat Pho reclining Buddha | Bouddha couché du Wat Pho | - | Bangkok | 13.75 | 100.49 | MONU | RELI | | |
+SG | Merlion | Merlion Singapore | Merlion | - | Singapour | 1.29 | 103.85 | MONU | | | |
+US | Empire State Building | Empire State Building | Empire State Building | New York | New York | 40.75 | -73.99 | MONU | | | |
+US | Chrysler Building | Chrysler Building | Chrysler Building | New York | New York | 40.75 | -73.98 | MONU | | | |
+US | Flatiron Building | Flatiron Building | Flatiron Building | New York | New York | 40.74 | -73.99 | MONU | | | |
+US | Grand Central Terminal | Grand Central Terminal main concourse | Gare de Grand Central | New York | New York | 40.75 | -73.98 | MONU | TRAI | | |
+US | One World Trade Center | One World Trade Center | One World Trade Center | New York | New York | 40.71 | -74.01 | MONU | | | |
+US | Lincoln Memorial | Lincoln Memorial | Lincoln Memorial | District de Columbia | Washington | 38.89 | -77.05 | MONU | | | |
+US | United States Capitol | United States Capitol | Capitole des États-Unis | District de Columbia | Washington | 38.89 | -77.01 | MONU | | | |
+US | Gateway Arch | Gateway Arch St. Louis | Gateway Arch | Missouri | Saint-Louis | 38.62 | -90.18 | MONU | | | |
+US | Space Needle | Space Needle | Space Needle | Washington | Seattle | 47.62 | -122.35 | MONU | | | |
+US | Alamo Mission in San Antonio | Alamo Mission San Antonio | Fort Alamo | Texas | San Antonio | 29.43 | -98.49 | MONU | | | |
+US | Cloud Gate | Cloud Gate Chicago | Cloud Gate (« le haricot ») | Illinois | Chicago | 41.88 | -87.62 | MONU | ARTI | | |
+MX | Palacio de Bellas Artes | Palacio de Bellas Artes Mexico | Palais des Beaux-Arts de Mexico | - | Mexico | 19.44 | -99.14 | MONU | SPEC | | |
+AR | Teatro Colón | Teatro Colon interior | Théâtre Colón | - | Buenos Aires | -34.60 | -58.38 | MONU | SPEC | | |
+BR | Cathedral of Brasília | Cathedral of Brasilia | Cathédrale de Brasília | District fédéral | Brasília | -15.80 | -47.88 | MONU | RELI | | |
