@@ -19,6 +19,10 @@ COMMONS = 'https://commons.wikimedia.org/w/api.php'
 WIKI = 'https://en.wikipedia.org/w/api.php'
 BAD = re.compile(r"(\b(map|carte|locator|logo|flag|coat of arms|montage|collage|mosaic|diagram|icon|emblem|signature|stamp|banknote|coin|plan|panorama of the|aerial view map)\b|\.(svg|png|gif|tiff?|pdf|djvu)$)", re.I)
 NCAND = 5
+# Jeu de données : 'q1' (découverte, par défaut) ou 'villes'
+SET = os.environ.get('JEU', 'q1')
+CONF = {'q1': dict(base='base-q1.json', cand='candidats.json', choix='choix.json', final='final.json', planches='planches', js='photos.js', var='Q1_PHOTOS'),
+        'villes': dict(base='base-villes.json', cand='candidats-villes.json', choix='choix-villes.json', final='final-villes.json', planches='planches-villes', js='photos-villes.js', var='QV_PHOTOS')}[SET]
 
 
 def get(url, params=None, tries=6, **kw):
@@ -102,9 +106,9 @@ def file_infos(files, width='330'):
 
 
 def candidats(ids=None):
-    db = json.load(open(os.path.join(ROOT, 'base-q1.json'), encoding='utf-8'))
+    db = json.load(open(os.path.join(ROOT, CONF['base']), encoding='utf-8'))
     items = [it for it in db['items'] if not ids or it['id'] in ids]
-    path = os.path.join(PH, 'candidats.json')
+    path = os.path.join(PH, CONF['cand'])
     allc = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
     titles = [it['photo_recherche']['wiki'] for it in items if it['photo_recherche']['wiki']]
     leads = lead_files(titles)
@@ -140,7 +144,7 @@ def font(sz):
 
 
 def planches(db, allc, items, per=8):
-    out = os.path.join(PH, 'planches'); os.makedirs(out, exist_ok=True)
+    out = os.path.join(PH, CONF['planches']); os.makedirs(out, exist_ok=True)
     F, Fs = font(22), font(17)
     CW, CH, LW = 300, 200, 230
     items = sorted(items, key=lambda it: it['id'])
@@ -172,9 +176,9 @@ def planches(db, allc, items, per=8):
 
 
 def final():
-    db = json.load(open(os.path.join(ROOT, 'base-q1.json'), encoding='utf-8'))
-    allc = json.load(open(os.path.join(PH, 'candidats.json'), encoding='utf-8'))
-    choix = json.load(open(os.path.join(PH, 'choix.json'), encoding='utf-8'))
+    db = json.load(open(os.path.join(ROOT, CONF['base']), encoding='utf-8'))
+    allc = json.load(open(os.path.join(PH, CONF['cand']), encoding='utf-8'))
+    choix = json.load(open(os.path.join(PH, CONF['choix']), encoding='utf-8'))
     os.makedirs(os.path.join(ROOT, 'photos'), exist_ok=True)
     manual = [v['fichier'] for v in choix.values() if isinstance(v, dict) and v.get('fichier')]
     minfo = file_infos(manual, '1280') if manual else {}
@@ -186,7 +190,7 @@ def final():
         if not c: manque.append(it['id']); continue
         fn = 'photos/%s.jpg' % it['id']
         dest = os.path.join(ROOT, fn)
-        prev = json.load(open(os.path.join(PH, 'final.json'), encoding='utf-8')) if os.path.exists(os.path.join(PH, 'final.json')) else {}
+        prev = json.load(open(os.path.join(PH, CONF['final']), encoding='utf-8')) if os.path.exists(os.path.join(PH, CONF['final'])) else {}
         if not (os.path.exists(dest) and prev.get(it['id'], {}).get('fichier') == c['fichier']):
             u = c['thumb'].replace('/330px-', '/1280px-') if '/330px-' in c['thumb'] else c['thumb']
             if '/1280px-' not in u:
@@ -197,9 +201,9 @@ def final():
             time.sleep(0.15)
         man[it['id']] = {'fichier': c['fichier'], 'url': fn, 'page': c['page'], 'auteur': c['auteur'], 'licence': c['licence'], 'licence_url': c['licence_url'], 'origine': {'FP': 'Wikimedia Commons — Featured picture', 'QI': 'Wikimedia Commons — Quality image'}.get(c['tier'], 'Wikimedia Commons')}
         print(it['id'], c['fichier'], flush=True)
-    json.dump(man, open(os.path.join(PH, 'final.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    js = '/* Photos vérifiées et hébergées sur le site (%d). Généré par outils/photos_pipeline.py */\nwindow.Q1_PHOTOS = %s;\n' % (len(man), json.dumps(man, ensure_ascii=False, indent=0).replace('<', '\\u003c'))
-    open(os.path.join(ROOT, 'photos.js'), 'w', encoding='utf-8').write(js)
+    json.dump(man, open(os.path.join(PH, CONF['final']), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    js = '/* Photos vérifiées et hébergées sur le site (%d). Généré par outils/photos_pipeline.py */\nwindow.%s = %s;\n' % (len(man), CONF['var'], json.dumps(man, ensure_ascii=False, indent=0).replace('<', '\\u003c'))
+    open(os.path.join(ROOT, CONF['js']), 'w', encoding='utf-8').write(js)
     print('Photos figées :', len(man), '| sans choix :', manque)
 
 
@@ -207,7 +211,7 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'candidats'
     if cmd == 'candidats': candidats(set(sys.argv[2].split(',')) if len(sys.argv) > 2 and sys.argv[2] else None)
     elif cmd == 'planches':
-        db = json.load(open(os.path.join(ROOT, 'base-q1.json'), encoding='utf-8'))
-        allc = json.load(open(os.path.join(PH, 'candidats.json'), encoding='utf-8'))
+        db = json.load(open(os.path.join(ROOT, CONF['base']), encoding='utf-8'))
+        allc = json.load(open(os.path.join(PH, CONF['cand']), encoding='utf-8'))
         planches(db, allc, [it for it in db['items'] if it['id'] in allc])
     elif cmd == 'final': final()

@@ -1,0 +1,167 @@
+# Questionnaire « Grandes villes » — identifiants V-0001…
+# CC | wiki(en) | requête Commons | nom | région | ville | lat | lon | cat | sec | exp | légende | contraintes
+# ---------- EUROPE ----------
+IT | Rome | Rome cityscape St Peter's dome | Rome | Latium | Rome | 41.90 | 12.49 | VILLE | ARCH,RELI | | |
+IT | Florence | Florence cityscape Duomo Arno | Florence | Toscane | Florence | 43.77 | 11.25 | VILLE | MUSE | | |
+IT | Venice | Venice canal city view | Venise | Vénétie | Venise | 45.44 | 12.33 | VILLE | BATE | | |
+IT | Milan | Milan Galleria Vittorio Emanuele | Milan | Lombardie | Milan | 45.46 | 9.19 | VILLE | | | |
+IT | Naples | Naples bay Vesuvius cityscape | Naples | Campanie | Naples | 40.85 | 14.27 | VILLE | GAST | | |
+IT | Bologna | Bologna towers rooftops | Bologne | Émilie-Romagne | Bologne | 44.49 | 11.34 | VILLE | GAST | | |
+IT | Palermo | Palermo cathedral city | Palerme | Sicile | Palerme | 38.12 | 13.36 | VILLE | | | |
+IT | Turin | Turin Mole Antonelliana Alps | Turin | Piémont | Turin | 45.07 | 7.69 | VILLE | AUTO | | |
+IT | Verona | Verona Adige city view | Vérone | Vénétie | Vérone | 45.44 | 10.99 | VILLE | | | |
+AT | Vienna | Vienna old town Stephansdom rooftops | Vienne | - | Vienne | 48.21 | 16.37 | VILLE | PALA | | |
+AT | Salzburg | Salzburg old town fortress | Salzbourg | Salzbourg | Salzbourg | 47.80 | 13.04 | VILLE | | | |
+CZ | Prague | Prague old town panorama | Prague | Bohême | Prague | 50.09 | 14.42 | VILLE | | | |
+HU | Budapest | Budapest Danube panorama | Budapest | - | Budapest | 47.50 | 19.04 | VILLE | THER | | |
+CH | Zürich | Zurich old town Limmat | Zurich | Zurich | Zurich | 47.37 | 8.54 | VILLE | EAU | | |
+CH | Lucerne | Lucerne Chapel Bridge | Lucerne | Lucerne | Lucerne | 47.05 | 8.31 | VILLE | EAU | | |
+CH | Geneva | Geneva Jet d'Eau lake | Genève | Genève | Genève | 46.20 | 6.15 | VILLE | EAU | | |
+MC | Monaco | Monaco harbour Monte Carlo | Monaco | - | Monaco | 43.74 | 7.42 | VILLE | AUTO | | |
+GR | Athens | Athens city Acropolis view | Athènes | Attique | Athènes | 37.98 | 23.73 | VILLE | ARCH | | |
+GR | Thessaloniki | Thessaloniki White Tower waterfront | Thessalonique | Macédoine | Thessalonique | 40.63 | 22.95 | VILLE | | | |
+HR | Split, Croatia | Split Croatia riva city | Split | Dalmatie | Split | 43.51 | 16.44 | VILLE | PLAG | | |
+HR | Zagreb | Zagreb upper town | Zagreb | - | Zagreb | 45.81 | 15.98 | VILLE | | | |
+SI | Ljubljana | Ljubljana Triple Bridge river | Ljubljana | - | Ljubljana | 46.05 | 14.51 | VILLE | | | |
+ME | Kotor | Kotor old town walls | Kotor | - | Kotor | 42.42 | 18.77 | VILLE | | | |
+BA | Sarajevo | Sarajevo city view | Sarajevo | - | Sarajevo | 43.86 | 18.41 | VILLE | | | |
+RS | Belgrade | Belgrade city Sava Danube | Belgrade | - | Belgrade | 44.82 | 20.46 | VILLE | | | |
+RO | Bucharest | Bucharest Palace of the Parliament | Bucarest | - | Bucarest | 44.43 | 26.10 | VILLE | | | |
+RO | Brașov | Brasov old town Council Square | Brașov | Transylvanie | Brașov | 45.64 | 25.59 | VILLE | | | |
+BG | Sofia | Sofia Alexander Nevsky Cathedral | Sofia | - | Sofia | 42.70 | 23.32 | VILLE | RELI | | |
+SK | Bratislava | Bratislava old town Danube | Bratislava | - | Bratislava | 48.14 | 17.11 | VILLE | | | |
+MT | Valletta | Valletta skyline harbour | La Valette | - | La Valette | 35.90 | 14.51 | VILLE | | | |
+NO | Oslo | Oslo harbour city | Oslo | - | Oslo | 59.91 | 10.75 | VILLE | | | |
+NO | Bergen | Bergen city view Floyen | Bergen | Vestland | Bergen | 60.39 | 5.32 | VILLE | EAU | | |
+SE | Stockholm | Stockholm city view Gamla stan water | Stockholm | - | Stockholm | 59.33 | 18.07 | VILLE | EAU | | |
+IS | Reykjavík | Reykjavik Hallgrimskirkja city | Reykjavik | - | Reykjavik | 64.15 | -21.94 | VILLE | | | |
+TR | Istanbul | Istanbul skyline mosques Golden Horn | Istanbul | - | Istanbul | 41.01 | 28.97 | VILLE | RELI,MARC | | |
+TR | Antalya | Antalya old harbour Kaleici | Antalya | Antalya | Antalya | 36.88 | 30.70 | VILLE | PLAG | | |
+GE | Tbilisi | Tbilisi old town Narikala | Tbilissi | - | Tbilissi | 41.69 | 44.80 | VILLE | | | |
+AM | Yerevan | Yerevan Cascade Ararat | Erevan | - | Erevan | 40.18 | 44.51 | VILLE | | | |
+RU | Moscow | Moscow Kremlin Red Square | Moscou | - | Moscou | 55.75 | 37.62 | VILLE | | | |
+RU | Saint Petersburg | Saint Petersburg canal Church of the Savior on Blood | Saint-Pétersbourg | - | Saint-Pétersbourg | 59.94 | 30.31 | VILLE | PALA | | |
+PT | Ponta Delgada | Ponta Delgada city gates | Ponta Delgada (Açores) | Açores | Ponta Delgada | 37.74 | -25.67 | VILLE | | | |
+# ---------- MOYEN-ORIENT ----------
+AE | Dubai | Dubai skyline Burj Khalifa | Dubaï | Dubaï | Dubaï | 25.20 | 55.27 | VILLE | | | |
+AE | Abu Dhabi | Abu Dhabi skyline Corniche | Abou Dabi | Abou Dabi | Abou Dabi | 24.47 | 54.37 | VILLE | | | |
+QA | Doha | Doha skyline West Bay | Doha | - | Doha | 25.29 | 51.53 | VILLE | | | |
+OM | Muscat | Muscat Mutrah corniche | Mascate | - | Mascate | 23.61 | 58.59 | VILLE | | | |
+JO | Amman | Amman Citadel city view | Amman | - | Amman | 31.95 | 35.93 | VILLE | ARCH | | |
+SA | Jeddah | Al-Balad Jeddah historic | Djeddah historique | La Mecque | Djeddah | 21.49 | 39.19 | VILLE | | | |
+SA | Riyadh | Riyadh skyline Kingdom Centre | Riyad | Riyad | Riyad | 24.71 | 46.68 | VILLE | | | |
+# ---------- AFRIQUE ----------
+EG | Cairo | Cairo skyline Nile | Le Caire | - | Le Caire | 30.04 | 31.24 | VILLE | | | |
+EG | Islamic Cairo | Islamic Cairo minarets | Le Caire islamique | - | Le Caire | 30.05 | 31.26 | VILLE | RELI | | |
+EG | Alexandria | Alexandria corniche Qaitbay | Alexandrie | - | Alexandrie | 31.20 | 29.92 | VILLE | | | |
+EG | Aswan | Aswan Nile city | Assouan | Assouan | Assouan | 24.09 | 32.90 | VILLE | BATE | | |
+MA | Marrakesh | Marrakesh medina Koutoubia | Marrakech | Marrakech-Safi | Marrakech | 31.63 | -7.99 | VILLE | MARC | | |
+MA | Fez, Morocco | Fez medina view | Fès | Fès-Meknès | Fès | 34.06 | -4.97 | VILLE | ARTI | | |
+MA | Casablanca | Casablanca city | Casablanca | Casablanca-Settat | Casablanca | 33.59 | -7.62 | VILLE | | | |
+MA | Tangier | Tangier medina port | Tanger | Tanger-Tétouan | Tanger | 35.78 | -5.81 | VILLE | | | |
+TN | Tunis | Tunis medina | Tunis | - | Tunis | 36.80 | 10.17 | VILLE | | | |
+ZA | Cape Town | Cape Town city Table Mountain | Le Cap | Cap-Occidental | Le Cap | -33.92 | 18.42 | VILLE | MONT | | |
+ZA | Johannesburg | Johannesburg skyline | Johannesburg | Gauteng | Johannesburg | -26.20 | 28.05 | VILLE | | | |
+KE | Nairobi | Nairobi skyline | Nairobi | - | Nairobi | -1.29 | 36.82 | VILLE | | | |
+SN | Dakar | Dakar city | Dakar | - | Dakar | 14.69 | -17.45 | VILLE | | | |
+RE | Saint-Denis, Réunion | Saint-Denis Réunion | Saint-Denis de La Réunion | La Réunion | Saint-Denis | -20.88 | 55.45 | VILLE | | | |
+MU | Port Louis | Port Louis Mauritius waterfront | Port-Louis | - | Port-Louis | -20.16 | 57.50 | VILLE | | | |
+# ---------- ASIE ----------
+CN | Beijing | Beijing city skyline | Pékin | Pékin | Pékin | 39.90 | 116.40 | VILLE | PALA | | |
+CN | Shanghai | Shanghai skyline Pudong night | Shanghai | Shanghai | Shanghai | 31.23 | 121.47 | VILLE | | | |
+CN | Hong Kong | Hong Kong skyline Victoria Peak | Hong Kong | Hong Kong | Hong Kong | 22.28 | 114.16 | VILLE | | | |
+CN | Chongqing | Chongqing skyline | Chongqing | Chongqing | Chongqing | 29.56 | 106.55 | VILLE | | | |
+CN | Xi'an | Xi'an city wall Bell Tower | Xi'an | Shaanxi | Xi'an | 34.26 | 108.94 | VILLE | ARCH | | |
+CN | Chengdu | Chengdu city | Chengdu | Sichuan | Chengdu | 30.66 | 104.07 | VILLE | GAST | | |
+CN | Hangzhou | Hangzhou West Lake | Hangzhou | Zhejiang | Hangzhou | 30.25 | 120.15 | VILLE | EAU | | |
+CN | Shenzhen | Shenzhen skyline | Shenzhen | Guangdong | Shenzhen | 22.54 | 114.06 | VILLE | | | |
+CN | Macau | Macau Ruins of St. Paul's | Macao | Macao | Macao | 22.20 | 113.54 | VILLE | | | |
+CN | Suzhou | Suzhou canal old town | Suzhou | Jiangsu | Suzhou | 31.30 | 120.62 | VILLE | | | |
+JP | Tokyo | Tokyo skyline Shinjuku | Tokyo | Kantō | Tokyo | 35.68 | 139.69 | VILLE | | | |
+JP | Kyoto | Kyoto city Higashiyama | Kyoto | Kansai | Kyoto | 35.01 | 135.77 | VILLE | RELI | | |
+JP | Osaka | Osaka city Dotonbori | Osaka | Kansai | Osaka | 34.69 | 135.50 | VILLE | GAST | | |
+JP | Hiroshima | Hiroshima city | Hiroshima | Chūgoku | Hiroshima | 34.39 | 132.46 | VILLE | MUSE | | |
+JP | Kanazawa | Kanazawa Higashi Chaya | Kanazawa | Chūbu | Kanazawa | 36.57 | 136.66 | VILLE | ARTI | | |
+JP | Sapporo | Sapporo city | Sapporo | Hokkaidō | Sapporo | 43.06 | 141.35 | VILLE | | | |
+KR | Seoul | Seoul skyline Namsan Tower | Séoul | - | Séoul | 37.57 | 126.98 | VILLE | | | |
+KR | Busan | Busan skyline Haeundae | Busan | - | Busan | 35.18 | 129.08 | VILLE | PLAG | | |
+TW | Taipei | Taipei skyline | Taipei | - | Taipei | 25.03 | 121.57 | VILLE | | | |
+TH | Bangkok | Bangkok skyline Chao Phraya | Bangkok | - | Bangkok | 13.75 | 100.50 | VILLE | RELI | | |
+TH | Chiang Mai | Chiang Mai old city temple | Chiang Mai | Chiang Mai | Chiang Mai | 18.79 | 98.99 | VILLE | RELI | | |
+VN | Hanoi | Hanoi Old Quarter Hoan Kiem | Hanoï | - | Hanoï | 21.03 | 105.85 | VILLE | GAST | | |
+VN | Ho Chi Minh City | Ho Chi Minh City skyline | Hô Chi Minh-Ville | - | Hô Chi Minh-Ville | 10.78 | 106.70 | VILLE | | | |
+VN | Hội An | Hoi An old town river | Hội An | Quảng Nam | Hội An | 15.88 | 108.33 | VILLE | ARTI | | |
+LA | Luang Prabang | Luang Prabang town | Luang Prabang | Luang Prabang | Luang Prabang | 19.89 | 102.14 | VILLE | RELI | | |
+KH | Phnom Penh | Phnom Penh Royal Palace riverside | Phnom Penh | - | Phnom Penh | 11.56 | 104.93 | VILLE | | | |
+MY | Kuala Lumpur | Kuala Lumpur skyline | Kuala Lumpur | - | Kuala Lumpur | 3.15 | 101.70 | VILLE | | | |
+MY | Malacca City | Malacca river city | Malacca | Malacca | Malacca | 2.20 | 102.25 | VILLE | | | |
+SG | Singapore | Singapore skyline Marina Bay | Singapour | - | Singapour | 1.29 | 103.85 | VILLE | | | |
+ID | Yogyakarta | Yogyakarta city | Yogyakarta | Java | Yogyakarta | -7.80 | 110.36 | VILLE | ARTI | | |
+ID | Jakarta | Jakarta skyline | Jakarta | Java | Jakarta | -6.20 | 106.85 | VILLE | | | |
+PH | Manila | Manila Intramuros | Manille | - | Manille | 14.59 | 120.98 | VILLE | | | |
+IN | Delhi | Delhi India Gate | Delhi | - | Delhi | 28.61 | 77.21 | VILLE | | | |
+IN | Old Delhi | Chandni Chowk Old Delhi | Vieux Delhi | - | Delhi | 28.65 | 77.23 | VILLE | MARC | | |
+IN | Mumbai | Mumbai Marine Drive skyline | Bombay | Maharashtra | Bombay | 19.08 | 72.88 | VILLE | | | |
+IN | Jaipur | Jaipur pink city | Jaipur | Rajasthan | Jaipur | 26.91 | 75.79 | VILLE | PALA | | |
+IN | Udaipur | Udaipur Lake Pichola City Palace | Udaipur | Rajasthan | Udaipur | 24.58 | 73.68 | VILLE | PALA,EAU | | |
+IN | Kolkata | Kolkata Howrah Bridge | Calcutta | Bengale-Occidental | Calcutta | 22.57 | 88.36 | VILLE | | | |
+LK | Colombo | Colombo skyline | Colombo | - | Colombo | 6.93 | 79.85 | VILLE | | | |
+NP | Kathmandu | Kathmandu Durbar Square | Katmandou | - | Katmandou | 27.70 | 85.31 | VILLE | RELI | | |
+MN | Ulaanbaatar | Ulaanbaatar city | Oulan-Bator | - | Oulan-Bator | 47.92 | 106.92 | VILLE | | | |
+UZ | Samarkand | Samarkand city | Samarcande | Samarcande | Samarcande | 39.65 | 66.96 | VILLE | ARCH | | |
+UZ | Bukhara | Bukhara old city | Boukhara | Boukhara | Boukhara | 39.77 | 64.42 | VILLE | ARCH | | |
+UZ | Tashkent | Tashkent city | Tachkent | - | Tachkent | 41.30 | 69.24 | VILLE | | | |
+KZ | Almaty | Almaty city mountains | Almaty | - | Almaty | 43.24 | 76.89 | VILLE | MONT | | |
+KZ | Astana | Astana skyline Baiterek | Astana | - | Astana | 51.17 | 71.45 | VILLE | | | |
+# ---------- AMÉRIQUE DU NORD ----------
+US | New York City | Manhattan skyline | New York | New York | New York | 40.71 | -74.01 | VILLE | | | |
+US | Las Vegas | Las Vegas skyline night | Las Vegas | Nevada | Las Vegas | 36.17 | -115.14 | VILLE | SPEC | | |
+US | Chicago | Chicago skyline | Chicago | Illinois | Chicago | 41.88 | -87.63 | VILLE | | | |
+US | Washington, D.C. | Washington DC Capitol National Mall | Washington | District de Columbia | Washington | 38.90 | -77.04 | VILLE | MUSE | | |
+US | Boston | Boston skyline | Boston | Massachusetts | Boston | 42.36 | -71.06 | VILLE | | | |
+US | Philadelphia | Philadelphia skyline | Philadelphie | Pennsylvanie | Philadelphie | 39.95 | -75.17 | VILLE | | | |
+US | Miami | Miami skyline Biscayne | Miami | Floride | Miami | 25.76 | -80.19 | VILLE | PLAG | | |
+US | Orlando, Florida | Orlando Lake Eola skyline | Orlando | Floride | Orlando | 28.54 | -81.38 | VILLE | PARC | | |
+US | New Orleans | New Orleans French Quarter street | La Nouvelle-Orléans | Louisiane | La Nouvelle-Orléans | 29.95 | -90.07 | VILLE | SPEC | | |
+US | Austin, Texas | Austin Texas skyline | Austin | Texas | Austin | 30.27 | -97.74 | VILLE | GAST | | |
+US | San Antonio | San Antonio River Walk | San Antonio | Texas | San Antonio | 29.42 | -98.49 | VILLE | | | |
+US | Dallas | Dallas skyline | Dallas | Texas | Dallas | 32.78 | -96.80 | VILLE | | | |
+US | Houston | Houston skyline | Houston | Texas | Houston | 29.76 | -95.37 | VILLE | | | |
+US | Nashville, Tennessee | Nashville Broadway honky tonk | Nashville | Tennessee | Nashville | 36.16 | -86.78 | VILLE | SPEC | | |
+US | Memphis, Tennessee | Memphis Beale Street | Memphis | Tennessee | Memphis | 35.15 | -90.05 | VILLE | SPEC | | |
+US | Detroit | Detroit skyline | Détroit | Michigan | Détroit | 42.33 | -83.05 | VILLE | AUTO | | |
+US | Seattle | Seattle skyline Space Needle Rainier | Seattle | Washington | Seattle | 47.61 | -122.33 | VILLE | | | |
+US | Denver | Denver skyline Rocky Mountains | Denver | Colorado | Denver | 39.74 | -104.99 | VILLE | MONT | | |
+US | Santa Fe, New Mexico | Santa Fe adobe | Santa Fe | Nouveau-Mexique | Santa Fe | 35.69 | -105.94 | VILLE | ARTI | | |
+US | Honolulu | Honolulu Waikiki Diamond Head | Honolulu | Hawaï | Honolulu | 21.31 | -157.86 | VILLE | PLAG | | |
+CA | Montreal | Montreal skyline Mount Royal | Montréal | Québec | Montréal | 45.50 | -73.57 | VILLE | | | |
+CA | Quebec City | Quebec City old town | Québec | Québec | Québec | 46.81 | -71.21 | VILLE | | | |
+CA | Toronto | Toronto skyline | Toronto | Ontario | Toronto | 43.65 | -79.38 | VILLE | | | |
+CA | Vancouver | Vancouver skyline mountains | Vancouver | Colombie-Britannique | Vancouver | 49.28 | -123.12 | VILLE | MONT | | |
+CA | Ottawa | Ottawa Parliament Hill | Ottawa | Ontario | Ottawa | 45.42 | -75.70 | VILLE | | | |
+MX | Mexico City | Mexico City Zocalo cathedral | Mexico | - | Mexico | 19.43 | -99.13 | VILLE | MUSE | | |
+MX | Oaxaca City | Oaxaca city street | Oaxaca | Oaxaca | Oaxaca | 17.06 | -96.73 | VILLE | GAST | | |
+MX | San Miguel de Allende | San Miguel de Allende parroquia | San Miguel de Allende | Guanajuato | San Miguel de Allende | 20.91 | -100.74 | VILLE | | | |
+MX | Mérida, Yucatán | Merida Yucatan cathedral | Mérida | Yucatán | Mérida | 20.97 | -89.62 | VILLE | | | |
+MX | Cancún | Cancun hotel zone beach | Cancún | Quintana Roo | Cancún | 21.16 | -86.85 | VILLE | PLAG | | |
+# ---------- AMÉRIQUE CENTRALE & CARAÏBES ----------
+CU | Havana | Havana Malecon city | La Havane | - | La Havane | 23.13 | -82.38 | VILLE | AUTO | | |
+PA | Panama City | Panama City skyline | Panama | - | Panama | 8.98 | -79.52 | VILLE | | | |
+GT | Antigua Guatemala | Antigua Guatemala street volcano | Antigua | Sacatepéquez | Antigua | 14.56 | -90.73 | VILLE | VOLC | | |
+CR | San José, Costa Rica | San Jose Costa Rica National Theatre | San José | - | San José | 9.93 | -84.08 | VILLE | | | |
+# ---------- AMÉRIQUE DU SUD ----------
+BR | Rio de Janeiro | Rio de Janeiro panorama Sugarloaf | Rio de Janeiro | Rio de Janeiro | Rio de Janeiro | -22.91 | -43.17 | VILLE | PLAG | | |
+BR | São Paulo | Sao Paulo skyline | São Paulo | São Paulo | São Paulo | -23.55 | -46.63 | VILLE | | | |
+BR | Salvador, Bahia | Salvador Bahia Pelourinho | Salvador de Bahia | Bahia | Salvador | -12.97 | -38.51 | VILLE | FEST | | |
+AR | Buenos Aires | Buenos Aires Obelisco Avenida 9 de Julio | Buenos Aires | - | Buenos Aires | -34.60 | -58.38 | VILLE | SPEC | | |
+AR | La Boca | Caminito La Boca | Quartier de La Boca | - | Buenos Aires | -34.64 | -58.36 | VILLE | ARTI | | |
+CL | Santiago | Santiago Chile skyline Andes | Santiago du Chili | - | Santiago | -33.45 | -70.67 | VILLE | MONT | | |
+CL | Valparaíso | Valparaiso hills houses | Valparaíso | Valparaíso | Valparaíso | -33.05 | -71.62 | VILLE | | | |
+PE | Lima | Lima Miraflores coast | Lima | - | Lima | -12.05 | -77.04 | VILLE | GAST | | |
+PE | Cusco | Cusco Plaza de Armas | Cuzco | Cusco | Cuzco | -13.52 | -71.97 | VILLE | ARCH | | |
+BO | La Paz | La Paz Bolivia city Illimani | La Paz | La Paz | La Paz | -16.50 | -68.15 | VILLE | MONT | | |
+CO | Bogotá | Bogota city Monserrate | Bogota | - | Bogota | 4.71 | -74.07 | VILLE | | | |
+CO | Medellín | Medellin city | Medellín | Antioquia | Medellín | 6.24 | -75.58 | VILLE | | | |
+CO | Cartagena, Colombia | Cartagena old town street | Carthagène des Indes | Bolívar | Carthagène | 10.42 | -75.55 | VILLE | | | |
+EC | Quito | Quito old town | Quito | Pichincha | Quito | -0.22 | -78.51 | VILLE | RELI | | |
+UY | Montevideo | Montevideo city | Montevideo | - | Montevideo | -34.90 | -56.16 | VILLE | | | |

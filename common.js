@@ -2,10 +2,13 @@
    Format des fichiers : voir LISEZMOI.md. Ne jamais changer les clés de stockage ni les identifiants. */
 (function () {
   'use strict';
-  const DB = window.Q1_DB;
+  const Q = window.TDM_Q || 'Q1';                 // questionnaire de la page : 'Q1' ou 'QV'
+  const DB = window[Q + '_DB'];
+  const q = Q.toLowerCase();
   const CFG = Object.assign({ syncUrl: '' }, window.TDM_CONFIG || {});
-  const PREFIX = 'tdm_q1_v1_';
-  const PHOTO_CACHE = 'tdm_q1_photos_v1';
+  const PREFIX = 'tdm_' + q + '_v1_';
+  const PHOTO_CACHE = 'tdm_' + q + '_photos_v1';
+  const CHOIX_KEY = 'tdm_' + q + '_photo_choix_v1';
   const SCHEMA = 'tdm-reponses/1';
   const byId = new Map(DB.items.map(i => [i.id, i]));
 
@@ -105,8 +108,8 @@
   let cache = {};
   try { cache = JSON.parse(lsGet(PHOTO_CACHE) || '{}') || {}; } catch (e) { cache = {}; }
   const saveCache = () => { lsSet(PHOTO_CACHE, JSON.stringify(cache)); };
-  const FROZEN = window.Q1_PHOTOS || {};   // manifeste figé (photos.js), prioritaire
-  const overrides = () => { try { return JSON.parse(lsGet('tdm_q1_photo_choix_v1') || '{}'); } catch (e) { return {}; } };
+  const FROZEN = window[Q + '_PHOTOS'] || {};   // manifeste figé (photos.js), prioritaire
+  const overrides = () => { try { return JSON.parse(lsGet(CHOIX_KEY) || '{}'); } catch (e) { return {}; } };
 
   const strip = h => { const d = document.createElement('div'); d.innerHTML = h || ''; return (d.textContent || '').replace(/\s+/g, ' ').trim(); };
   function infoFromImageinfo(page) {
@@ -213,7 +216,7 @@
   function setOverride(id, info) {
     const ov = overrides();
     if (info) ov[id] = info; else delete ov[id];
-    lsSet('tdm_q1_photo_choix_v1', JSON.stringify(ov));
+    lsSet(CHOIX_KEY, JSON.stringify(ov));
   }
   function candidates(it) { const c = cache[it.id]; return c ? c.candidats || [] : []; }
   function hasPhotoState(it) { return !!(FROZEN[it.id] || overrides()[it.id] || cache[it.id]); }
@@ -233,27 +236,27 @@
       let s = this.pending; this.pending = null; this.set('envoi');
       if (JSON.stringify(s).length > 170000) s = Object.assign({}, s, { historique: [] }); // limite d'une cellule Google Sheets
       try {
-        const r = await fetch(CFG.syncUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'save', participant: s.participant, data: s }) });
+        const r = await fetch(CFG.syncUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'save', participant: s.participant, questionnaire: Q, data: s }) });
         const j = await r.json();
         this.set(j && j.ok ? 'ok' : 'erreur');
       } catch (e) { this.set('erreur'); this.pending = this.pending || s; clearTimeout(this.timer); this.timer = setTimeout(() => this.flush(), 30000); }
     },
     async fetchAll() {
-      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=all');
+      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=all&questionnaire=' + Q);
       const j = await r.json();
       return (j && j.data) || [];
     },
     async fetchOne(pid) {
-      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=get&participant=' + encodeURIComponent(pid));
+      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=get&questionnaire=' + Q + '&participant=' + encodeURIComponent(pid));
       const j = await r.json();
       return j && j.data ? j.data : null;
     },
   };
-  window.addEventListener('pagehide', () => { if (Sync.pending && navigator.sendBeacon) { try { navigator.sendBeacon(CFG.syncUrl, new Blob([JSON.stringify({ action: 'save', participant: Sync.pending.participant, data: Sync.pending })], { type: 'text/plain' })); Sync.pending = null; } catch (e) {} } });
+  window.addEventListener('pagehide', () => { if (Sync.pending && navigator.sendBeacon) { try { navigator.sendBeacon(CFG.syncUrl, new Blob([JSON.stringify({ action: 'save', participant: Sync.pending.participant, questionnaire: Q, data: Sync.pending })], { type: 'text/plain' })); Sync.pending = null; } catch (e) {} } });
 
   async function askPersist() { try { if (navigator.storage && navigator.storage.persist) return await navigator.storage.persist(); } catch (e) {} return false; }
 
-  window.TDM = { DB, CFG, byId, esc, nowIso, stamp, LABELS, PREFIX, SCHEMA,
+  window.TDM = { Q, DB, CFG, byId, esc, nowIso, stamp, LABELS, PREFIX, SCHEMA,
     emptyState, loadState, saveState, allLocalStates, mergeStates, validateImport,
     download, shareFile, participantJson, participantCsv,
     resolveItems, photoFor, nextCandidate, setOverride, candidates, hasPhotoState, Sync, askPersist, lsGet, lsSet };

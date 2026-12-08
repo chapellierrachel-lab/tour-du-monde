@@ -1,0 +1,159 @@
+﻿id;num;serie;nom;pays;continent;region;ville;lat;lon;categorie;categories_secondaires;type;legende;unicite;experience;destinations_similaires;contraintes;source_doc;recherche_wiki;recherche_commons
+V-0129;1;1;Honolulu;États-Unis;Amérique du Nord;Hawaï;Honolulu;21.31;-157.86;Grandes villes;Plages et îles;lieu;;unique;;;;https://en.wikipedia.org/wiki/Honolulu;Honolulu;Honolulu Waikiki Diamond Head
+V-0071;2;1;Shenzhen;Chine;Asie;Guangdong;Shenzhen;22.54;114.06;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Shenzhen;Shenzhen;Shenzhen skyline
+V-0002;3;1;Florence;Italie;Europe;Toscane;Florence;43.77;11.25;Grandes villes;Musées et œuvres d'art;lieu;;unique;;;;https://en.wikipedia.org/wiki/Florence;Florence;Florence cityscape Duomo Arno
+V-0077;4;1;Hiroshima;Japon;Asie;Chūgoku;Hiroshima;34.39;132.46;Grandes villes;Musées et œuvres d'art;lieu;;unique;;;;https://en.wikipedia.org/wiki/Hiroshima;Hiroshima;Hiroshima city
+V-0139;5;1;Cancún;Mexique;Amérique du Nord;Quintana Roo;Cancún;21.16;-86.85;Grandes villes;Plages et îles;lieu;;unique;;;;https://en.wikipedia.org/wiki/Cancún;Cancún;Cancun hotel zone beach
+V-0098;6;1;Bombay;Inde;Asie;Maharashtra;Bombay;19.08;72.88;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Mumbai;Mumbai;Mumbai Marine Drive skyline
+V-0134;7;1;Ottawa;Canada;Amérique du Nord;Ontario;Ottawa;45.42;-75.7;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Ottawa;Ottawa;Ottawa Parliament Hill
+V-0056;8;1;Tanger;Maroc;Afrique;Tanger-Tétouan;Tanger;35.78;-5.81;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Tangier;Tangier;Tangier medina port
+V-0106;9;1;Boukhara;Ouzbékistan;Asie;Boukhara;Boukhara;39.77;64.42;Grandes villes;Sites archéologiques et civilisations;lieu;;unique;;;;https://en.wikipedia.org/wiki/Bukhara;Bukhara;Bukhara old city
+V-0156;10;1;Carthagène des Indes;Colombie;Amérique du Sud;Bolívar;Carthagène;10.42;-75.55;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Cartagena,_Colombia;Cartagena, Colombia;Cartagena old town street
+V-0051;11;1;Alexandrie;Égypte;Afrique;;Alexandrie;31.2;29.92;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Alexandria;Alexandria;Alexandria corniche Qaitbay
+V-0146;12;1;Salvador de Bahia;Brésil;Amérique du Sud;Bahia;Salvador;-12.97;-38.51;Grandes villes;Festivals et événements;lieu;;unique;;;;https://en.wikipedia.org/wiki/Salvador,_Bahia;Salvador, Bahia;Salvador Bahia Pelourinho
+V-0086;13;1;Hô Chi Minh-Ville;Vietnam;Asie;;Hô Chi Minh-Ville;10.78;106.7;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Ho_Chi_Minh_City;Ho Chi Minh City;Ho Chi Minh City skyline
+V-0112;14;1;Chicago;États-Unis;Amérique du Nord;Illinois;Chicago;41.88;-87.63;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Chicago;Chicago;Chicago skyline
+V-0069;15;1;Chengdu;Chine;Asie;Sichuan;Chengdu;30.66;104.07;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Chengdu;Chengdu;Chengdu city
+V-0003;16;1;Venise;Italie;Europe;Vénétie;Venise;45.44;12.33;Grandes villes;Excursions en bateau;lieu;;unique;;;;https://en.wikipedia.org/wiki/Venice;Venice;Venice canal city view
+V-0075;17;1;Kyoto;Japon;Asie;Kansai;Kyoto;35.01;135.77;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Kyoto;Kyoto;Kyoto city Higashiyama
+V-0014;18;1;Zurich;Suisse;Europe;Zurich;Zurich;47.37;8.54;Grandes villes;Lacs, fjords et rivières;lieu;;unique;;;;https://en.wikipedia.org/wiki/Zürich;Zürich;Zurich old town Limmat
+V-0101;19;1;Calcutta;Inde;Asie;Bengale-Occidental;Calcutta;22.57;88.36;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Kolkata;Kolkata;Kolkata Howrah Bridge
+V-0131;20;1;Québec;Canada;Amérique du Nord;Québec;Québec;46.81;-71.21;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Quebec_City;Quebec City;Quebec City old town
+V-0048;21;1;Riyad;Arabie saoudite;Moyen-Orient;Riyad;Riyad;24.71;46.68;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Riyadh;Riyadh;Riyadh skyline Kingdom Centre
+V-0135;22;1;Mexico;Mexique;Amérique du Nord;;Mexico;19.43;-99.13;Grandes villes;Musées et œuvres d'art;lieu;;unique;;;;https://en.wikipedia.org/wiki/Mexico_City;Mexico City;Mexico City Zocalo cathedral
+V-0147;23;1;Buenos Aires;Argentine;Amérique du Sud;;Buenos Aires;-34.6;-58.38;Grandes villes;Spectacles et expériences immersives;lieu;;unique;;;;https://en.wikipedia.org/wiki/Buenos_Aires;Buenos Aires;Buenos Aires Obelisco Avenida 9 de Julio
+V-0050;24;1;Le Caire islamique;Égypte;Afrique;;Le Caire;30.05;31.26;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Islamic_Cairo;Islamic Cairo;Islamic Cairo minarets
+V-0031;25;1;Oslo;Norvège;Europe;;Oslo;59.91;10.75;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Oslo;Oslo;Oslo harbour city
+V-0054;26;1;Fès;Maroc;Afrique;Fès-Meknès;Fès;34.06;-4.97;Grandes villes;Artisanat, savoir-faire et rencontres;lieu;;unique;;;;https://en.wikipedia.org/wiki/Fez,_Morocco;Fez, Morocco;Fez medina view
+V-0118;27;1;La Nouvelle-Orléans;États-Unis;Amérique du Nord;Louisiane;La Nouvelle-Orléans;29.95;-90.07;Grandes villes;Spectacles et expériences immersives;lieu;;unique;;;;https://en.wikipedia.org/wiki/New_Orleans;New Orleans;New Orleans French Quarter street
+V-0065;28;1;Shanghai;Chine;Asie;Shanghai;Shanghai;31.23;121.47;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Shanghai;Shanghai;Shanghai skyline Pudong night
+V-0006;29;1;Bologne;Italie;Europe;Émilie-Romagne;Bologne;44.49;11.34;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Bologna;Bologna;Bologna towers rooftops
+V-0085;30;1;Hanoï;Vietnam;Asie;;Hanoï;21.03;105.85;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Hanoi;Hanoi;Hanoi Old Quarter Hoan Kiem
+V-0026;31;1;Bucarest;Roumanie;Europe;;Bucarest;44.43;26.1;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Bucharest;Bucharest;Bucharest Palace of the Parliament
+V-0100;32;1;Udaipur;Inde;Asie;Rajasthan;Udaipur;24.58;73.68;Grandes villes;Palais et châteaux, Lacs, fjords et rivières;lieu;;unique;;;;https://en.wikipedia.org/wiki/Udaipur;Udaipur;Udaipur Lake Pichola City Palace
+V-0155;33;1;Medellín;Colombie;Amérique du Sud;Antioquia;Medellín;6.24;-75.58;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Medellín;Medellín;Medellin city
+V-0079;34;1;Sapporo;Japon;Asie;Hokkaidō;Sapporo;43.06;141.35;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Sapporo;Sapporo;Sapporo city
+V-0136;35;1;Oaxaca;Mexique;Amérique du Nord;Oaxaca;Oaxaca;17.06;-96.73;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Oaxaca_City;Oaxaca City;Oaxaca city street
+V-0016;36;1;Genève;Suisse;Europe;Genève;Genève;46.2;6.15;Grandes villes;Lacs, fjords et rivières;lieu;;unique;;;;https://en.wikipedia.org/wiki/Geneva;Geneva;Geneva Jet d'Eau lake
+V-0133;37;1;Vancouver;Canada;Amérique du Nord;Colombie-Britannique;Vancouver;49.28;-123.12;Grandes villes;Montagnes;lieu;;unique;;;;https://en.wikipedia.org/wiki/Vancouver;Vancouver;Vancouver skyline mountains
+V-0105;38;1;Samarcande;Ouzbékistan;Asie;Samarcande;Samarcande;39.65;66.96;Grandes villes;Sites archéologiques et civilisations;lieu;;unique;;;;https://en.wikipedia.org/wiki/Samarkand;Samarkand;Samarkand city
+V-0010;39;1;Vienne;Autriche;Europe;;Vienne;48.21;16.37;Grandes villes;Palais et châteaux;lieu;;unique;;;;https://en.wikipedia.org/wiki/Vienna;Vienna;Vienna old town Stephansdom rooftops
+V-0116;40;1;Miami;États-Unis;Amérique du Nord;Floride;Miami;25.76;-80.19;Grandes villes;Plages et îles;lieu;;unique;;;;https://en.wikipedia.org/wiki/Miami;Miami;Miami skyline Biscayne
+V-0072;41;1;Macao;Chine;Asie;Macao;Macao;22.2;113.54;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Macau;Macau;Macau Ruins of St. Paul's
+V-0005;42;1;Naples;Italie;Europe;Campanie;Naples;40.85;14.27;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Naples;Naples;Naples bay Vesuvius cityscape
+V-0084;43;1;Chiang Mai;Thaïlande;Asie;Chiang Mai;Chiang Mai;18.79;98.99;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Chiang_Mai;Chiang Mai;Chiang Mai old city temple
+V-0021;44;1;Zagreb;Croatie;Europe;;Zagreb;45.81;15.98;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Zagreb;Zagreb;Zagreb upper town
+V-0097;45;1;Vieux Delhi;Inde;Asie;;Delhi;28.65;77.23;Grandes villes;Marchés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Old_Delhi;Old Delhi;Chandni Chowk Old Delhi
+V-0042;46;1;Dubaï;Émirats arabes unis;Moyen-Orient;Dubaï;Dubaï;25.2;55.27;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Dubai;Dubai;Dubai skyline Burj Khalifa
+V-0074;47;1;Tokyo;Japon;Asie;Kantō;Tokyo;35.68;139.69;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Tokyo;Tokyo;Tokyo skyline Shinjuku
+V-0058;48;1;Le Cap;Afrique du Sud;Afrique;Cap-Occidental;Le Cap;-33.92;18.42;Grandes villes;Montagnes;lieu;;unique;;;;https://en.wikipedia.org/wiki/Cape_Town;Cape Town;Cape Town city Table Mountain
+V-0109;49;1;Astana;Kazakhstan;Asie;;Astana;51.17;71.45;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Astana;Astana;Astana skyline Baiterek
+V-0049;50;1;Le Caire;Égypte;Afrique;;Le Caire;30.04;31.24;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Cairo;Cairo;Cairo skyline Nile
+V-0137;51;1;San Miguel de Allende;Mexique;Amérique du Nord;Guanajuato;San Miguel de Allende;20.91;-100.74;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/San_Miguel_de_Allende;San Miguel de Allende;San Miguel de Allende parroquia
+V-0094;52;1;Jakarta;Indonésie;Asie;Java;Jakarta;-6.2;106.85;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Jakarta;Jakarta;Jakarta skyline
+V-0114;53;1;Boston;États-Unis;Amérique du Nord;Massachusetts;Boston;42.36;-71.06;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Boston;Boston;Boston skyline
+V-0068;54;2;Xi'an;Chine;Asie;Shaanxi;Xi'an;34.26;108.94;Grandes villes;Sites archéologiques et civilisations;lieu;;unique;;;;https://en.wikipedia.org/wiki/Xi'an;Xi'an;Xi'an city wall Bell Tower
+V-0004;55;2;Milan;Italie;Europe;Lombardie;Milan;45.46;9.19;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Milan;Milan;Milan Galleria Vittorio Emanuele
+V-0035;56;2;Istanbul;Turquie;Europe / Asie;;Istanbul;41.01;28.97;Grandes villes;Temples, églises et lieux sacrés, Marchés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Istanbul;Istanbul;Istanbul skyline mosques Golden Horn
+V-0091;57;2;Malacca;Malaisie;Asie;Malacca;Malacca;2.2;102.25;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Malacca_City;Malacca City;Malacca river city
+V-0039;58;2;Moscou;Russie;Europe / Asie;;Moscou;55.75;37.62;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Moscow;Moscow;Moscow Kremlin Red Square
+V-0144;59;2;Rio de Janeiro;Brésil;Amérique du Sud;Rio de Janeiro;Rio de Janeiro;-22.91;-43.17;Grandes villes;Plages et îles;lieu;;unique;;;;https://en.wikipedia.org/wiki/Rio_de_Janeiro;Rio de Janeiro;Rio de Janeiro panorama Sugarloaf
+V-0080;60;2;Séoul;Corée du Sud;Asie;;Séoul;37.57;126.98;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Seoul;Seoul;Seoul skyline Namsan Tower
+V-0132;61;2;Toronto;Canada;Amérique du Nord;Ontario;Toronto;43.65;-79.38;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Toronto;Toronto;Toronto skyline
+V-0096;62;2;Delhi;Inde;Asie;;Delhi;28.61;77.21;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Delhi;Delhi;Delhi India Gate
+V-0150;63;2;Valparaíso;Chili;Amérique du Sud;Valparaíso;Valparaíso;-33.05;-71.62;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Valparaíso;Valparaíso;Valparaiso hills houses
+V-0018;64;2;Athènes;Grèce;Europe;Attique;Athènes;37.98;23.73;Grandes villes;Sites archéologiques et civilisations;lieu;;unique;;;;https://en.wikipedia.org/wiki/Athens;Athens;Athens city Acropolis view
+V-0055;65;2;Casablanca;Maroc;Afrique;Casablanca-Settat;Casablanca;33.59;-7.62;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Casablanca;Casablanca;Casablanca city
+V-0121;66;2;Dallas;États-Unis;Amérique du Nord;Texas;Dallas;32.78;-96.8;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Dallas;Dallas;Dallas skyline
+V-0066;67;2;Hong Kong;Chine;Asie;Hong Kong;Hong Kong;22.28;114.16;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Hong_Kong;Hong Kong;Hong Kong skyline Victoria Peak
+V-0001;68;2;Rome;Italie;Europe;Latium;Rome;41.9;12.49;Grandes villes;Sites archéologiques et civilisations, Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Rome;Rome;Rome cityscape St Peter's dome
+V-0152;69;2;Cuzco;Pérou;Amérique du Sud;Cusco;Cuzco;-13.52;-71.97;Grandes villes;Sites archéologiques et civilisations;lieu;;unique;;;;https://en.wikipedia.org/wiki/Cusco;Cusco;Cusco Plaza de Armas
+V-0076;70;2;Osaka;Japon;Asie;Kansai;Osaka;34.69;135.5;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Osaka;Osaka;Osaka city Dotonbori
+V-0046;71;2;Amman;Jordanie;Moyen-Orient;;Amman;31.95;35.93;Grandes villes;Sites archéologiques et civilisations;lieu;;unique;;;;https://en.wikipedia.org/wiki/Amman;Amman;Amman Citadel city view
+V-0108;72;2;Almaty;Kazakhstan;Asie;;Almaty;43.24;76.89;Grandes villes;Montagnes;lieu;;unique;;;;https://en.wikipedia.org/wiki/Almaty;Almaty;Almaty city mountains
+V-0063;73;2;Port-Louis;Maurice;Océan Indien;;Port-Louis;-20.16;57.5;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Port_Louis;Port Louis;Port Louis Mauritius waterfront
+V-0143;74;2;San José;Costa Rica;Amérique centrale;;San José;9.93;-84.08;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/San_José,_Costa_Rica;San José, Costa Rica;San Jose Costa Rica National Theatre
+V-0157;75;2;Quito;Équateur;Amérique du Sud;Pichincha;Quito;-0.22;-78.51;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Quito;Quito;Quito old town
+V-0030;76;2;La Valette;Malte;Europe;;La Valette;35.9;14.51;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Valletta;Valletta;Valletta skyline harbour
+V-0057;77;2;Tunis;Tunisie;Afrique;;Tunis;36.8;10.17;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Tunis;Tunis;Tunis medina
+V-0013;78;2;Budapest;Hongrie;Europe;;Budapest;47.5;19.04;Grandes villes;Thermes, bains et détente;lieu;;unique;;;;https://en.wikipedia.org/wiki/Budapest;Budapest;Budapest Danube panorama
+V-0123;79;2;Nashville;États-Unis;Amérique du Nord;Tennessee;Nashville;36.16;-86.78;Grandes villes;Spectacles et expériences immersives;lieu;;unique;;;;https://en.wikipedia.org/wiki/Nashville,_Tennessee;Nashville, Tennessee;Nashville Broadway honky tonk
+V-0148;80;2;Quartier de La Boca;Argentine;Amérique du Sud;;Buenos Aires;-34.64;-58.36;Grandes villes;Artisanat, savoir-faire et rencontres;lieu;;unique;;;;https://en.wikipedia.org/wiki/La_Boca;La Boca;Caminito La Boca
+V-0067;81;2;Chongqing;Chine;Asie;Chongqing;Chongqing;29.56;106.55;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Chongqing;Chongqing;Chongqing skyline
+V-0008;82;2;Turin;Italie;Europe;Piémont;Turin;45.07;7.69;Grandes villes;Automobile et Formule 1;lieu;;unique;;;;https://en.wikipedia.org/wiki/Turin;Turin;Turin Mole Antonelliana Alps
+V-0037;83;2;Tbilissi;Géorgie;Caucase;;Tbilissi;41.69;44.8;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Tbilisi;Tbilisi;Tbilisi old town Narikala
+V-0029;84;2;Bratislava;Slovaquie;Europe;;Bratislava;48.14;17.11;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Bratislava;Bratislava;Bratislava old town Danube
+V-0092;85;2;Singapour;Singapour;Asie;;Singapour;1.29;103.85;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Singapore;Singapore;Singapore skyline Marina Bay
+V-0017;86;2;Monaco;Monaco;Europe;;Monaco;43.74;7.42;Grandes villes;Automobile et Formule 1;lieu;;unique;;;;https://en.wikipedia.org/wiki/Monaco;Monaco;Monaco harbour Monte Carlo
+V-0038;87;2;Erevan;Arménie;Caucase;;Erevan;40.18;44.51;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Yerevan;Yerevan;Yerevan Cascade Ararat
+V-0060;88;2;Nairobi;Kenya;Afrique;;Nairobi;-1.29;36.82;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Nairobi;Nairobi;Nairobi skyline
+V-0158;89;2;Montevideo;Uruguay;Amérique du Sud;;Montevideo;-34.9;-56.16;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Montevideo;Montevideo;Montevideo city
+V-0023;90;2;Kotor;Monténégro;Europe;;Kotor;42.42;18.77;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Kotor;Kotor;Kotor old town walls
+V-0093;91;2;Yogyakarta;Indonésie;Asie;Java;Yogyakarta;-7.8;110.36;Grandes villes;Artisanat, savoir-faire et rencontres;lieu;;unique;;;;https://en.wikipedia.org/wiki/Yogyakarta;Yogyakarta;Yogyakarta city
+V-0122;92;2;Houston;États-Unis;Amérique du Nord;Texas;Houston;29.76;-95.37;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Houston;Houston;Houston skyline
+V-0020;93;2;Split;Croatie;Europe;Dalmatie;Split;43.51;16.44;Grandes villes;Plages et îles;lieu;;unique;;;;https://en.wikipedia.org/wiki/Split,_Croatia;Split, Croatia;Split Croatia riva city
+V-0064;94;2;Pékin;Chine;Asie;Pékin;Pékin;39.9;116.4;Grandes villes;Palais et châteaux;lieu;;unique;;;;https://en.wikipedia.org/wiki/Beijing;Beijing;Beijing city skyline
+V-0007;95;2;Palerme;Italie;Europe;Sicile;Palerme;38.12;13.36;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Palermo;Palermo;Palermo cathedral city
+V-0047;96;2;Djeddah historique;Arabie saoudite;Moyen-Orient;La Mecque;Djeddah;21.49;39.19;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Jeddah;Jeddah;Al-Balad Jeddah historic
+V-0024;97;2;Sarajevo;Bosnie-Herzégovine;Europe;;Sarajevo;43.86;18.41;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Sarajevo;Sarajevo;Sarajevo city view
+V-0095;98;2;Manille;Philippines;Asie;;Manille;14.59;120.98;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Manila;Manila;Manila Intramuros
+V-0033;99;2;Stockholm;Suède;Europe;;Stockholm;59.33;18.07;Grandes villes;Lacs, fjords et rivières;lieu;;unique;;;;https://en.wikipedia.org/wiki/Stockholm;Stockholm;Stockholm city view Gamla stan water
+V-0089;100;2;Phnom Penh;Cambodge;Asie;;Phnom Penh;11.56;104.93;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Phnom_Penh;Phnom Penh;Phnom Penh Royal Palace riverside
+V-0138;101;2;Mérida;Mexique;Amérique du Nord;Yucatán;Mérida;20.97;-89.62;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Mérida,_Yucatán;Mérida, Yucatán;Merida Yucatan cathedral
+V-0083;102;2;Bangkok;Thaïlande;Asie;;Bangkok;13.75;100.5;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Bangkok;Bangkok;Bangkok skyline Chao Phraya
+V-0145;103;2;São Paulo;Brésil;Amérique du Sud;São Paulo;São Paulo;-23.55;-46.63;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/São_Paulo;São Paulo;Sao Paulo skyline
+V-0034;104;2;Reykjavik;Islande;Europe;;Reykjavik;64.15;-21.94;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Reykjavík;Reykjavík;Reykjavik Hallgrimskirkja city
+V-0113;105;2;Washington;États-Unis;Amérique du Nord;District de Columbia;Washington;38.9;-77.04;Grandes villes;Musées et œuvres d'art;lieu;;unique;;;;https://en.wikipedia.org/wiki/Washington,_D.C.;Washington, D.C.;Washington DC Capitol National Mall
+V-0082;106;2;Taipei;Taïwan;Asie;;Taipei;25.03;121.57;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Taipei;Taipei;Taipei skyline
+V-0036;107;3;Antalya;Turquie;Europe / Asie;Antalya;Antalya;36.88;30.7;Grandes villes;Plages et îles;lieu;;unique;;;;https://en.wikipedia.org/wiki/Antalya;Antalya;Antalya old harbour Kaleici
+V-0070;108;3;Hangzhou;Chine;Asie;Zhejiang;Hangzhou;30.25;120.15;Grandes villes;Lacs, fjords et rivières;lieu;;unique;;;;https://en.wikipedia.org/wiki/Hangzhou;Hangzhou;Hangzhou West Lake
+V-0025;109;3;Belgrade;Serbie;Europe;;Belgrade;44.82;20.46;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Belgrade;Belgrade;Belgrade city Sava Danube
+V-0149;110;3;Santiago du Chili;Chili;Amérique du Sud;;Santiago;-33.45;-70.67;Grandes villes;Montagnes;lieu;;unique;;;;https://en.wikipedia.org/wiki/Santiago;Santiago;Santiago Chile skyline Andes
+V-0104;111;3;Oulan-Bator;Mongolie;Asie;;Oulan-Bator;47.92;106.92;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Ulaanbaatar;Ulaanbaatar;Ulaanbaatar city
+V-0015;112;3;Lucerne;Suisse;Europe;Lucerne;Lucerne;47.05;8.31;Grandes villes;Lacs, fjords et rivières;lieu;;unique;;;;https://en.wikipedia.org/wiki/Lucerne;Lucerne;Lucerne Chapel Bridge
+V-0102;113;3;Colombo;Sri Lanka;Asie;;Colombo;6.93;79.85;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Colombo;Colombo;Colombo skyline
+V-0032;114;3;Bergen;Norvège;Europe;Vestland;Bergen;60.39;5.32;Grandes villes;Lacs, fjords et rivières;lieu;;unique;;;;https://en.wikipedia.org/wiki/Bergen;Bergen;Bergen city view Floyen
+V-0103;115;3;Katmandou;Népal;Asie;;Katmandou;27.7;85.31;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Kathmandu;Kathmandu;Kathmandu Durbar Square
+V-0022;116;3;Ljubljana;Slovénie;Europe;;Ljubljana;46.05;14.51;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Ljubljana;Ljubljana;Ljubljana Triple Bridge river
+V-0140;117;3;La Havane;Cuba;Caraïbes;;La Havane;23.13;-82.38;Grandes villes;Automobile et Formule 1;lieu;;unique;;;;https://en.wikipedia.org/wiki/Havana;Havana;Havana Malecon city
+V-0126;118;3;Seattle;États-Unis;Amérique du Nord;Washington;Seattle;47.61;-122.33;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Seattle;Seattle;Seattle skyline Space Needle Rainier
+V-0090;119;3;Kuala Lumpur;Malaisie;Asie;;Kuala Lumpur;3.15;101.7;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Kuala_Lumpur;Kuala Lumpur;Kuala Lumpur skyline
+V-0062;120;3;Saint-Denis de La Réunion;La Réunion (France);Océan Indien;La Réunion;Saint-Denis;-20.88;55.45;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Saint-Denis,_Réunion;Saint-Denis, Réunion;Saint-Denis Réunion
+V-0011;121;3;Salzbourg;Autriche;Europe;Salzbourg;Salzbourg;47.8;13.04;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Salzburg;Salzburg;Salzburg old town fortress
+V-0107;122;3;Tachkent;Ouzbékistan;Asie;;Tachkent;41.3;69.24;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Tashkent;Tashkent;Tashkent city
+V-0019;123;3;Thessalonique;Grèce;Europe;Macédoine;Thessalonique;40.63;22.95;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Thessaloniki;Thessaloniki;Thessaloniki White Tower waterfront
+V-0142;124;3;Antigua;Guatemala;Amérique centrale;Sacatepéquez;Antigua;14.56;-90.73;Grandes villes;Volcans et géothermie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Antigua_Guatemala;Antigua Guatemala;Antigua Guatemala street volcano
+V-0073;125;3;Suzhou;Chine;Asie;Jiangsu;Suzhou;31.3;120.62;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Suzhou;Suzhou;Suzhou canal old town
+V-0044;126;3;Doha;Qatar;Moyen-Orient;;Doha;25.29;51.53;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Doha;Doha;Doha skyline West Bay
+V-0040;127;3;Saint-Pétersbourg;Russie;Europe / Asie;;Saint-Pétersbourg;59.94;30.31;Grandes villes;Palais et châteaux;lieu;;unique;;;;https://en.wikipedia.org/wiki/Saint_Petersburg;Saint Petersburg;Saint Petersburg canal Church of the Savior on Blood
+V-0041;128;3;Ponta Delgada (Açores);Portugal (Açores);Europe;Açores;Ponta Delgada;37.74;-25.67;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Ponta_Delgada;Ponta Delgada;Ponta Delgada city gates
+V-0141;129;3;Panama;Panama;Amérique centrale;;Panama;8.98;-79.52;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Panama_City;Panama City;Panama City skyline
+V-0053;130;3;Marrakech;Maroc;Afrique;Marrakech-Safi;Marrakech;31.63;-7.99;Grandes villes;Marchés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Marrakesh;Marrakesh;Marrakesh medina Koutoubia
+V-0125;131;3;Détroit;États-Unis;Amérique du Nord;Michigan;Détroit;42.33;-83.05;Grandes villes;Automobile et Formule 1;lieu;;unique;;;;https://en.wikipedia.org/wiki/Detroit;Detroit;Detroit skyline
+V-0153;132;3;La Paz;Bolivie;Amérique du Sud;La Paz;La Paz;-16.5;-68.15;Grandes villes;Montagnes;lieu;;unique;;;;https://en.wikipedia.org/wiki/La_Paz;La Paz;La Paz Bolivia city Illimani
+V-0059;133;3;Johannesburg;Afrique du Sud;Afrique;Gauteng;Johannesburg;-26.2;28.05;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Johannesburg;Johannesburg;Johannesburg skyline
+V-0088;134;3;Luang Prabang;Laos;Asie;Luang Prabang;Luang Prabang;19.89;102.14;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Luang_Prabang;Luang Prabang;Luang Prabang town
+V-0028;135;3;Sofia;Bulgarie;Europe;;Sofia;42.7;23.32;Grandes villes;Temples, églises et lieux sacrés;lieu;;unique;;;;https://en.wikipedia.org/wiki/Sofia;Sofia;Sofia Alexander Nevsky Cathedral
+V-0154;136;3;Bogota;Colombie;Amérique du Sud;;Bogota;4.71;-74.07;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Bogotá;Bogotá;Bogota city Monserrate
+V-0099;137;3;Jaipur;Inde;Asie;Rajasthan;Jaipur;26.91;75.79;Grandes villes;Palais et châteaux;lieu;;unique;;;;https://en.wikipedia.org/wiki/Jaipur;Jaipur;Jaipur pink city
+V-0045;138;3;Mascate;Oman;Moyen-Orient;;Mascate;23.61;58.59;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Muscat;Muscat;Muscat Mutrah corniche
+V-0151;139;3;Lima;Pérou;Amérique du Sud;;Lima;-12.05;-77.04;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Lima;Lima;Lima Miraflores coast
+V-0052;140;3;Assouan;Égypte;Afrique;Assouan;Assouan;24.09;32.9;Grandes villes;Excursions en bateau;lieu;;unique;;;;https://en.wikipedia.org/wiki/Aswan;Aswan;Aswan Nile city
+V-0130;141;3;Montréal;Canada;Amérique du Nord;Québec;Montréal;45.5;-73.57;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Montreal;Montreal;Montreal skyline Mount Royal
+V-0081;142;3;Busan;Corée du Sud;Asie;;Busan;35.18;129.08;Grandes villes;Plages et îles;lieu;;unique;;;;https://en.wikipedia.org/wiki/Busan;Busan;Busan skyline Haeundae
+V-0043;143;3;Abou Dabi;Émirats arabes unis;Moyen-Orient;Abou Dabi;Abou Dabi;24.47;54.37;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Abu_Dhabi;Abu Dhabi;Abu Dhabi skyline Corniche
+V-0119;144;3;Austin;États-Unis;Amérique du Nord;Texas;Austin;30.27;-97.74;Grandes villes;Gastronomie;lieu;;unique;;;;https://en.wikipedia.org/wiki/Austin,_Texas;Austin, Texas;Austin Texas skyline
+V-0087;145;3;Hội An;Vietnam;Asie;Quảng Nam;Hội An;15.88;108.33;Grandes villes;Artisanat, savoir-faire et rencontres;lieu;;unique;;;;https://en.wikipedia.org/wiki/Hội_An;Hội An;Hoi An old town river
+V-0012;146;3;Prague;République tchèque;Europe;Bohême;Prague;50.09;14.42;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Prague;Prague;Prague old town panorama
+V-0061;147;3;Dakar;Sénégal;Afrique;;Dakar;14.69;-17.45;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Dakar;Dakar;Dakar city
+V-0078;148;3;Kanazawa;Japon;Asie;Chūbu;Kanazawa;36.57;136.66;Grandes villes;Artisanat, savoir-faire et rencontres;lieu;;unique;;;;https://en.wikipedia.org/wiki/Kanazawa;Kanazawa;Kanazawa Higashi Chaya
+V-0027;149;3;Brașov;Roumanie;Europe;Transylvanie;Brașov;45.64;25.59;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Brașov;Brașov;Brasov old town Council Square
+V-0111;150;3;Las Vegas;États-Unis;Amérique du Nord;Nevada;Las Vegas;36.17;-115.14;Grandes villes;Spectacles et expériences immersives;lieu;;unique;;;;https://en.wikipedia.org/wiki/Las_Vegas;Las Vegas;Las Vegas skyline night
+V-0009;151;3;Vérone;Italie;Europe;Vénétie;Vérone;45.44;10.99;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Verona;Verona;Verona Adige city view
+V-0115;152;3;Philadelphie;États-Unis;Amérique du Nord;Pennsylvanie;Philadelphie;39.95;-75.17;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/Philadelphia;Philadelphia;Philadelphia skyline
+V-0120;153;3;San Antonio;États-Unis;Amérique du Nord;Texas;San Antonio;29.42;-98.49;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/San_Antonio;San Antonio;San Antonio River Walk
+V-0128;154;3;Santa Fe;États-Unis;Amérique du Nord;Nouveau-Mexique;Santa Fe;35.69;-105.94;Grandes villes;Artisanat, savoir-faire et rencontres;lieu;;unique;;;;https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico;Santa Fe, New Mexico;Santa Fe adobe
+V-0117;155;3;Orlando;États-Unis;Amérique du Nord;Floride;Orlando;28.54;-81.38;Grandes villes;Parcs d'attractions;lieu;;unique;;;;https://en.wikipedia.org/wiki/Orlando,_Florida;Orlando, Florida;Orlando Lake Eola skyline
+V-0110;156;3;New York;États-Unis;Amérique du Nord;New York;New York;40.71;-74.01;Grandes villes;;lieu;;unique;;;;https://en.wikipedia.org/wiki/New_York_City;New York City;Manhattan skyline
+V-0124;157;3;Memphis;États-Unis;Amérique du Nord;Tennessee;Memphis;35.15;-90.05;Grandes villes;Spectacles et expériences immersives;lieu;;unique;;;;https://en.wikipedia.org/wiki/Memphis,_Tennessee;Memphis, Tennessee;Memphis Beale Street
+V-0127;158;3;Denver;États-Unis;Amérique du Nord;Colorado;Denver;39.74;-104.99;Grandes villes;Montagnes;lieu;;unique;;;;https://en.wikipedia.org/wiki/Denver;Denver;Denver skyline Rocky Mountains

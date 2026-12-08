@@ -8,8 +8,21 @@ est conservé et les nouvelles propositions sont ajoutées à la fin.
 """
 import json, random, re, sys, os, csv, io, datetime
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..', 'app')
+import argparse
+_ap = argparse.ArgumentParser()
+_ap.add_argument('out', nargs='?')
+_ap.add_argument('--q', default='Q1')                 # identifiant du questionnaire
+_ap.add_argument('--prefix', default='Q1-')           # préfixe des identifiants permanents
+_ap.add_argument('--src', default=None)              # dossier des fichiers *.txt
+_ap.add_argument('--glob', default='items_')         # préfixe des fichiers sources
+_ap.add_argument('--base', default='base-q1')        # nom des exports
+_ap.add_argument('--js', default='data.js')
+_ap.add_argument('--var', default='Q1_DB')
+_ap.add_argument('--titre', default="Découverte mondiale à l'aveugle")
+_ap.add_argument('--lock', default='ids.lock.json')
+ARGS = _ap.parse_args()
+HERE = os.path.abspath(ARGS.src) if ARGS.src else os.path.dirname(os.path.abspath(__file__))
+OUT = ARGS.out or os.path.join(HERE, '..', 'app')
 VERSION_DB = '1.0.0'
 
 PAYS = {
@@ -37,7 +50,7 @@ PAYS = {
  'BZ':('Belize','Amérique centrale'),'CU':('Cuba','Caraïbes'),
  'PE':('Pérou','Amérique du Sud'),'BO':('Bolivie','Amérique du Sud'),'CL':('Chili','Amérique du Sud'),
  'AR':('Argentine','Amérique du Sud'),'BR':('Brésil','Amérique du Sud'),'CO':('Colombie','Amérique du Sud'),
- 'EC':('Équateur','Amérique du Sud'),
+ 'EC':('Équateur','Amérique du Sud'),'UY':('Uruguay','Amérique du Sud'),'MC':('Monaco','Europe'),'SN':('Sénégal','Afrique'),
 }
 
 CATEGORIES = {
@@ -118,7 +131,7 @@ COMMONS_FIRST_WIKI = set('''Aurora|Killer whale|Humpback whale|Dog sled|Glacier 
 def parse():
     rows = []
     for fn in sorted(os.listdir(HERE)):
-        if not (fn.startswith('items_') and fn.endswith('.txt')):
+        if not (fn.startswith(ARGS.glob) and fn.endswith('.txt')):
             continue
         for ln, line in enumerate(open(os.path.join(HERE, fn), encoding='utf-8'), 1):
             line = line.rstrip('\n')
@@ -151,6 +164,7 @@ def order_mix(items, seed=20270701):
     """Ordre d'affichage mélangé : jamais deux fois de suite la même catégorie ni le même continent,
     même pays au plus une fois sur 12 photos (dans la mesure du possible)."""
     rnd = random.Random(seed)
+    uniform = len(set(i['cat'] for i in items)) == 1
     pool = items[:]
     rnd.shuffle(pool)
     out = []
@@ -161,10 +175,10 @@ def order_mix(items, seed=20270701):
             for it in pool:
                 if out:
                     last = out[-1]
-                    if relax < 3 and it['cat'] == last['cat']: continue
+                    if relax < 3 and not uniform and it['cat'] == last['cat']: continue
                     if relax < 2 and PAYS[it['cc']][1] == PAYS[last['cc']][1]: continue
                     if relax < 1 and any(o['cc'] == it['cc'] for o in out[-12:]): continue
-                    if relax < 2 and any(o['cat'] == it['cat'] for o in out[-3:]): continue
+                    if relax < 2 and not uniform and any(o['cat'] == it['cat'] for o in out[-3:]): continue
                 cands.append(it)
             if cands:
                 # privilégier les pays très représentés pour ne pas les retrouver tous à la fin
@@ -188,14 +202,14 @@ def main():
         seen[k] = r
         if r['wiki'] and sum(1 for x in rows if x['wiki'] == r['wiki']) > 1:
             raise SystemExit('Article Wikipédia utilisé deux fois : ' + r['wiki'])
-    lockf = os.path.join(HERE, 'ids.lock.json')
+    lockf = os.path.join(HERE, ARGS.lock)
     lock = json.load(open(lockf, encoding='utf-8')) if os.path.exists(lockf) else {'ids': {}, 'ordre': []}
-    nxt = max([int(v[3:]) for v in lock['ids'].values()] + [0]) + 1
+    nxt = max([int(v[len(ARGS.prefix):]) for v in lock['ids'].values()] + [0]) + 1
     new = []
     for r in rows:
         k = key(r)
         if k not in lock['ids']:
-            lock['ids'][k] = 'Q1-%04d' % nxt; nxt += 1
+            lock['ids'][k] = ARGS.prefix + '%04d' % nxt; nxt += 1
             new.append(r)
         r['id'] = lock['ids'][k]
     byid = {r['id']: r for r in rows}
@@ -239,7 +253,7 @@ def main():
             'photo_recherche': {'wiki': r['wiki'], 'commons': r['q'], 'priorite': 'commons' if commons_first else 'wiki'},
         })
     meta = {
-        'projet': 'TDM-FAMILLE-2027', 'questionnaire': 'Q1', 'titre': 'Découverte mondiale à l\'aveugle',
+        'projet': 'TDM-FAMILLE-2027', 'questionnaire': ARGS.q, 'titre': ARGS.titre,
         'version_base': VERSION_DB, 'genere_le': datetime.date.today().isoformat(),
         'nb_propositions': len(items), 'nb_series': n_series,
         'participants': [{'id': 'P1', 'nom': 'Rachel'}, {'id': 'P2', 'nom': 'Cédric'}, {'id': 'P3', 'nom': 'Angelina'}, {'id': 'P4', 'nom': 'Matthew'}],
@@ -250,9 +264,9 @@ def main():
     }
     db = {'meta': meta, 'items': items}
     os.makedirs(OUT, exist_ok=True)
-    js = 'window.Q1_DB = ' + json.dumps(db, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
-    open(os.path.join(OUT, 'data.js'), 'w', encoding='utf-8').write(js)
-    json.dump(db, open(os.path.join(OUT, 'base-q1.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    js = 'window.' + ARGS.var + ' = ' + json.dumps(db, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n'
+    open(os.path.join(OUT, ARGS.js), 'w', encoding='utf-8').write(js)
+    json.dump(db, open(os.path.join(OUT, ARGS.base + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # CSV de la base
     buf = io.StringIO()
     w = csv.writer(buf, delimiter=';')
@@ -260,7 +274,7 @@ def main():
     w.writerow(cols)
     for it in items:
         w.writerow([it['id'], it['num'], it['serie'], it['nom'], it['pays'], it['continent'], it['region'] or '', it['ville'] or '', it['coord'][0], it['coord'][1], it['categorie_label'], ', '.join(CATEGORIES[c] for c in it['categories_secondaires']), it['type'], it['legende'] or '', it['unicite'], it['experience_label'] or '', ', '.join(it['destinations_similaires']), it['contraintes'] or '', it['source_doc'] or '', it['photo_recherche']['wiki'] or '', it['photo_recherche']['commons']])
-    open(os.path.join(OUT, 'base-q1.csv'), 'w', encoding='utf-8-sig').write(buf.getvalue())
+    open(os.path.join(OUT, ARGS.base + '.csv'), 'w', encoding='utf-8-sig').write(buf.getvalue())
     # stats
     from collections import Counter
     print('Propositions :', len(items), '| nouvelles :', len(new), '| séries :', items[-1]['serie'])

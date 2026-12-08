@@ -3,7 +3,11 @@
 'use strict';
 const T = window.TDM, DB = T.DB, ITEMS = DB.items, N = ITEMS.length;
 const $ = s => document.querySelector(s);
-const LIBRES = [
+const LIBRES = DB.meta.questionnaire === 'QV' ? [
+  'Y a-t-il une ville que tu rêves de découvrir et qui n\'était pas dans les photos ?',
+  'Qu\'est-ce qui te plaît le plus quand tu visites une grande ville ?',
+  'Y a-t-il un type de ville ou d\'ambiance que tu préfères éviter ?',
+] : [
   'Quels sont les trois rêves de voyage que tu aimerais absolument réaliser ?',
   'Y a-t-il une activité que tu aimerais apprendre pendant ce voyage ?',
   'Y a-t-il un pays, une ville ou un endroit que tu rêves de découvrir et que tu n\'as pas reconnu dans les photographies ?',
@@ -258,8 +262,8 @@ document.addEventListener('click', async e => {
       if (missing && !(await confirmBox('Il te reste ' + missing + ' photo(s) sans réponse. Les photos passées ne comptent pas comme « pas du tout ». Terminer quand même ? Tu pourras toujours y revenir.'))) return;
       S.termine = true; persist(); show('save'); break;
     }
-    case 'share-json': if (S) T.shareFile('tour-du-monde_Q1_' + S.nom + '_' + T.stamp() + '.json', T.participantJson(S), 'application/json', 'Réponses de ' + S.nom); break;
-    case 'dl-csv': if (S) T.download('tour-du-monde_Q1_' + S.nom + '_' + T.stamp() + '.csv', T.participantCsv(S), 'text/csv'); break;
+    case 'share-json': if (S) T.shareFile('tour-du-monde_' + DB.meta.questionnaire + '_' + S.nom + '_' + T.stamp() + '.json', T.participantJson(S), 'application/json', 'Réponses de ' + S.nom); break;
+    case 'dl-csv': if (S) T.download('tour-du-monde_' + DB.meta.questionnaire + '_' + S.nom + '_' + T.stamp() + '.csv', T.participantCsv(S), 'text/csv'); break;
     case 'sync-restore': {
       if (!S) return;
       try {

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="icon-192.png">
+<title>Tableau de bord villes — Tour du monde</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+/*
+VOICE  : bureau d'études du voyage : clair, précis, chaleureux.
+IDEA   : le carnet de préparation d'une expédition, onglets comme des intercalaires.
+PICTURE: la carte du monde des coups de cœur et les classements ; chaque ligne ouvre la photo.
+COLOUR : sable #f3ead8, encre #14211f, corail #ff6a4d, vert-nuit #0f2226 pour l'en-tête.
+TYPE/LAYOUT : Fraunces + Figtree ; en-tête, intercalaires, contenu jusqu'à 1240 px.
+*/
+:root{--sand:#f3ead8;--paper:#fffdf7;--ink:#14211f;--muted:#5d6b68;--coral:#ff6a4d;--night:#0f2226;--line:#e2d7c1;--ok:#2f9e6e;--warn:#e0a43a;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sand);color:var(--ink);font:15.5px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+header.top{background:var(--night);color:var(--sand);padding:22px max(4vw,16px) 0}
+.top h1{font-size:clamp(26px,4vw,38px)}
+.top p{margin:4px 0 14px;color:#c9d3cf}
+.src{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-bottom:14px}
+.btn{border:0;border-radius:12px;background:var(--coral);color:#fff;font:600 14px Figtree,sans-serif;min-height:42px;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:transparent;border:1.5px solid #bfb196;color:var(--ink)}
+.top .btn.ghost{color:var(--sand);border-color:rgba(243,234,216,.45)}
+.btn.small{min-height:34px;font-size:13px;padding:0 10px}
+.file{position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding:0 max(4vw,16px);background:var(--night)}
+nav.tabs button{flex:none;border:0;background:#1d3a40;color:#c9d3cf;font:600 14px Figtree,sans-serif;padding:10px 14px;border-radius:10px 10px 0 0;cursor:pointer;min-height:44px}
+nav.tabs button.on{background:var(--sand);color:var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 80px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card h3{font-size:18px;margin-bottom:8px}
+.big{font:600 34px/1 Fraunces,Georgia,serif}
+.muted{color:var(--muted);font-size:14px}
+.bar{height:8px;background:#ece3d0;border-radius:4px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--coral)}
+section.tab{display:none}section.tab.on{display:block}
+section.tab>h2{font-size:26px;margin:6px 0 4px}
+section.tab>p.lead{color:var(--muted);margin:0 0 16px;max-width:820px}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#efe5d1;font-weight:700;font-size:13px}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.click{cursor:pointer}tr.click:hover td{background:#fff5e6}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:1px 8px;border-radius:20px;font-size:12px;background:#efe5d1;margin:1px 2px 1px 0;white-space:nowrap}
+.v{display:inline-grid;place-items:center;width:26px;height:24px;border-radius:6px;font-weight:700;font-size:13px}
+.v0{background:#e9e3d6;color:#6b675e}.v1{background:#f9dccb;color:#8a4a2c}.v2{background:#ffab92;color:#5c200f}.v3{background:var(--coral);color:#fff}.vx{background:transparent;color:#b9ae98}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}
+.heat td{text-align:center;font-variant-numeric:tabular-nums}
+#map{height:min(70vh,560px);border-radius:16px;border:1px solid var(--line)}
+.sub h3{font-size:19px;margin:22px 0 8px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 14px}
+select,input[type=search],input[type=text]{font:15px Figtree,sans-serif;min-height:40px;border-radius:10px;border:1px solid #bfb196;padding:0 10px;background:var(--paper)}
+.ph{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:12px}
+.ph .c{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:12.5px}
+.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#ddd;display:block;cursor:pointer}
+.ph .c div{padding:8px}
+.ph .c.bad{outline:3px solid #b3261e}
+.ph .c.dup{outline:3px solid var(--warn)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;z-index:2000;padding:12px}
+.modal[hidden]{display:none}
+.modal .box{background:var(--paper);border-radius:18px;max-width:900px;width:100%;max-height:92vh;overflow:auto}
+.modal img{width:100%;max-height:60vh;object-fit:contain;background:#111;display:block}
+.modal .in{padding:16px}
+.dec{display:flex;gap:6px;flex-wrap:wrap}
+.dec button{border:1px solid #bfb196;background:var(--paper);border-radius:20px;padding:4px 10px;font:600 13px Figtree,sans-serif;cursor:pointer;min-height:32px}
+.dec button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{background:#fff3d6;border:1px solid #f0d49a;border-radius:12px;padding:10px 14px;margin:10px 0;font-size:14px}
+textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,monospace;border-radius:10px;border:1px solid #bfb196;padding:10px;min-height:160px}
+.prog{font-size:14px;color:var(--muted);margin-left:6px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Tableau de bord — Grandes villes</h1>
+  <p>Réservé à l'analyse : ne pas montrer aux participants avant qu'ils aient terminé.</p>
+  <div class="src">
+    <label class="btn file">Importer des fichiers de réponses<input type="file" id="files" accept=".json,application/json" multiple></label>
+    <button class="btn ghost" id="useLocal">Profils de cet appareil</button>
+    <button class="btn ghost" id="useSync" hidden>Sauvegarde en ligne</button>
+    <button class="btn ghost" id="clearData">Vider le tableau de bord</button>
+    <span id="srcInfo" class="prog"></span>
+  </div>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<main id="main">
+  <section class="tab" id="t-prog"></section>
+  <section class="tab" id="t-fam"></section>
+  <section class="tab" id="t-pers"></section>
+  <section class="tab" id="t-pays"></section>
+  <section class="tab" id="t-carte"><h2>Carte des coups de cœur</h2><p class="lead">Chaque point est une photo. Couleur : intérêt moyen de la famille. Taille : nombre de « À la folie ». Clique pour voir la photo et les réponses.</p><div class="filters"><label>Afficher <select id="mapFilter"><option value="all">toutes les photos notées</option><option value="fam">appréciées par au moins 3 personnes</option><option value="P1">coups de cœur de Rachel</option><option value="P2">coups de cœur de Cédric</option><option value="P3">coups de cœur d'Angelina</option><option value="P4">coups de cœur de Matthew</option></select></label></div><div id="map"></div></section>
+  <section class="tab" id="t-exp"></section>
+  <section class="tab" id="t-simul"></section>
+  <section class="tab" id="t-conf"></section>
+  <section class="tab" id="t-libres"></section>
+  <section class="tab" id="t-photos"></section>
+  <section class="tab" id="t-export"></section>
+</main>
+<div class="modal" id="modal" hidden><div class="box" id="mbox"></div></div>
+<script>window.TDM_Q = 'QV';</script>
+<script src="config.js"></script>
+<script src="data-villes.js"></script>
+<script src="photos-villes.js"></script>
+<script src="common.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="dash.js"></script>
+</body>
+</html>

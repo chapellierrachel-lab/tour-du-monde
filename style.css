@@ -115,3 +115,4 @@ h1{font-size:clamp(32px,9vw,48px);letter-spacing:.01em;text-wrap:balance}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:4px}
 .cell{border:0;border-radius:7px;min-height:36px;font-size:12px;color:var(--ink)}
 .cell.cur{outline:2.5px solid var(--coral);outline-offset:1px}
+a.link{display:inline-block}

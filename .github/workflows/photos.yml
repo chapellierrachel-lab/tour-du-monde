@@ -17,7 +17,9 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install requests pillow
       - name: Exécuter la commande
-        run: python outils/photos_pipeline.py $(cat outils/photos/commande.txt)
+        run: |
+          read JEU CMD ARGS < outils/photos/commande.txt
+          JEU=$JEU python outils/photos_pipeline.py $CMD $ARGS
       - name: Enregistrer le résultat
         run: |
           git config user.name "photos-bot"

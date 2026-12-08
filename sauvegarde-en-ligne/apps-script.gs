@@ -34,7 +34,9 @@ function doPost(e) {
     if (body.action !== 'save' || PARTICIPANTS.indexOf(body.participant) < 0) return json_({ ok: false, error: 'requête invalide' });
     const s = body.data;
     if (!s || s.schema !== 'tdm-reponses/1' || s.participant !== body.participant) return json_({ ok: false, error: 'données invalides' });
-    const cur = readState_(body.participant);
+    const key = (body.questionnaire || 'Q1') + ':' + body.participant;
+    if (s.questionnaire !== (body.questionnaire || 'Q1')) return json_({ ok: false, error: 'questionnaire incohérent' });
+    const cur = readState_(key);
     // fusion prudente : on garde, pour chaque photo, la réponse la plus récente
     if (cur.data) {
       for (const id in cur.data.reponses) {
@@ -51,9 +53,9 @@ function doPost(e) {
     if (txt.length > 180000) return json_({ ok: false, error: 'sauvegarde trop volumineuse' });
     const n = Object.keys(s.reponses || {}).length;
     const sh = sheet_('etat', []);
-    const row = [body.participant, new Date().toISOString(), n].concat(parts);
+    const row = [key, new Date().toISOString(), n].concat(parts);
     if (cur.row) sh.getRange(cur.row, 1, 1, row.length).setValues([row]); else sh.appendRow(row);
-    sheet_('historique', ['date', 'participant', 'nb_reponses']).appendRow([new Date().toISOString(), body.participant, n]);
+    sheet_('historique', ['date', 'participant', 'nb_reponses']).appendRow([new Date().toISOString(), key, n]);
     return json_({ ok: true, nb_reponses: n });
   } catch (err) {
     return json_({ ok: false, error: String(err) });
@@ -64,7 +66,8 @@ function doPost(e) {
 
 function doGet(e) {
   const a = e.parameter.action;
-  if (a === 'get') return json_({ ok: true, data: readState_(e.parameter.participant).data });
-  if (a === 'all') return json_({ ok: true, data: PARTICIPANTS.map(p => readState_(p).data).filter(Boolean) });
+  const q = e.parameter.questionnaire || 'Q1';
+  if (a === 'get') return json_({ ok: true, data: readState_(q + ':' + e.parameter.participant).data });
+  if (a === 'all') return json_({ ok: true, data: PARTICIPANTS.map(p => readState_(q + ':' + p).data).filter(Boolean) });
   return json_({ ok: true, info: 'Sauvegarde du questionnaire Notre tour du monde' });
 }
