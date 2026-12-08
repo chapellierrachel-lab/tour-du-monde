@@ -216,19 +216,29 @@ function renderSave() {
       'Elles peuvent toutefois disparaître si tu effaces les données du navigateur, utilises la navigation privée, ou (sur iPhone) si le site n\'est pas ouvert pendant plusieurs semaines. Ajoute l\'application à l\'écran d\'accueil et envoie régulièrement ton fichier de sauvegarde.' +
       (T.Sync.enabled ? ' Une copie est aussi envoyée automatiquement à la sauvegarde en ligne de la famille.' : '');
   });
+  if (S) {
+    const code = T.toCode(S);
+    $('#codeTxt').value = code;
+    $('#waLink').href = 'https://wa.me/?text=' + encodeURIComponent(shareMsg(code));
+  }
   $('#syncBox').hidden = !T.Sync.enabled;
   if (T.Sync.enabled) $('#syncTxt').textContent = 'Chaque réponse est aussi copiée dans le tableur Google de la famille. État : ' + ({ ok: 'à jour ✓', envoi: 'envoi en cours…', erreur: 'échec du dernier envoi (nouvel essai automatique)', attente: 'en attente' }[T.Sync.status] || T.Sync.status);
 }
-async function importFile(file) {
+function shareMsg(code) {
+  const n = Object.keys(S.reponses).length;
+  return 'Réponses de ' + S.nom + ' — ' + DB.meta.titre + ' (' + n + '/' + N + ' photos). Code à coller dans le tableau de bord :\n' + code;
+}
+async function importFile(file) { return importText(await file.text()); }
+async function importText(text) {
   const msg = $('#importMsg'); msg.className = 'msg'; msg.textContent = '';
   try {
-    const obj = JSON.parse(await file.text());
+    const obj = T.parseAny(text);
     const err = T.validateImport(obj);
     if (err) throw new Error(err);
     const target = T.loadState(obj.participant);
     const nom = DB.meta.participants.find(p => p.id === obj.participant).nom;
     if (S && S.participant !== obj.participant && !(await confirmBox('Ce fichier contient les réponses de ' + nom + '. L\'importer dans le profil de ' + nom + ' ?'))) return;
-    const merged = target ? T.mergeStates(target, obj) : obj;
+    const merged = target ? (obj.cree_le && Object.values(obj.reponses).some(r => r.via === 'code') ? T.mergeCode(target, obj) : T.mergeStates(target, obj)) : obj;
     if (!T.saveState(merged)) throw new Error('Enregistrement impossible sur cet appareil.');
     if (!S || S.participant === merged.participant) S = merged;
     T.lsSet(LAST_KEY, merged.participant);
@@ -236,6 +246,14 @@ async function importFile(file) {
     renderSave();
   } catch (e) { msg.className = 'msg err'; msg.textContent = 'Import impossible : ' + e.message; }
   $('#importFile').value = '';
+}
+
+function copyCode() {
+  if (!S) return;
+  const ta = $('#codeTxt'); ta.value = T.toCode(S); ta.closest('details').open = true;
+  const done = ok => { $('#codeMsg').className = 'msg ' + (ok ? 'ok' : ''); $('#codeMsg').textContent = ok ? '✓ Code copié : colle-le dans un message WhatsApp à Rachel.' : 'Sélectionne le code ci-dessous, copie-le et colle-le dans un message.'; };
+  const fallback = () => { ta.focus(); ta.select(); ta.setSelectionRange(0, ta.value.length); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} done(ok); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(shareMsg(ta.value)).then(() => done(true), fallback); else fallback();
 }
 
 /* ---------- événements ---------- */
@@ -262,6 +280,14 @@ document.addEventListener('click', async e => {
       if (missing && !(await confirmBox('Il te reste ' + missing + ' photo(s) sans réponse. Les photos passées ne comptent pas comme « pas du tout ». Terminer quand même ? Tu pourras toujours y revenir.'))) return;
       S.termine = true; persist(); show('save'); break;
     }
+    case 'share-code': {
+      if (!S) return;
+      const code = T.toCode(S);
+      try { if (navigator.share) { await navigator.share({ text: shareMsg(code) }); break; } } catch (err) { if (err && err.name === 'AbortError') break; }
+      copyCode(); break;
+    }
+    case 'copy-code': copyCode(); break;
+    case 'paste-import': importText($('#pasteTxt').value).then(() => { if ($('#importMsg').classList.contains('ok')) $('#pasteTxt').value = ''; }); break;
     case 'share-json': if (S) T.shareFile('tour-du-monde_' + DB.meta.questionnaire + '_' + S.nom + '_' + T.stamp() + '.json', T.participantJson(S), 'application/json', 'Réponses de ' + S.nom); break;
     case 'dl-csv': if (S) T.download('tour-du-monde_' + DB.meta.questionnaire + '_' + S.nom + '_' + T.stamp() + '.csv', T.participantCsv(S), 'text/csv'); break;
     case 'sync-restore': {

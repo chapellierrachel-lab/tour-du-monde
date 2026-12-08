@@ -444,7 +444,9 @@ $('#files').onchange = async e => {
   const msgs = [];
   for (const f of e.target.files) {
     try {
-      const o = JSON.parse(await f.text());
+      const txt = await f.text();
+      if (!txt.trim().startsWith('{')) { msgs.push(f.name + ' : ' + importCodes(txt).join(', ')); continue; }
+      const o = JSON.parse(txt);
       if (o.format === 'tdm-projet/1') { (o.reponses || []).forEach(s => { if (!T.validateImport(s)) addState(s); }); if (o.decisions) DEC.pays = Object.assign({}, o.decisions, DEC.pays); (o.reves_a_preserver || []).forEach(id => DEC.reves[id] = true); saveDec(); msgs.push(f.name + ' : sauvegarde générale importée'); continue; }
       const err = T.validateImport(o); if (err) throw new Error(err);
       addState(o); msgs.push(f.name + ' : ' + nom(o.participant) + ' ✓');
@@ -452,6 +454,21 @@ $('#files').onchange = async e => {
   }
   persistImports(); e.target.value = '';
   renderAll(); $('#srcInfo').textContent = msgs.join(' · ');
+};
+function importCodes(text) {
+  const re = /TDM1\.[A-Z0-9]+\.P[1-4]\.[0-3s-]+\.[A-Za-z0-9_-]*\.[01]/g;
+  const codes = String(text || '').replace(/\s+/g, ' ').match(re) || [];
+  const msgs = [];
+  for (const c of codes) {
+    try { const s = T.fromCode(c); addState(s); msgs.push(nom(s.participant) + ' : ' + Object.keys(s.reponses).length + ' réponses ✓'); }
+    catch (e) { msgs.push('Code refusé : ' + e.message); }
+  }
+  return codes.length ? msgs : ['Aucun code reconnu (il commence par TDM1.)'];
+}
+$('#pasteCodes').onclick = () => {
+  openBox('<div class="in"><h3>Coller des codes de réponses</h3><p class="muted">Dans WhatsApp, appuie longuement sur le message reçu → Copier, puis colle-le ici. Tu peux coller plusieurs messages à la suite.</p><textarea id="codesIn" rows="8"></textarea><p><button class="btn" id="codesGo">Importer</button> <button class="btn ghost" id="codesClose">Fermer</button></p><p id="codesMsg" class="muted"></p></div>');
+  $('#codesClose').onclick = closeBox;
+  $('#codesGo').onclick = () => { const m = importCodes($('#codesIn').value); persistImports(); renderAll(); $('#codesMsg').textContent = m.join(' · '); $('#srcInfo').textContent = m.join(' · '); };
 };
 $('#useLocal').onclick = () => { const l = T.allLocalStates(); l.forEach(addState); persistImports(); renderAll(); $('#srcInfo').textContent = l.length + ' profil(s) local(aux) chargé(s)'; };
 if (T.Sync.enabled) {

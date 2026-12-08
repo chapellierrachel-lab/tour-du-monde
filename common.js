@@ -79,7 +79,7 @@
   }
   async function shareFile(name, text, mime, title) {
     try {
-      const f = new File([text], name, { type: mime || 'application/json' });
+      const f = new File([text], name, { type: (mime && mime !== 'application/json') ? mime : 'text/plain' });
       if (navigator.canShare && navigator.canShare({ files: [f] })) {
         await navigator.share({ files: [f], title: title || name });
         return true;
@@ -100,6 +100,47 @@
       else if (s.passees[it.id]) rows.push([it.id, it.num, it.serie, '', 'passée', s.passees[it.id], ''].join(';'));
     }
     return '﻿' + rows.join('\n');
+  }
+
+  /* ---------- Code de transfert (texte court, envoyable par WhatsApp) ----------
+     Format : TDM1.<questionnaire>.<participant>.<réponses>.<libres>.<termine>
+     <réponses> : un caractère par photo dans l'ordre d'affichage : 0-3 = réponse, s = passée, - = rien.
+     <libres> : JSON {q1:"…"} encodé en base64 (UTF-8, variante URL). */
+  const b64e = str => { const b = new TextEncoder().encode(str); let bin = ''; b.forEach(x => bin += String.fromCharCode(x)); return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+  const b64d = str => { str = str.replace(/-/g, '+').replace(/_/g, '/'); while (str.length % 4) str += '='; const bin = atob(str); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); };
+  function toCode(s) {
+    const ans = DB.items.map(it => { const r = s.reponses[it.id]; return r ? String(r.v) : s.passees[it.id] ? 's' : '-'; }).join('');
+    const lib = {}; for (const [k, v] of Object.entries(s.libres || {})) if ((v.texte || '').trim()) lib[k] = v.texte;
+    return ['TDM1', DB.meta.questionnaire, s.participant, ans, Object.keys(lib).length ? b64e(JSON.stringify(lib)) : '', s.termine ? '1' : '0'].join('.');
+  }
+  function fromCode(code) {
+    const m = String(code || '').replace(/\s+/g, '').match(/TDM1\.([A-Z0-9]+)\.(P[1-4])\.([0-3s-]+)\.([A-Za-z0-9_-]*)\.([01])/);
+    if (!m) return null;
+    if (m[1] !== DB.meta.questionnaire) throw new Error('ce code concerne un autre questionnaire (' + m[1] + ')');
+    if (m[3].length !== DB.items.length) throw new Error('code incomplet (' + m[3].length + ' réponses au lieu de ' + DB.items.length + ')');
+    const s = emptyState(m[2]); const t = nowIso();
+    DB.items.forEach((it, i) => { const c = m[3][i]; if (/[0-3]/.test(c)) s.reponses[it.id] = { v: +c, t, photo: null, via: 'code' }; else if (c === 's') s.passees[it.id] = t; });
+    if (m[4]) { const lib = JSON.parse(b64d(m[4])); for (const [k, v] of Object.entries(lib)) s.libres[k] = { question: '', texte: v, t }; }
+    s.termine = m[5] === '1'; s.cree_le = t;
+    return s;
+  }
+  /* Lit un texte collé ou un fichier : sauvegarde JSON ou code de transfert. */
+  function parseAny(text) {
+    const t = String(text || '').trim();
+    if (t.startsWith('{')) return JSON.parse(t);
+    const s = fromCode(t);
+    if (!s) throw new Error('texte non reconnu (ni fichier de sauvegarde, ni code de transfert)');
+    return s;
+  }
+  /* Fusion d'un code : le code ne contient pas d'horodatage, ses réponses ne remplacent pas une réponse déjà présente plus récente que l'import. */
+  function mergeCode(target, s) {
+    if (!target) return s;
+    const out = JSON.parse(JSON.stringify(target));
+    for (const [id, r] of Object.entries(s.reponses)) if (!out.reponses[id]) { out.reponses[id] = r; delete out.passees[id]; }
+    for (const [id, t] of Object.entries(s.passees)) if (!out.reponses[id] && !out.passees[id]) out.passees[id] = t;
+    for (const [k, v] of Object.entries(s.libres)) if (!out.libres[k] || !(out.libres[k].texte || '').trim()) out.libres[k] = Object.assign({}, v, { question: (out.libres[k] || {}).question || '' });
+    out.termine = out.termine || s.termine;
+    return out;
   }
 
   /* ---------- Photos (Wikipédia / Wikimedia Commons) ---------- */
@@ -256,7 +297,7 @@
 
   async function askPersist() { try { if (navigator.storage && navigator.storage.persist) return await navigator.storage.persist(); } catch (e) {} return false; }
 
-  window.TDM = { Q, DB, CFG, byId, esc, nowIso, stamp, LABELS, PREFIX, SCHEMA,
+  window.TDM = { toCode, fromCode, parseAny, mergeCode, Q, DB, CFG, byId, esc, nowIso, stamp, LABELS, PREFIX, SCHEMA,
     emptyState, loadState, saveState, allLocalStates, mergeStates, validateImport,
     download, shareFile, participantJson, participantCsv,
     resolveItems, photoFor, nextCandidate, setOverride, candidates, hasPhotoState, Sync, askPersist, lsGet, lsSet };

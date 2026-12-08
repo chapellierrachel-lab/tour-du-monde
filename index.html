@@ -88,15 +88,27 @@
   <div class="page">
     <div id="doneMsg" class="done" hidden></div>
     <div id="saveWho" class="muted"></div>
-    <h3>Envoyer mes réponses</h3>
-    <p class="muted">Crée un fichier avec toutes tes réponses. Sur téléphone, tu peux l'envoyer directement par WhatsApp à Rachel. Fais-le de temps en temps : c'est ta copie de sécurité.</p>
-    <div class="row gap">
-      <button class="btn" data-act="share-json">Envoyer / enregistrer (fichier JSON)</button>
-      <button class="btn ghost" data-act="dl-csv">Télécharger en CSV (tableur)</button>
+    <h3>Envoyer mes réponses à Rachel</h3>
+    <p class="muted">Le plus simple : envoie ton code de réponses par WhatsApp. C'est un message texte, pas besoin de fichier. Fais-le de temps en temps : c'est aussi ta copie de sécurité.</p>
+    <div class="row gap wrap">
+      <a class="btn" id="waLink" href="#" target="_blank" rel="noopener">Envoyer par WhatsApp</a>
+      <button class="btn ghost" data-act="share-code">Partager…</button>
+      <button class="btn ghost" data-act="copy-code">Copier le code</button>
     </div>
-    <h3>Récupérer une sauvegarde</h3>
-    <p class="muted">Pour continuer sur un autre appareil ou restaurer tes réponses : choisis un fichier JSON exporté auparavant. Les réponses sont fusionnées (la plus récente l'emporte), rien n'est effacé.</p>
-    <label class="btn ghost file">Importer un fichier JSON<input type="file" id="importFile" accept=".json,application/json"></label>
+    <div id="codeMsg" class="msg" role="status"></div>
+    <details class="codebox"><summary>Voir mon code de réponses</summary><textarea id="codeTxt" readonly rows="5"></textarea></details>
+    <p class="muted">Autres formats :</p>
+    <div class="row gap wrap">
+      <button class="btn ghost small" data-act="share-json">Fichier de sauvegarde complet (JSON)</button>
+      <button class="btn ghost small" data-act="dl-csv">Tableur (CSV)</button>
+    </div>
+    <h3>Récupérer des réponses</h3>
+    <p class="muted">Pour continuer sur un autre appareil ou restaurer des réponses : colle ici un code de réponses (ou le contenu d'une sauvegarde), ou choisis un fichier. Rien n'est effacé : les réponses sont ajoutées à celles déjà présentes.</p>
+    <textarea id="pasteTxt" rows="3" placeholder="Colle ici le code qui commence par TDM1…"></textarea>
+    <div class="row gap wrap" style="margin-top:8px">
+      <button class="btn" data-act="paste-import">Importer le code collé</button>
+      <label class="btn ghost file">Choisir un fichier<input type="file" id="importFile" accept=".json,.txt,application/json,text/plain"></label>
+    </div>
     <div id="importMsg" class="msg" role="status"></div>
     <div id="syncBox" hidden>
       <h3>Sauvegarde en ligne</h3>

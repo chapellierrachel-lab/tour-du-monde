@@ -116,3 +116,7 @@ h1{font-size:clamp(32px,9vw,48px);letter-spacing:.01em;text-wrap:balance}
 .cell{border:0;border-radius:7px;min-height:36px;font-size:12px;color:var(--ink)}
 .cell.cur{outline:2.5px solid var(--coral);outline-offset:1px}
 a.link{display:inline-block}
+
+#save textarea{width:100%;border:1px solid #cfc3aa;border-radius:12px;padding:10px;font:14px/1.4 ui-monospace,Menlo,monospace;background:#fffdf7;color:var(--ink);word-break:break-all}
+.codebox{margin-top:10px}.codebox summary{cursor:pointer;color:var(--muted);padding:6px 0}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
