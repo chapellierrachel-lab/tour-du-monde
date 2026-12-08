@@ -212,7 +212,6 @@ US | United States Capitol | United States Capitol | Capitole des États-Unis | 
 US | Gateway Arch | Gateway Arch St. Louis | Gateway Arch | Missouri | Saint-Louis | 38.62 | -90.18 | MONU | | | |
 US | Space Needle | Space Needle | Space Needle | Washington | Seattle | 47.62 | -122.35 | MONU | | | |
 US | Alamo Mission in San Antonio | Alamo Mission San Antonio | Fort Alamo | Texas | San Antonio | 29.43 | -98.49 | MONU | | | |
-US | Cloud Gate | Cloud Gate Chicago | Cloud Gate (« le haricot ») | Illinois | Chicago | 41.88 | -87.62 | MONU | ARTI | | |
 MX | Palacio de Bellas Artes | Palacio de Bellas Artes Mexico | Palais des Beaux-Arts de Mexico | - | Mexico | 19.44 | -99.14 | MONU | SPEC | | |
 AR | Teatro Colón | Teatro Colon interior | Théâtre Colón | - | Buenos Aires | -34.60 | -58.38 | MONU | SPEC | | |
 BR | Cathedral of Brasília | Cathedral of Brasilia | Cathédrale de Brasília | District fédéral | Brasília | -15.80 | -47.88 | MONU | RELI | | |

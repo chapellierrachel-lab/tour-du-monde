@@ -5,7 +5,7 @@
   "titre": "Grandes villes et monuments",
   "version_base": "1.0.0",
   "genere_le": "2026-12-08",
-  "nb_propositions": 208,
+  "nb_propositions": 207,
   "nb_series": 4,
   "participants": [
    {
@@ -7643,43 +7643,8 @@
    }
   },
   {
-   "id": "V-0205",
-   "num": 206,
-   "serie": 4,
-   "nom": "Cloud Gate (« le haricot »)",
-   "pays": "États-Unis",
-   "code_pays": "US",
-   "continent": "Amérique du Nord",
-   "region": "Illinois",
-   "ville": "Chicago",
-   "coord": [
-    41.88,
-    -87.62
-   ],
-   "coord_precision": "approximative",
-   "categorie": "MONU",
-   "categorie_label": "Monuments",
-   "categories_secondaires": [
-    "ARTI"
-   ],
-   "type": "lieu",
-   "legende": null,
-   "unicite": "unique",
-   "experience": null,
-   "experience_label": null,
-   "destinations_similaires": [],
-   "contraintes": null,
-   "saison": null,
-   "source_doc": "https://en.wikipedia.org/wiki/Cloud_Gate",
-   "photo_recherche": {
-    "wiki": "Cloud Gate",
-    "commons": "Cloud Gate Chicago",
-    "priorite": "wiki"
-   }
-  },
-  {
    "id": "V-0188",
-   "num": 207,
+   "num": 206,
    "serie": 4,
    "nom": "Tokyo Skytree",
    "pays": "Japon",
@@ -7712,7 +7677,7 @@
   },
   {
    "id": "V-0204",
-   "num": 208,
+   "num": 207,
    "serie": 4,
    "nom": "Fort Alamo",
    "pays": "États-Unis",
