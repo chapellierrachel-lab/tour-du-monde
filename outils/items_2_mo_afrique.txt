@@ -1,0 +1,155 @@
+# ---------- JORDANIE ----------
+JO | Al-Khazneh | Al-Khazneh Petra | Petra, le Trésor (Al-Khazneh) | Maan | Wadi Musa | 30.32 | 35.45 | ARCH | MONU | | |
+JO | Ad Deir | Ad Deir monastery Petra | Petra, le Monastère (Ad Deir) | Maan | Wadi Musa | 30.34 | 35.43 | ARCH | MONT | | | Environ 800 marches
+JO | Wadi Rum | Wadi Rum desert | Désert du Wadi Rum | Aqaba | Wadi Rum | 29.58 | 35.42 | DESE | | nuit_desert | |
+JO | Bubble tent | Wadi Rum bubble tent camp | Nuit dans une tente-bulle dans le désert | Aqaba | Wadi Rum | 29.57 | 35.40 | HEBE | ASTR,DESE | hebergement_insolite | Dormir sous une tente transparente face aux étoiles |
+JO | Dead Sea | Dead Sea floating | Flotter dans la mer Morte | - | Mer Morte | 31.56 | 35.55 | THER | EAU | | Flotter sans effort dans une eau très salée |
+JO | Jerash | Jerash oval plaza columns | Cité romaine de Jerash | Jerash | Jerash | 32.28 | 35.89 | ARCH | | | |
+JO | Wadi Mujib | Wadi Mujib Siq trail | Canyon aquatique du Wadi Mujib | Madaba | - | 31.46 | 35.57 | GROT | EAU | | Remonter un canyon les pieds dans l'eau | Physique, saisonnier
+# ---------- OMAN ----------
+OM | Wahiba Sands | Wahiba Sands dunes | Dunes de Wahiba Sands | Ach-Charqiya | Bidiyah | 22.40 | 58.80 | DESE | | nuit_desert | |
+OM | Milky Way | Milky Way desert Oman night sky | Voie lactée au-dessus du désert | - | - | 22.30 | 58.70 | ASTR | DESE | voie_lactee | Observer la Voie lactée loin de toute lumière |
+OM | Wadi Shab | Wadi Shab | Wadi Shab, piscines naturelles | Ach-Charqiya | Tiwi | 22.84 | 59.24 | EAU | GROT | | Marcher et nager dans un canyon d'oasis | Marche et nage
+OM | Sultan Qaboos Grand Mosque | Sultan Qaboos Grand Mosque | Grande mosquée Sultan Qaboos | - | Mascate | 23.58 | 58.39 | RELI | | | |
+OM | Nizwa Fort | Nizwa Fort | Fort et souk de Nizwa | Ad-Dakhiliya | Nizwa | 22.93 | 57.53 | MONU | MARC | | |
+OM | Jebel Shams | Jebel Shams canyon | Grand canyon du Jebel Shams | Ad-Dakhiliya | - | 23.24 | 57.26 | MONT | GROT | | |
+OM | Musandam | Musandam fjords dhow | Fjords du Musandam en boutre | Musandam | Khasab | 26.18 | 56.25 | BATE | MARI | dauphins | Naviguer en bateau traditionnel parmi les dauphins |
+OM | Green sea turtle | Ras al Jinz turtle | Ponte des tortues de Ras al-Jinz | Ach-Charqiya | Ras al-Jinz | 22.42 | 59.83 | FAUN | PLAG | tortues | Assister de nuit à la ponte des tortues marines | Saisonnier
+# ---------- ÉMIRATS ARABES UNIS ----------
+AE | Burj Khalifa | Burj Khalifa | Burj Khalifa | Dubaï | Dubaï | 25.20 | 55.27 | VILLE | MONU | | |
+AE | Sheikh Zayed Grand Mosque | Sheikh Zayed Grand Mosque | Grande mosquée Cheikh Zayed | Abou Dabi | Abou Dabi | 24.41 | 54.47 | RELI | | | |
+AE | Louvre Abu Dhabi | Louvre Abu Dhabi dome | Louvre Abou Dabi | Abou Dabi | Abou Dabi | 24.53 | 54.40 | MUSE | | | |
+AE | Ferrari World | Ferrari World Abu Dhabi | Parc Ferrari World | Abou Dabi | Île de Yas | 24.48 | 54.61 | PARC | AUTO | parc_attractions | | Restrictions de taille/santé
+AE | Yas Marina Circuit | Yas Marina Circuit | Circuit de Yas Marina | Abou Dabi | Île de Yas | 24.47 | 54.60 | AUTO | | f1 | |
+AE | Museum of the Future | Museum of the Future Dubai | Musée du Futur | Dubaï | Dubaï | 25.22 | 55.28 | MUSE | SPEC | | |
+AE | Dubai Creek | Dubai spice souk | Souk aux épices de Dubaï | Dubaï | Dubaï | 25.27 | 55.30 | MARC | | marche_epices | |
+AE | Desert safari | Dubai desert safari dune bashing | Safari 4x4 dans les dunes | Dubaï | - | 25.00 | 55.60 | DESE | | nuit_desert | Dévaler les dunes en 4x4 puis dîner sous les étoiles |
+# ---------- QATAR ----------
+QA | Museum of Islamic Art, Doha | Museum of Islamic Art Doha | Musée d'Art islamique | - | Doha | 25.30 | 51.54 | MUSE | | | |
+QA | National Museum of Qatar | National Museum of Qatar | Musée national du Qatar | - | Doha | 25.29 | 51.55 | MUSE | MONU | | |
+QA | Qatar National Library | Qatar National Library interior | Bibliothèque nationale du Qatar | - | Doha | 25.32 | 51.44 | BIBL | | bibliotheques | |
+QA | Souq Waqif | Souq Waqif | Souk Waqif | - | Doha | 25.29 | 51.53 | MARC | | | |
+# ---------- ARABIE SAOUDITE ----------
+SA | Hegra (Mada'in Salih) | Hegra Mada'in Salih tomb | Tombeaux nabatéens d'Hégra | Médine | AlUla | 26.79 | 37.95 | ARCH | DESE | | |
+SA | Maraya (building) | Maraya AlUla mirrored | Salle de concert-miroir Maraya | Médine | AlUla | 26.62 | 37.92 | MONU | SPEC,DESE | | |
+SA | Edge of the World (Saudi Arabia) | Edge of the World Riyadh | Falaises du « Bout du monde » | Riyad | - | 24.95 | 45.99 | DESE | MONT | | |
+SA | Elephant Rock | Elephant Rock AlUla | Rocher de l'Éléphant | Médine | AlUla | 26.66 | 37.95 | DESE | ASTR | voie_lactee | |
+# ---------- ÉGYPTE ----------
+EG | Giza pyramid complex | Giza pyramids | Pyramides de Gizeh | Gizeh | Le Caire | 29.98 | 31.13 | ARCH | MONU,DESE | | |
+EG | Great Sphinx of Giza | Great Sphinx of Giza | Grand Sphinx de Gizeh | Gizeh | Le Caire | 29.98 | 31.14 | ARCH | MONU | | |
+EG | Grand Egyptian Museum | Grand Egyptian Museum | Grand Musée égyptien | Gizeh | Le Caire | 29.99 | 31.12 | MUSE | ARCH | | |
+EG | Tutankhamun's mask | Tutankhamun mask | Masque funéraire de Toutânkhamon | - | Le Caire | 29.99 | 31.12 | MUSE | ARCH | | |
+EG | Karnak | Karnak hypostyle hall | Salle hypostyle de Karnak | Louxor | Louxor | 25.72 | 32.66 | ARCH | RELI | | |
+EG | Luxor Temple | Luxor Temple night | Temple de Louxor | Louxor | Louxor | 25.70 | 32.64 | ARCH | RELI | | |
+EG | Valley of the Kings | Valley of the Kings tomb | Vallée des Rois | Louxor | Louxor | 25.74 | 32.60 | ARCH | | | |
+EG | Tomb of Seti I | KV17 Seti I tomb painting | Tombe peinte de Séthi Ier | Louxor | Louxor | 25.74 | 32.60 | ARCH | MUSE | | |
+EG | Abu Simbel temples | Abu Simbel | Temples d'Abou Simbel | Assouan | Abou Simbel | 22.34 | 31.63 | ARCH | MONU | | |
+EG | Mortuary Temple of Hatshepsut | Temple of Hatshepsut Deir el-Bahari | Temple d'Hatchepsout | Louxor | Louxor | 25.74 | 32.61 | ARCH | | | |
+EG | Felucca | felucca Nile Aswan | Felouque sur le Nil | Assouan | Assouan | 24.09 | 32.89 | BATE | EAU | | Naviguer sur un fleuve dans un voilier traditionnel |
+EG | Nile cruise | Nile cruise ship | Croisière de plusieurs jours sur le Nil | - | Louxor-Assouan | 25.00 | 32.80 | BATE | HEBE | | Une croisière de plusieurs jours entre temples antiques |
+EG | Hot air balloon | hot air balloon Luxor West Bank | Montgolfière au-dessus de Louxor | Louxor | Louxor | 25.73 | 32.61 | PAYS | ARCH | montgolfiere | | Âge minimum selon opérateur
+EG | Philae | Philae temple | Temple de Philae | Assouan | Assouan | 24.03 | 32.88 | ARCH | BATE | | |
+EG | Ras Mohammed National Park | Red Sea coral reef Egypt | Récifs coralliens de la mer Rouge | Sud-Sinaï | Charm el-Cheikh | 27.73 | 34.25 | MARI | | plongee_recifs | Nager au-dessus d'un récif corallien très coloré |
+EG | White Desert | White Desert Egypt | Désert blanc | Nouvelle-Vallée | Farafra | 27.30 | 28.00 | DESE | ASTR | nuit_desert | |
+EG | Khan el-Khalili | Khan el-Khalili | Souk Khan el-Khalili | - | Le Caire | 30.05 | 31.26 | MARC | ARTI | | |
+EG | Bibliotheca Alexandrina | Bibliotheca Alexandrina reading room | Bibliotheca Alexandrina | - | Alexandrie | 31.21 | 29.91 | BIBL | MONU | bibliotheques | |
+EG | Saint Catherine's Monastery | Mount Sinai sunrise | Lever de soleil sur le mont Sinaï | Sud-Sinaï | Sainte-Catherine | 28.54 | 33.98 | MONT | RELI | | Monter de nuit pour voir le lever du soleil | Ascension nocturne ~3 h
+EG | Koshari | Koshari Egyptian food | Cuisine de rue égyptienne | - | Le Caire | 30.04 | 31.24 | GAST | | cuisine_rue | |
+EG | Dendera Temple complex | Dendera temple ceiling | Temple de Dendérah | Qena | Dendérah | 26.14 | 32.67 | ARCH | RELI | | |
+# ---------- MAROC ----------
+MA | Jemaa el-Fnaa | Jemaa el-Fnaa night | Place Jemaa el-Fna | Marrakech-Safi | Marrakech | 31.63 | -7.99 | MARC | SPEC,GAST | marche_nuit | |
+MA | Erg Chebbi | Erg Chebbi camel | Dunes de l'erg Chebbi à dos de dromadaire | Drâa-Tafilalet | Merzouga | 31.15 | -3.97 | DESE | | nuit_desert | |
+MA | Desert camp | Merzouga desert camp night | Nuit en bivouac dans le Sahara | Drâa-Tafilalet | Merzouga | 31.10 | -4.00 | HEBE | DESE,ASTR | voie_lactee | Dormir dans un camp de tentes au milieu des dunes |
+MA | Chefchaouen | Chefchaouen blue street | Ruelles bleues de Chefchaouen | Tanger-Tétouan | Chefchaouen | 35.17 | -5.26 | VILLE | | | |
+MA | Fes el Bali | Chouara tannery Fez | Tanneries de Fès | Fès-Meknès | Fès | 34.07 | -4.97 | ARTI | MARC | | |
+MA | Aït Benhaddou | Ait Benhaddou | Ksar d'Aït-Ben-Haddou | Drâa-Tafilalet | Ouarzazate | 31.05 | -7.13 | ARCH | DESE | | |
+MA | Hassan II Mosque | Hassan II Mosque | Mosquée Hassan-II | Casablanca-Settat | Casablanca | 33.61 | -7.63 | RELI | | | |
+MA | Jardin Majorelle | Jardin Majorelle | Jardin Majorelle | Marrakech-Safi | Marrakech | 31.64 | -8.00 | MONU | | | |
+MA | Tajine | Moroccan tajine cooking | Cours de cuisine marocaine | - | Marrakech | 31.63 | -7.99 | CUIS | GAST | cours_cuisine | Préparer un plat mijoté traditionnel avec une famille locale |
+MA | Todgha Gorge | Todgha Gorge | Gorges du Todgha | Drâa-Tafilalet | Tinghir | 31.59 | -5.59 | GROT | MONT | | |
+MA | Ouzoud Falls | Ouzoud Falls | Cascades d'Ouzoud | Béni Mellal | Azilal | 32.01 | -6.72 | CASC | | | |
+MA | Bahia Palace | Bahia Palace Marrakech | Palais de la Bahia | Marrakech-Safi | Marrakech | 31.62 | -7.98 | PALA | ARTI | | |
+MA | Essaouira | Essaouira port | Port d'Essaouira | Marrakech-Safi | Essaouira | 31.51 | -9.77 | VILLE | PLAG | | |
+MA | Moroccan spice market | Moroccan spices souk | Épices d'un souk marocain | - | - | 31.63 | -7.99 | MARC | GAST | marche_epices | |
+MA | Al-Qarawiyyin library | Al-Qarawiyyin library Fez | Bibliothèque Al Quaraouiyine | Fès-Meknès | Fès | 34.06 | -4.97 | BIBL | | bibliotheques | |
+# ---------- TUNISIE ----------
+TN | Amphitheatre of El Jem | El Djem amphitheatre | Amphithéâtre d'El Jem | Mahdia | El Jem | 35.30 | 10.71 | ARCH | | | |
+TN | Sidi Bou Said | Sidi Bou Said | Sidi Bou Saïd | Tunis | Sidi Bou Saïd | 36.87 | 10.35 | VILLE | | | |
+TN | Mos Espa | Mos Espa set Tunisia | Décors de cinéma dans le désert | Tozeur | Nefta | 33.99 | 7.83 | DESE | SPEC | | |
+TN | Carthage | Carthage Antonine Baths | Ruines de Carthage | Tunis | Carthage | 36.85 | 10.33 | ARCH | | | |
+# ---------- KENYA ----------
+KE | Maasai Mara | Maasai Mara wildebeest migration | Grande migration dans le Masai Mara | Narok | - | -1.50 | 35.15 | FAUN | | safari | | Saisonnier (juillet-octobre), à vérifier
+KE | Amboseli National Park | Amboseli elephants Kilimanjaro | Éléphants face au Kilimandjaro (Amboseli) | Kajiado | - | -2.65 | 37.26 | FAUN | MONT | safari | |
+KE | Maasai people | Maasai village dance | Rencontre avec une communauté massaï | - | - | -1.40 | 35.70 | ARTI | SPEC | | Rencontrer une communauté d'éleveurs et partager son quotidien |
+KE | Giraffe Manor | Giraffe Manor Nairobi | Girafes au petit-déjeuner | - | Nairobi | -1.38 | 36.75 | HEBE | FAUN | hebergement_insolite | Prendre le petit-déjeuner avec des girafes |
+KE | Lake Nakuru | Lake Nakuru flamingos | Flamants roses du lac Nakuru | Nakuru | Nakuru | -0.36 | 36.09 | FAUN | EAU | safari | |
+KE | David Sheldrick Wildlife Trust | Sheldrick elephant orphanage | Orphelinat d'éléphanteaux | - | Nairobi | -1.37 | 36.78 | FAUN | | | Voir des éléphanteaux recueillis par un refuge |
+# ---------- TANZANIE ----------
+TZ | Serengeti | Serengeti lions | Lions du Serengeti | Mara | - | -2.33 | 34.83 | FAUN | | safari | |
+TZ | Ngorongoro Conservation Area | Ngorongoro Crater | Cratère du Ngorongoro | Arusha | - | -3.20 | 35.50 | FAUN | VOLC | safari | |
+TZ | Mount Kilimanjaro | Mount Kilimanjaro | Kilimandjaro | Kilimandjaro | Moshi | -3.07 | 37.35 | MONT | | | | Ascension : très haute altitude
+TZ | Stone Town | Stone Town Zanzibar door | Stone Town de Zanzibar | Zanzibar | Zanzibar | -6.16 | 39.19 | VILLE | ARTI | | |
+TZ | Zanzibar spice farm | Zanzibar spice tour | Plantation d'épices de Zanzibar | Zanzibar | - | -6.10 | 39.25 | MARC | GAST | marche_epices | Visiter une plantation d'épices et goûter les récoltes |
+TZ | Nungwi | Zanzibar beach dhow | Plage de Zanzibar et boutres | Zanzibar | Nungwi | -5.73 | 39.30 | PLAG | BATE | plage_tropicale | |
+TZ | Mafia Island | Mafia Island whale shark | Requins-baleines de l'île de Mafia | Pwani | Mafia | -7.90 | 39.75 | MARI | | requins_baleines | Nager à côté du plus grand poisson du monde | Savoir nager, saisonnier
+# ---------- NAMIBIE ----------
+NA | Sossusvlei | Sossusvlei dunes | Dunes rouges de Sossusvlei | Hardap | Sesriem | -24.73 | 15.29 | DESE | | | |
+NA | Deadvlei | Deadvlei | Arbres morts de Deadvlei | Hardap | Sesriem | -24.76 | 15.29 | DESE | PAYS | | |
+NA | Etosha National Park | Etosha waterhole elephants | Point d'eau d'Etosha | Kunene | Okaukuejo | -18.86 | 16.00 | FAUN | | safari | |
+NA | NamibRand Nature Reserve | NamibRand Milky Way | Ciel noir de la réserve NamibRand | Hardap | - | -25.00 | 16.00 | ASTR | DESE | voie_lactee | Observer l'un des ciels nocturnes les plus noirs du monde |
+NA | Skeleton Coast | Skeleton Coast shipwreck | Côte des Squelettes | Kunene | - | -20.00 | 13.00 | DESE | PLAG | | |
+NA | Kolmanskop | Kolmanskop sand house | Ville fantôme de Kolmanskop | Karas | Lüderitz | -26.70 | 15.23 | DESE | ARCH | | |
+NA | Himba people | Himba village | Rencontre avec le peuple himba | Kunene | Opuwo | -18.06 | 13.84 | ARTI | | | Rencontrer un peuple semi-nomade et découvrir ses traditions |
+NA | Fish River Canyon | Fish River Canyon | Canyon de la Fish River | Karas | - | -27.60 | 17.60 | GROT | DESE | | |
+# ---------- BOTSWANA ----------
+BW | Okavango Delta | Okavango Delta mokoro | Delta de l'Okavango en mokoro | Nord-Ouest | Maun | -19.30 | 22.90 | FAUN | BATE | safari | Glisser en pirogue entre les animaux sauvages |
+BW | Chobe National Park | Chobe elephants river | Éléphants de la rivière Chobe | Nord-Ouest | Kasane | -18.50 | 24.50 | FAUN | BATE | safari | |
+BW | Makgadikgadi Pan | Makgadikgadi Pans | Désert de sel de Makgadikgadi | Centre | - | -20.70 | 25.50 | DESE | ASTR | | |
+BW | Meerkat | meerkats Makgadikgadi | Suricates du Kalahari | Centre | - | -20.60 | 25.20 | FAUN | | | Observer une colonie de suricates à quelques mètres |
+# ---------- AFRIQUE DU SUD ----------
+ZA | Table Mountain | Table Mountain Cape Town | Montagne de la Table | Cap-Occidental | Le Cap | -33.96 | 18.40 | MONT | VILLE | | |
+ZA | Cape of Good Hope | Cape of Good Hope | Cap de Bonne-Espérance | Cap-Occidental | Le Cap | -34.36 | 18.47 | PAYS | PLAG | | |
+ZA | Boulders Beach | Boulders Beach penguins | Manchots de Boulders Beach | Cap-Occidental | Simon's Town | -34.20 | 18.45 | FAUN | PLAG | | |
+ZA | Kruger National Park | Kruger National Park leopard | Parc Kruger | Mpumalanga | - | -24.00 | 31.50 | FAUN | | safari | |
+ZA | Hermanus | Hermanus southern right whale | Baleines franches d'Hermanus | Cap-Occidental | Hermanus | -34.42 | 19.24 | MARI | | baleines | | Saisonnier (juin-novembre), à vérifier
+ZA | Cape Winelands | Stellenbosch vineyards | Vignobles du Cap | Cap-Occidental | Stellenbosch | -33.93 | 18.86 | PAYS | GAST | | |
+ZA | Blyde River Canyon | Blyde River Canyon Three Rondavels | Canyon de la Blyde River | Mpumalanga | Graskop | -24.58 | 30.83 | GROT | MONT | | |
+ZA | Robben Island | Robben Island prison | Île-prison de Robben Island | Cap-Occidental | Le Cap | -33.81 | 18.37 | MUSE | BATE | | |
+ZA | Drakensberg | Drakensberg Amphitheatre | Amphithéâtre du Drakensberg | KwaZulu-Natal | - | -28.70 | 28.90 | MONT | | randonnee_montagne | |
+ZA | Braai | South African braai | Barbecue sud-africain (braai) | - | - | -33.90 | 18.50 | GAST | | barbecue | |
+# ---------- ZIMBABWE / ZAMBIE ----------
+ZW | Victoria Falls | Victoria Falls | Chutes Victoria | Matabeleland Nord | Victoria Falls | -17.92 | 25.86 | CASC | | | |
+ZM | Devil's Pool | Devil's Pool Victoria Falls | Bassin au bord des chutes Victoria | Sud | Livingstone | -17.92 | 25.85 | CASC | EAU | | Se baigner tout au bord d'une immense cascade | Saisonnier, guidé, à vérifier
+# ---------- RWANDA / OUGANDA ----------
+RW | Volcanoes National Park | mountain gorilla Rwanda | Gorilles des montagnes | Nord | Musanze | -1.47 | 29.53 | FAUN | FORE | primates | Approcher une famille de gorilles en forêt | Âge minimum 15 ans, permis coûteux, à vérifier
+UG | Murchison Falls National Park | Murchison Falls | Chutes Murchison | - | - | 2.28 | 31.69 | CASC | FAUN,BATE | safari | |
+# ---------- ÉTHIOPIE ----------
+ET | Church of Saint George, Lalibela | Church of St George Lalibela | Église monolithe de Lalibela | Amhara | Lalibela | 12.03 | 39.04 | RELI | ARCH | | |
+# ---------- MADAGASCAR ----------
+MG | Avenue of the Baobabs | Avenue of the Baobabs | Allée des Baobabs | Menabe | Morondava | -20.25 | 44.42 | PAYS | | | |
+MG | Tsingy de Bemaraha National Park | Tsingy de Bemaraha | Tsingy de Bemaraha | Melaky | - | -18.70 | 44.70 | GROT | MONT | | | Passerelles et via ferrata
+MG | Ring-tailed lemur | ring-tailed lemur | Lémuriens | - | - | -21.30 | 47.40 | FAUN | FORE | primates | |
+MG | Nosy Be | Nosy Be beach | Îles de Nosy Be | Diana | Nosy Be | -13.33 | 48.27 | PLAG | MARI | requins_baleines | |
+MG | Andasibe-Mantadia National Park | Indri indri | Indris de la forêt d'Andasibe | Alaotra-Mangoro | Andasibe | -18.94 | 48.42 | FORE | FAUN | primates | Écouter le chant des plus grands lémuriens en forêt |
+MG | Isalo National Park | Isalo National Park | Massif de l'Isalo | Ihorombe | Ranohira | -22.55 | 45.37 | MONT | GROT | randonnee_montagne | |
+# ---------- LA RÉUNION (FRANCE) ----------
+RE | Piton de la Fournaise | Piton de la Fournaise | Piton de la Fournaise | La Réunion | Saint-Philippe | -21.24 | 55.71 | VOLC | | volcan_actif | |
+RE | Cirque de Mafate | Cirque de Mafate | Cirque de Mafate | La Réunion | - | -21.06 | 55.45 | MONT | | randonnee_montagne | | Accessible uniquement à pied
+RE | Cirque de Cilaos | Cilaos | Cirque de Cilaos | La Réunion | Cilaos | -21.13 | 55.47 | MONT | THER | | |
+RE | Trou de Fer | Trou de Fer | Cascades du Trou de Fer | La Réunion | - | -21.10 | 55.52 | CASC | | | |
+RE | L'Ermitage-les-Bains | Reunion lagoon Ermitage | Lagon de l'Ermitage | La Réunion | Saint-Gilles | -21.08 | 55.22 | PLAG | MARI | | |
+RE | Réunion creole cuisine | Rougail saucisse | Cuisine créole réunionnaise | La Réunion | - | -21.10 | 55.50 | GAST | | cours_cuisine | |
+RE | Plaine des Sables | Plaine des Sables | Plaine des Sables | La Réunion | - | -21.23 | 55.65 | DESE | VOLC | | |
+# ---------- MAURICE ----------
+MU | Le Morne Brabant | Le Morne Brabant | Morne Brabant et son lagon | Rivière Noire | Le Morne | -20.45 | 57.31 | PLAG | MONT | | |
+MU | Chamarel | Chamarel seven coloured earths | Terres des sept couleurs de Chamarel | Rivière Noire | Chamarel | -20.44 | 57.37 | PAYS | | | |
+MU | Dolphin | Mauritius dolphins swim | Dauphins de la côte ouest | Rivière Noire | Tamarin | -20.33 | 57.37 | MARI | BATE | dauphins | |
+MU | Île aux Cerfs | Ile aux Cerfs | Île aux Cerfs | Flacq | - | -20.27 | 57.80 | PLAG | BATE | plage_tropicale | |
+# ---------- SEYCHELLES ----------
+SC | Anse Source d'Argent | Anse Source d'Argent | Anse Source d'Argent | La Digue | - | -4.37 | 55.83 | PLAG | | plage_tropicale | |
+SC | Aldabra giant tortoise | Aldabra giant tortoise | Tortues géantes | - | - | -4.35 | 55.83 | FAUN | | | |
+SC | Vallée de Mai | Vallee de Mai coco de mer | Vallée de Mai | Praslin | - | -4.33 | 55.74 | FORE | | | |
+# ---------- MALDIVES ----------
+MV | Overwater bungalow | Maldives water villas | Bungalow sur pilotis | - | - | 3.20 | 73.22 | HEBE | PLAG | hebergement_insolite | |
+MV | Manta ray | manta ray Maldives | Raies mantas | - | Atoll de Baa | 5.10 | 73.00 | MARI | | plongee_recifs | Nager avec des raies mantas | Savoir nager
+MV | Sandbank | Maldives sandbank aerial | Banc de sable au milieu du lagon | - | - | 4.20 | 73.40 | PLAG | | ile_tropicale | |

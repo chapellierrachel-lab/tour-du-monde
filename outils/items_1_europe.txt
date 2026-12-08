@@ -1,0 +1,210 @@
+# CC | wiki(en) | requête Commons de secours | nom | région | ville | lat | lon | cat | sec | exp | légende neutre | contraintes
+# ---------- ITALIE ----------
+IT | Colosseum | Colosseum Rome exterior | Colisée | Latium | Rome | 41.89 | 12.49 | ARCH | MONU,VILLE | | |
+IT | Trevi Fountain | Trevi Fountain Rome | Fontaine de Trevi | Latium | Rome | 41.90 | 12.48 | MONU | VILLE | | |
+IT | Roman Forum | Roman Forum panorama | Forum romain | Latium | Rome | 41.89 | 12.49 | ARCH | | | |
+IT | Grand Canal (Venice) | Grand Canal Venice gondola | Grand Canal de Venise | Vénétie | Venise | 45.44 | 12.33 | VILLE | BATE | | |
+IT | Carnival of Venice | Carnival of Venice masks | Carnaval de Venise | Vénétie | Venise | 45.43 | 12.34 | FEST | ARTI | carnaval | Un grand carnaval masqué en costumes d'époque | Dates fixes (février), à vérifier
+IT | Florence Cathedral | Florence Cathedral dome view | Cathédrale Santa Maria del Fiore et le Duomo | Toscane | Florence | 43.77 | 11.26 | RELI | VILLE,MONU | | |
+IT | Uffizi | Uffizi Gallery interior | Galerie des Offices | Toscane | Florence | 43.77 | 11.26 | MUSE | | | |
+IT | Birth of Venus | Botticelli Birth of Venus | La Naissance de Vénus de Botticelli | Toscane | Florence | 43.77 | 11.26 | MUSE | | | |
+IT | Leaning Tower of Pisa | Leaning Tower of Pisa Piazza dei Miracoli | Tour de Pise | Toscane | Pise | 43.72 | 10.40 | MONU | | | |
+IT | Val d'Orcia | Val d'Orcia cypress landscape | Collines du Val d'Orcia | Toscane | Pienza | 43.07 | 11.60 | PAYS | | | |
+IT | Pompeii | Pompeii ruins Vesuvius | Pompéi | Campanie | Pompéi | 40.75 | 14.49 | ARCH | | | |
+IT | Mount Vesuvius | Mount Vesuvius crater | Cratère du Vésuve | Campanie | Naples | 40.82 | 14.43 | VOLC | MONT | volcan | | Marche en pente, à vérifier
+IT | Amalfi Coast | Positano Amalfi Coast | Côte amalfitaine | Campanie | Positano | 40.63 | 14.48 | PLAG | PAYS | | |
+IT | Neapolitan pizza | Pizza Margherita Naples wood oven | Pizza napolitaine au feu de bois | Campanie | Naples | 40.85 | 14.27 | GAST | | | Une pizza traditionnelle sortant d'un four à bois |
+IT | Pasta | handmade pasta making | Atelier de pâtes fraîches faites à la main | Émilie-Romagne | Bologne | 44.49 | 11.34 | CUIS | GAST | cours_cuisine | Apprendre à faire des pâtes fraîches à la main avec une cuisinière locale |
+IT | Parmigiano-Reggiano | Parmigiano Reggiano wheels aging | Fromagerie de parmesan | Émilie-Romagne | Parme | 44.80 | 10.33 | ARTI | GAST | fabrication_fromage | Découvrir la fabrication d'un grand fromage affiné pendant des années |
+IT | Mozzarella | mozzarella di bufala production | Fabrication de la mozzarella de bufflonne | Campanie | Paestum | 40.42 | 15.00 | ARTI | GAST | fabrication_fromage | Voir et goûter la fabrication d'un fromage frais filé à la main |
+IT | Museo Ferrari | Museo Ferrari Maranello | Musée Ferrari de Maranello | Émilie-Romagne | Maranello | 44.53 | 10.86 | AUTO | MUSE | automobile | |
+IT | Museo Lamborghini | Lamborghini museum Sant'Agata | Musée Lamborghini | Émilie-Romagne | Sant'Agata Bolognese | 44.66 | 11.13 | AUTO | MUSE | automobile | |
+IT | Monza Circuit | Autodromo Nazionale Monza | Circuit de Monza | Lombardie | Monza | 45.62 | 9.28 | AUTO | | f1 | Visiter un circuit mythique de course automobile |
+IT | Milan Cathedral | Milan Cathedral facade | Cathédrale de Milan | Lombardie | Milan | 45.46 | 9.19 | RELI | VILLE | | |
+IT | The Last Supper (Leonardo) | Last Supper Leonardo da Vinci | La Cène de Léonard de Vinci | Lombardie | Milan | 45.47 | 9.17 | MUSE | | | |
+IT | Tre Cime di Lavaredo | Tre Cime di Lavaredo | Tre Cime di Lavaredo, Dolomites | Vénétie | Cortina d'Ampezzo | 46.62 | 12.30 | MONT | | randonnee_montagne | | Randonnée en altitude, à vérifier
+IT | Lake Como | Bellagio Lake Como | Lac de Côme | Lombardie | Bellagio | 45.99 | 9.26 | EAU | | | |
+IT | Cinque Terre | Manarola Cinque Terre | Cinque Terre | Ligurie | Manarola | 44.11 | 9.73 | PAYS | PLAG | | |
+IT | Mount Etna | Mount Etna eruption | Etna en éruption | Sicile | Catane | 37.75 | 14.99 | VOLC | | volcan_actif | | Accès réglementé selon l'activité, à vérifier
+IT | Valley of the Temples | Valley of the Temples Agrigento Concordia | Vallée des Temples | Sicile | Agrigente | 37.29 | 13.59 | ARCH | | | |
+IT | Matera | Sassi di Matera | Sassi de Matera | Basilicate | Matera | 40.67 | 16.61 | VILLE | GROT | | |
+IT | Grotta Azzurra | Blue Grotto Capri | Grotte bleue de Capri | Campanie | Capri | 40.56 | 14.21 | GROT | BATE,MARI | | |
+IT | Teatro alla Scala | La Scala theatre interior | Opéra de la Scala | Lombardie | Milan | 45.47 | 9.19 | SPEC | MONU | opera | Assister à un opéra dans une salle historique |
+IT | Gelato | gelato shop Italy | Glaces artisanales italiennes | - | - | 41.90 | 12.50 | GAST | | | Goûter des glaces artisanales préparées sur place |
+IT | Arena di Verona | Arena di Verona opera | Opéra dans les arènes de Vérone | Vénétie | Vérone | 45.44 | 10.99 | SPEC | ARCH,FEST | opera | Un opéra en plein air dans un amphithéâtre antique | Saison d'été, à vérifier
+IT | Gardaland | Gardaland | Gardaland | Vénétie | Castelnuovo del Garda | 45.45 | 10.71 | PARC | | parc_attractions | | Restrictions de taille/santé sur certaines attractions
+IT | Bernina Express | Bernina Express Brusio viaduct | Bernina Express (côté italien) | Lombardie | Tirano | 46.21 | 10.17 | TRAI | MONT | train_panoramique | |
+IT | Terme di Saturnia | Cascate del Mulino Saturnia | Cascades thermales de Saturnia | Toscane | Saturnia | 42.65 | 11.51 | THER | | thermes | |
+IT | Biblioteca Malatestiana | Biblioteca Malatestiana Cesena | Bibliothèque Malatestiana | Émilie-Romagne | Cesena | 44.14 | 12.24 | BIBL | | bibliotheques | |
+IT | Alberobello | Trulli Alberobello | Trulli d'Alberobello | Pouilles | Alberobello | 40.78 | 17.24 | ARTI | HEBE | | |
+# ---------- VATICAN ----------
+VA | St. Peter's Basilica | St Peter's Basilica facade square | Basilique Saint-Pierre | - | Vatican | 41.90 | 12.45 | RELI | MONU | | |
+VA | Sistine Chapel ceiling | Sistine Chapel ceiling | Plafond de la chapelle Sixtine | - | Vatican | 41.90 | 12.45 | MUSE | RELI | | |
+VA | Vatican Library | Vatican Library Sistine Hall | Salle de la Bibliothèque vaticane | - | Vatican | 41.90 | 12.45 | BIBL | MUSE | bibliotheques | |
+# ---------- GRÈCE ----------
+GR | Parthenon | Parthenon Acropolis Athens | Acropole et Parthénon | Attique | Athènes | 37.97 | 23.73 | ARCH | MONU | | |
+GR | Meteora | Meteora monasteries | Monastères des Météores | Thessalie | Kalambaka | 39.72 | 21.63 | RELI | MONT | | |
+GR | Oia | Oia Santorini sunset | Santorin, village d'Oia | Cyclades | Oia | 36.46 | 25.38 | PLAG | VILLE | | |
+GR | Mykonos | Mykonos windmills | Moulins de Mykonos | Cyclades | Mykonos | 37.44 | 25.33 | PLAG | | | |
+GR | Knossos | Knossos palace | Palais de Cnossos | Crète | Héraklion | 35.30 | 25.16 | ARCH | | | |
+GR | Balos | Balos lagoon Crete | Lagune de Balos | Crète | Kissamos | 35.58 | 23.59 | PLAG | | plage_tropicale | |
+GR | Navagio | Navagio beach shipwreck | Plage de l'épave de Navagio | Îles Ioniennes | Zante | 37.86 | 20.62 | PLAG | BATE | | |
+GR | Delphi | Delphi Tholos | Sanctuaire de Delphes | Grèce-Centrale | Delphes | 38.48 | 22.50 | ARCH | RELI | | |
+GR | Samaria Gorge | Samaria Gorge Crete | Gorges de Samaria | Crète | La Canée | 35.27 | 23.96 | GROT | MONT | randonnee_montagne | | Randonnée longue (~16 km), à vérifier
+GR | Ancient Olympia | Ancient Olympia ruins | Olympie antique | Péloponnèse | Olympie | 37.64 | 21.63 | ARCH | | | |
+GR | Greek salad | Greek taverna food | Repas dans une taverne grecque | - | - | 37.98 | 23.73 | GAST | | cours_cuisine | Un repas traditionnel partagé dans une taverne familiale |
+GR | Melissani Cave | Melissani Cave Kefalonia | Grotte-lac de Melissani | Îles Ioniennes | Céphalonie | 38.26 | 20.62 | GROT | BATE | | |
+GR | Odeon of Herodes Atticus | Odeon of Herodes Atticus concert | Concert dans l'odéon d'Hérode Atticus | Attique | Athènes | 37.97 | 23.72 | SPEC | ARCH | | Un spectacle le soir dans un théâtre antique |
+GR | Sailing | Greek islands sailing catamaran | Croisière en voilier entre les îles | Cyclades | - | 36.90 | 25.00 | BATE | PLAG | | Naviguer plusieurs jours d'île en île sur un voilier |
+# ---------- SUISSE ----------
+CH | Matterhorn | Matterhorn Zermatt | Cervin | Valais | Zermatt | 45.98 | 7.66 | MONT | | | |
+CH | Jungfraujoch | Jungfraujoch Sphinx Observatory | Jungfraujoch, « Top of Europe » | Berne | Interlaken | 46.55 | 7.98 | GLAC | TRAI,MONT | train_panoramique | | Haute altitude (3 454 m), à vérifier
+CH | Glacier Express | Glacier Express Landwasser viaduct | Train Glacier Express | Grisons | Filisur | 46.68 | 9.68 | TRAI | MONT | train_panoramique | |
+CH | Lauterbrunnen | Lauterbrunnen valley Staubbach | Vallée de Lauterbrunnen | Berne | Lauterbrunnen | 46.59 | 7.91 | CASC | MONT | | |
+CH | Chillon Castle | Chillon Castle Lake Geneva | Château de Chillon | Vaud | Montreux | 46.41 | 6.93 | PALA | EAU | chateau_conte | |
+CH | Aletsch Glacier | Aletsch Glacier | Glacier d'Aletsch | Valais | Bettmeralp | 46.50 | 8.03 | GLAC | MONT | glacier | |
+CH | Abbey library of Saint Gall | Stiftsbibliothek St. Gallen | Bibliothèque de l'abbaye de Saint-Gall | Saint-Gall | Saint-Gall | 47.42 | 9.38 | BIBL | | bibliotheques | |
+CH | Swiss chocolate | chocolate making workshop Switzerland | Atelier de chocolat suisse | - | - | 46.80 | 8.20 | ARTI | GAST,CUIS | | Fabriquer son propre chocolat dans un atelier artisanal |
+CH | Fondue | cheese fondue | Fondue au fromage dans un chalet | - | - | 46.60 | 7.10 | GAST | HEBE | | |
+CH | Rhine Falls | Rhine Falls Schaffhausen | Chutes du Rhin | Schaffhouse | Neuhausen | 47.68 | 8.61 | CASC | BATE | | |
+# ---------- AUTRICHE ----------
+AT | Schönbrunn Palace | Schönbrunn Palace | Château de Schönbrunn | Vienne | Vienne | 48.18 | 16.31 | PALA | | | |
+AT | Austrian National Library | Prunksaal Austrian National Library | Grande salle de la Bibliothèque nationale | Vienne | Vienne | 48.21 | 16.37 | BIBL | | bibliotheques | |
+AT | Hallstatt | Hallstatt lake village | Hallstatt et son lac | Haute-Autriche | Hallstatt | 47.56 | 13.65 | EAU | PAYS | | |
+AT | Vienna State Opera | Vienna State Opera | Opéra d'État de Vienne | Vienne | Vienne | 48.20 | 16.37 | SPEC | MONU | opera | |
+AT | Grossglockner High Alpine Road | Grossglockner High Alpine Road | Route alpine du Grossglockner | Carinthie | Heiligenblut | 47.08 | 12.84 | MONT | AUTO | route_mythique | Une route de montagne spectaculaire à parcourir en voiture ou à vélo |
+AT | Viennese café | Vienna coffee house Sachertorte | Café viennois et Sachertorte | Vienne | Vienne | 48.21 | 16.37 | GAST | | | |
+AT | Eisriesenwelt | Eisriesenwelt ice cave | Grotte de glace d'Eisriesenwelt | Salzbourg | Werfen | 47.50 | 13.19 | GROT | GLAC | | | Nombreuses marches, froid
+AT | Christmas market | Vienna Christmas market Rathausplatz | Marché de Noël viennois | Vienne | Vienne | 48.21 | 16.36 | MARC | FEST | marche_noel | Un marché de Noël illuminé | Saisonnier (déc.)
+AT | Melk Abbey | Melk Abbey library | Abbaye de Melk | Basse-Autriche | Melk | 48.23 | 15.33 | RELI | BIBL | bibliotheques | |
+# ---------- RÉPUBLIQUE TCHÈQUE ----------
+CZ | Charles Bridge | Charles Bridge Prague | Pont Charles et Prague | Bohême | Prague | 50.09 | 14.41 | VILLE | MONU | | |
+CZ | Prague astronomical clock | Prague astronomical clock | Horloge astronomique de Prague | Bohême | Prague | 50.09 | 14.42 | MONU | ARTI | | |
+CZ | Klementinum | Klementinum library baroque hall | Bibliothèque baroque du Clementinum | Bohême | Prague | 50.09 | 14.42 | BIBL | | bibliotheques | |
+CZ | Český Krumlov | Cesky Krumlov castle | Český Krumlov | Bohême du Sud | Český Krumlov | 48.81 | 14.32 | VILLE | PALA | | |
+CZ | Bohemian Switzerland | Pravcicka brana | Arche de Pravčická brána | Bohême | Hřensko | 50.88 | 14.28 | PAYS | MONT | | |
+CZ | Sedlec Ossuary | Sedlec Ossuary | Ossuaire de Sedlec | Bohême centrale | Kutná Hora | 49.96 | 15.29 | RELI | | | |
+# ---------- HONGRIE ----------
+HU | Hungarian Parliament Building | Hungarian Parliament Building Danube | Parlement de Budapest | - | Budapest | 47.51 | 19.05 | MONU | VILLE | | |
+HU | Széchenyi thermal bath | Szechenyi thermal bath | Bains Széchenyi | - | Budapest | 47.52 | 19.08 | THER | | thermes | |
+HU | Fisherman's Bastion | Fisherman's Bastion Budapest | Bastion des Pêcheurs | - | Budapest | 47.50 | 19.03 | MONU | VILLE | | |
+HU | Lake Hévíz | Heviz thermal lake | Lac thermal de Hévíz | Zala | Hévíz | 46.79 | 17.19 | THER | EAU | thermes | |
+HU | Ruin bar | Szimpla Kert Budapest | Bars en ruine de Budapest | - | Budapest | 47.50 | 19.06 | SPEC | | | |
+# ---------- SLOVÉNIE ----------
+SI | Lake Bled | Lake Bled island church | Lac de Bled | Haute-Carniole | Bled | 46.36 | 14.09 | EAU | PAYS | | |
+SI | Postojna Cave | Postojna Cave | Grotte de Postojna | Carniole-Intérieure | Postojna | 45.78 | 14.20 | GROT | TRAI | | |
+SI | Škocjan Caves | Skocjan Caves | Grottes de Škocjan | Littoral | Divača | 45.66 | 13.99 | GROT | | | |
+SI | Soča | Soca river emerald | Rivière Soča | Littoral | Bovec | 46.33 | 13.55 | EAU | MONT | kayak | | Activités d'eau vive, à vérifier
+# ---------- CROATIE ----------
+HR | Plitvice Lakes National Park | Plitvice Lakes | Lacs de Plitvice | Lika | Plitvice | 44.88 | 15.62 | CASC | EAU | | |
+HR | Dubrovnik | Dubrovnik city walls old town | Remparts de Dubrovnik | Dalmatie | Dubrovnik | 42.64 | 18.11 | VILLE | MONU | | |
+HR | Diocletian's Palace | Diocletian's Palace Split | Palais de Dioclétien | Dalmatie | Split | 43.51 | 16.44 | ARCH | VILLE | | |
+HR | Krka National Park | Krka Skradinski buk | Cascades de Krka | Dalmatie | Šibenik | 43.80 | 15.96 | CASC | | | |
+HR | Zlatni Rat | Zlatni Rat beach | Plage de Zlatni Rat | Dalmatie | Bol | 43.26 | 16.64 | PLAG | | | |
+HR | Hvar | Hvar town harbour | Île de Hvar | Dalmatie | Hvar | 43.17 | 16.44 | PLAG | BATE | | |
+# ---------- MONTÉNÉGRO ----------
+ME | Bay of Kotor | Bay of Kotor | Bouches de Kotor | - | Kotor | 42.42 | 18.77 | EAU | VILLE | | |
+ME | Sveti Stefan | Sveti Stefan | Îlot de Sveti Stefan | - | Budva | 42.26 | 18.89 | PLAG | HEBE | | |
+ME | Tara River Canyon | Tara River Canyon | Canyon de la Tara | - | Žabljak | 43.20 | 19.10 | GROT | EAU | kayak | | Rafting, à vérifier
+# ---------- ALBANIE ----------
+AL | Berat | Berat Mangalem | Ville aux mille fenêtres de Berat | - | Berat | 40.70 | 19.95 | VILLE | | | |
+AL | Ksamil | Ksamil beach islands | Plages de Ksamil | - | Ksamil | 39.77 | 20.00 | PLAG | | | |
+AL | Blue Eye (Albania) | Blue Eye spring Albania | Source de l'Œil bleu | - | Muzinë | 39.92 | 20.19 | EAU | | | |
+# ---------- BOSNIE-HERZÉGOVINE ----------
+BA | Stari Most | Stari Most Mostar | Vieux pont de Mostar | Herzégovine | Mostar | 43.34 | 17.82 | MONU | VILLE | | |
+BA | Baščaršija | Bascarsija Sarajevo | Bazar de Baščaršija | - | Sarajevo | 43.86 | 18.43 | MARC | VILLE | | |
+# ---------- BULGARIE ----------
+BG | Rila Monastery | Rila Monastery | Monastère de Rila | - | Rila | 42.13 | 23.34 | RELI | MONT | | |
+BG | Seven Rila Lakes | Seven Rila Lakes | Sept lacs de Rila | - | Sapareva Banya | 42.20 | 23.32 | EAU | MONT | randonnee_montagne | | Randonnée en altitude
+BG | Plovdiv Roman theatre | Plovdiv Roman theatre | Théâtre antique de Plovdiv | - | Plovdiv | 42.15 | 24.75 | ARCH | | | |
+# ---------- MACÉDOINE DU NORD ----------
+MK | Lake Ohrid | Church of St John at Kaneo Ohrid | Lac d'Ohrid et église de Kaneo | - | Ohrid | 41.11 | 20.79 | EAU | RELI | | |
+MK | Matka Canyon | Matka Canyon | Canyon de Matka | - | Skopje | 41.95 | 21.30 | GROT | BATE | kayak | |
+# ---------- ROUMANIE ----------
+RO | Bran Castle | Bran Castle | Château de Bran | Transylvanie | Bran | 45.52 | 25.37 | PALA | | chateau_conte | |
+RO | Peleș Castle | Peles Castle | Château de Peleș | Munténie | Sinaia | 45.36 | 25.54 | PALA | | chateau_conte | |
+RO | Transfăgărășan | Transfagarasan road | Route du Transfăgărășan | Transylvanie | Cârțișoara | 45.60 | 24.62 | MONT | AUTO | route_mythique | |
+RO | Salina Turda | Salina Turda salt mine | Mine de sel de Turda | Transylvanie | Turda | 46.59 | 23.79 | GROT | PARC | | |
+RO | Painted churches of northern Moldavia | Voronet Monastery painted | Monastères peints de Bucovine | Bucovine | Voroneț | 47.52 | 25.86 | RELI | ARTI | | |
+RO | Cărturești Carusel | Carturesti Carusel bookstore | Librairie Cărturești Carusel | - | Bucarest | 44.43 | 26.10 | BIBL | | librairies | |
+RO | Danube Delta | Danube Delta birds boat | Delta du Danube | Dobroudja | Tulcea | 45.10 | 29.20 | FAUN | BATE | | |
+# ---------- SLOVAQUIE / SERBIE ----------
+SK | High Tatras | High Tatras Strbske Pleso | Hautes Tatras | - | Štrbské Pleso | 49.12 | 20.06 | MONT | EAU | randonnee_montagne | |
+SK | Bratislava Castle | Bratislava Castle Danube | Château de Bratislava | - | Bratislava | 48.14 | 17.10 | PALA | VILLE | | |
+RS | Belgrade Fortress | Belgrade Fortress Kalemegdan | Forteresse de Belgrade | - | Belgrade | 44.82 | 20.45 | MONU | VILLE | | |
+# ---------- NORVÈGE ----------
+NO | Geirangerfjord | Geirangerfjord | Fjord de Geiranger | Møre og Romsdal | Geiranger | 62.10 | 7.10 | EAU | BATE | croisiere_fjord | |
+NO | Preikestolen | Preikestolen | Rocher du Preikestolen | Rogaland | Stavanger | 58.99 | 6.19 | MONT | EAU | randonnee_montagne | | Randonnée ~4 h AR, à vérifier
+NO | Lofoten | Reine Lofoten | Îles Lofoten | Nordland | Reine | 67.93 | 13.09 | PAYS | PLAG | | |
+NO | Aurora | aurora borealis Tromsø | Aurores boréales | Troms | Tromsø | 69.65 | 18.96 | ASTR | | aurores | Observer des aurores boréales | Saisonnier (automne-hiver), météo
+NO | Killer whale | orcas Norway fjord winter | Orques dans les fjords | Troms | Skjervøy | 70.03 | 20.97 | MARI | BATE | baleines | Observer des orques depuis un bateau | Saisonnier, à vérifier
+NO | Urnes Stave Church | Borgund Stave Church | Église en bois debout de Borgund | Vestland | Lærdal | 61.05 | 7.81 | RELI | ARTI | | |
+NO | Flåm Line | Flam Railway | Train de Flåm | Vestland | Flåm | 60.86 | 7.11 | TRAI | MONT | train_panoramique | |
+NO | Trolltunga | Trolltunga | Rocher de Trolltunga | Vestland | Odda | 60.12 | 6.74 | MONT | | randonnee_montagne | | Randonnée très longue (~10-12 h)
+NO | Atlantic Ocean Road | Atlantic Ocean Road Storseisundet bridge | Route de l'Atlantique | Møre og Romsdal | Kristiansund | 63.01 | 7.35 | PAYS | AUTO | route_mythique | |
+NO | Dog sled | dog sledding Norway | Balade en traîneau à chiens | Finnmark | Alta | 69.97 | 23.27 | GLAC | FAUN | chiens_traineau | Une balade en traîneau tiré par des chiens | Saisonnier (hiver)
+NO | Bryggen | Bryggen Bergen | Quais hanséatiques de Bryggen | Vestland | Bergen | 60.40 | 5.32 | VILLE | ARTI | | |
+NO | Oslo Opera House | Oslo Opera House roof | Opéra d'Oslo | - | Oslo | 59.91 | 10.75 | MONU | SPEC | | |
+NO | Svalbard | Svalbard polar bear | Ours polaire du Svalbard | Svalbard | Longyearbyen | 78.22 | 15.65 | FAUN | GLAC | | | Expédition encadrée obligatoire
+# ---------- ISLANDE ----------
+IS | Jökulsárlón | Jokulsarlon icebergs | Lagune glaciaire de Jökulsárlón | Sud | Höfn | 64.05 | -16.18 | GLAC | EAU,BATE | | |
+IS | Diamond Beach | Diamond Beach Iceland ice | Plage aux diamants | Sud | Höfn | 64.04 | -16.18 | PLAG | GLAC | | |
+IS | Strokkur | Strokkur geyser eruption | Geyser Strokkur | Sud | Haukadalur | 64.31 | -20.30 | VOLC | | | |
+IS | Gullfoss | Gullfoss | Chute de Gullfoss | Sud | - | 64.33 | -20.12 | CASC | | | |
+IS | Skógafoss | Skogafoss | Chute de Skógafoss | Sud | Skógar | 63.53 | -19.51 | CASC | | | |
+IS | Reynisfjara | Reynisfjara black sand beach | Plage de sable noir de Reynisfjara | Sud | Vík | 63.40 | -19.04 | PLAG | VOLC | | | Vagues dangereuses
+IS | Blue Lagoon (geothermal spa) | Blue Lagoon Iceland | Lagon bleu | Reykjanes | Grindavík | 63.88 | -22.45 | THER | VOLC | thermes | | Accès selon activité volcanique
+IS | Kirkjufell | Kirkjufell | Montagne Kirkjufell | Ouest | Grundarfjörður | 64.94 | -23.31 | MONT | PAYS | | |
+IS | Silfra | Silfra fissure snorkeling | Plongée dans la faille de Silfra | Sud | Þingvellir | 64.26 | -21.12 | MARI | | | Nager dans une eau glaciale et cristalline entre deux plaques tectoniques | Âge minimum, eau à 2 °C
+IS | Glacier cave | ice cave Vatnajokull | Grotte de glace sous un glacier | Sud | Vatnajökull | 64.40 | -16.80 | GLAC | GROT | glacier | Explorer une grotte de glace bleue avec un guide | Saisonnier (hiver), guidé
+IS | Humpback whale | Husavik whale watching | Observation des baleines | Nord | Húsavík | 66.05 | -17.34 | MARI | BATE | baleines | Observer des baleines depuis un bateau |
+IS | Landmannalaugar | Landmannalaugar rhyolite mountains | Montagnes colorées de Landmannalaugar | Hautes Terres | - | 63.99 | -19.06 | MONT | VOLC | randonnee_montagne | | Accès 4x4 en été
+IS | Atlantic puffin | puffin Iceland cliffs | Macareux moines | - | - | 63.40 | -19.10 | FAUN | | | Observer des macareux nichant sur les falaises | Saisonnier (été)
+IS | Fagradalsfjall | Fagradalsfjall eruption lava | Éruption volcanique en Islande | Reykjanes | Grindavík | 63.90 | -22.27 | VOLC | | volcan_actif | Approcher une coulée de lave récente | Dépend de l'activité, accès réglementé
+# ---------- SUÈDE ----------
+SE | Icehotel (Jukkasjärvi) | Icehotel Jukkasjarvi | Hôtel de glace | Laponie | Jukkasjärvi | 67.85 | 20.59 | HEBE | GLAC | hebergement_insolite | | Saisonnier (hiver)
+SE | Vasa Museum | Vasa ship museum | Musée du navire Vasa | - | Stockholm | 59.33 | 18.09 | MUSE | | | |
+SE | Gamla stan | Gamla stan Stortorget | Vieille ville de Stockholm | - | Stockholm | 59.33 | 18.07 | VILLE | | | |
+# ---------- AÇORES (PORTUGAL) ----------
+PT | Sete Cidades | Sete Cidades lakes | Lacs de Sete Cidades | Açores | São Miguel | 37.86 | -25.79 | EAU | VOLC | | |
+PT | Furnas | Furnas Terra Nostra pool | Bains thermaux de Furnas | Açores | São Miguel | 37.77 | -25.32 | THER | VOLC | thermes | |
+PT | Pico Island | Pico mountain Azores vineyards | Île de Pico et ses vignes | Açores | Pico | 38.47 | -28.40 | VOLC | PAYS | baleines | |
+# ---------- MALTE ----------
+MT | Valletta | Valletta Grand Harbour | La Valette et le Grand Port | - | La Valette | 35.90 | 14.51 | VILLE | | | |
+MT | Megalithic Temples of Malta | Hagar Qim | Temples mégalithiques de Malte | - | Qrendi | 35.83 | 14.44 | ARCH | | | |
+# ---------- TURQUIE ----------
+TR | Hagia Sophia | Hagia Sophia exterior | Sainte-Sophie | - | Istanbul | 41.01 | 28.98 | RELI | MONU | | |
+TR | Blue Mosque | Sultan Ahmed Mosque interior | Mosquée bleue | - | Istanbul | 41.01 | 28.98 | RELI | | | |
+TR | Grand Bazaar, Istanbul | Grand Bazaar Istanbul | Grand Bazar d'Istanbul | - | Istanbul | 41.01 | 28.97 | MARC | ARTI | | |
+TR | Basilica Cistern | Basilica Cistern Istanbul | Citerne Basilique | - | Istanbul | 41.01 | 28.98 | ARCH | GROT | | |
+TR | Bosphorus | Bosphorus cruise Istanbul | Croisière sur le Bosphore | - | Istanbul | 41.08 | 29.05 | BATE | VILLE | | |
+TR | Cappadocia | Cappadocia hot air balloons | Montgolfières de Cappadoce | Cappadoce | Göreme | 38.64 | 34.83 | PAYS | HEBE | montgolfiere | Survoler des paysages en montgolfière au lever du soleil | Âge minimum selon opérateur
+TR | Derinkuyu underground city | Derinkuyu underground city | Ville souterraine de Derinkuyu | Cappadoce | Derinkuyu | 38.37 | 34.73 | ARCH | GROT | | | Passages étroits
+TR | Pamukkale | Pamukkale travertines | Travertins de Pamukkale | Denizli | Pamukkale | 37.92 | 29.12 | THER | PAYS | thermes | |
+TR | Ephesus | Library of Celsus Ephesus | Bibliothèque de Celsus à Éphèse | Izmir | Selçuk | 37.94 | 27.34 | ARCH | BIBL | | |
+TR | Turkish bath | Turkish hammam interior | Hammam traditionnel | - | Istanbul | 41.01 | 28.97 | THER | | hammam | Un bain de vapeur traditionnel avec gommage |
+TR | Turkish breakfast | Turkish breakfast spread | Grand petit-déjeuner turc | - | - | 41.00 | 29.00 | GAST | | | Un grand petit-déjeuner traditionnel partagé en famille |
+TR | Mount Nemrut | Mount Nemrut statues | Têtes colossales du mont Nemrut | Adıyaman | Kahta | 37.98 | 38.74 | ARCH | MONT | | |
+TR | Ölüdeniz | Oludeniz lagoon paragliding | Lagon d'Ölüdeniz | Muğla | Fethiye | 36.55 | 29.12 | PLAG | | parapente | | Parapente : poids/âge selon opérateur
+TR | Göbekli Tepe | Gobekli Tepe | Göbekli Tepe, plus vieux temple connu | Şanlıurfa | Şanlıurfa | 37.22 | 38.92 | ARCH | | | |
+TR | Sumela Monastery | Sumela Monastery | Monastère de Sumela | Trabzon | Maçka | 40.69 | 39.66 | RELI | MONT | | |
+TR | Whirling dervishes | Mevlevi Sema ceremony | Cérémonie des derviches tourneurs | Konya | Konya | 37.87 | 32.50 | SPEC | RELI | | Une cérémonie traditionnelle de danse soufie |
+# ---------- GÉORGIE ----------
+GE | Gergeti Trinity Church | Gergeti Trinity Church Kazbek | Église de la Trinité de Guerguéti | Mtskheta-Mtianeti | Stepantsminda | 42.66 | 44.62 | RELI | MONT | | |
+GE | Tbilisi | Tbilisi Narikala old town | Vieille ville de Tbilissi | - | Tbilissi | 41.69 | 44.81 | VILLE | THER | | |
+GE | Ushguli | Ushguli Svaneti towers | Tours de Svanétie à Ushguli | Svanétie | Ushguli | 42.92 | 43.01 | PAYS | MONT | | |
+GE | Georgian wine | qvevri Georgian wine | Vin en amphores qvevri | Kakhétie | Telavi | 41.92 | 45.48 | ARTI | GAST | | Découvrir un savoir-faire millénaire d'amphores enterrées |
+GE | Khachapuri | Adjarian khachapuri | Cuisine géorgienne | - | - | 41.70 | 44.80 | GAST | CUIS | cours_cuisine | Préparer un pain au fromage traditionnel |
+# ---------- ARMÉNIE ----------
+AM | Khor Virap | Khor Virap Ararat | Monastère de Khor Virap face à l'Ararat | Ararat | Lusarat | 39.88 | 44.58 | RELI | MONT | | |
+AM | Tatev Monastery | Tatev monastery | Monastère de Tatev et son téléphérique | Syunik | Tatev | 39.38 | 46.25 | RELI | MONT | | |
+AM | Geghard | Geghard monastery | Monastère troglodyte de Geghard | Kotayk | Goght | 40.14 | 44.82 | RELI | GROT | | |
+AM | Matenadaran | Matenadaran manuscripts | Matenadaran, musée des manuscrits | - | Erevan | 40.19 | 44.52 | BIBL | MUSE | bibliotheques | |
+# ---------- RUSSIE ----------
+RU | Saint Basil's Cathedral | Saint Basil's Cathedral Red Square | Place Rouge et cathédrale Saint-Basile | - | Moscou | 55.75 | 37.62 | RELI | MONU | | |
+RU | Hermitage Museum | Hermitage Winter Palace | Musée de l'Ermitage | - | Saint-Pétersbourg | 59.94 | 30.31 | MUSE | PALA | | |
+RU | Peterhof Palace | Peterhof Grand Cascade | Palais de Peterhof | - | Saint-Pétersbourg | 59.88 | 29.91 | PALA | | | |
+RU | Lake Baikal | Lake Baikal ice | Glace transparente du lac Baïkal | Sibérie | Irkoutsk | 53.50 | 108.00 | EAU | GLAC | | |
+RU | Trans-Siberian Railway | Trans-Siberian railway train | Transsibérien | - | - | 55.00 | 83.00 | TRAI | | train_mythique | Traverser un continent en train pendant plusieurs jours |
+RU | Moscow Metro | Komsomolskaya Moscow Metro | Stations du métro de Moscou | - | Moscou | 55.78 | 37.65 | MONU | ARTI | | |
+RU | Kamchatka | Kamchatka volcano Klyuchevskaya | Volcans du Kamtchatka | Kamtchatka | Petropavlovsk | 56.06 | 160.64 | VOLC | FAUN | | |

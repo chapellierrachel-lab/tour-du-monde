@@ -1,0 +1,200 @@
+# ---------- CHINE ----------
+CN | Mutianyu | Great Wall Mutianyu | Grande Muraille (Mutianyu) | Pékin | Pékin | 40.43 | 116.57 | MONU | MONT,ARCH | | |
+CN | Jinshanling | Great Wall Jinshanling | Grande Muraille sauvage de Jinshanling | Hebei | Luanping | 40.68 | 117.24 | MONU | MONT | randonnee_montagne | | Marches raides
+CN | Forbidden City | Forbidden City Beijing | Cité interdite | Pékin | Pékin | 39.92 | 116.39 | PALA | MONU | | |
+CN | Temple of Heaven | Temple of Heaven Hall of Prayer | Temple du Ciel | Pékin | Pékin | 39.88 | 116.41 | RELI | | | |
+CN | Terracotta Army | Terracotta Army pit | Armée de terre cuite | Shaanxi | Xi'an | 34.38 | 109.27 | ARCH | MUSE | | |
+CN | The Bund | The Bund Shanghai Pudong skyline | Le Bund et la skyline de Shanghai | Shanghai | Shanghai | 31.24 | 121.49 | VILLE | | | |
+CN | Chongqing | Hongyadong Chongqing night | Chongqing, ville-montagne de nuit | Chongqing | Chongqing | 29.56 | 106.58 | VILLE | | | |
+CN | Zhangjiajie National Forest Park | Zhangjiajie pillars | Piliers de grès de Zhangjiajie | Hunan | Zhangjiajie | 29.32 | 110.43 | MONT | PAYS | | |
+CN | Tianmen Mountain | Tianmen Mountain cave heaven's gate | Porte du ciel de Tianmen | Hunan | Zhangjiajie | 29.05 | 110.48 | MONT | | | |
+CN | Zhangye National Geopark | Zhangye Danxia | Montagnes arc-en-ciel de Zhangye | Gansu | Zhangye | 38.92 | 100.14 | MONT | PAYS | | |
+CN | Giant panda | Chengdu panda base | Pandas géants | Sichuan | Chengdu | 30.73 | 104.14 | FAUN | | pandas | |
+CN | Li River | Li River karst Guilin | Rivière Li et pics karstiques | Guangxi | Yangshuo | 24.78 | 110.50 | BATE | MONT | karst_bateau | |
+CN | Longji Rice Terraces | Longji rice terraces | Rizières en terrasses de Longji | Guangxi | Longsheng | 25.75 | 110.10 | PAYS | | rizieres | |
+CN | Jiuzhaigou | Jiuzhaigou lake | Lacs de Jiuzhaigou | Sichuan | Jiuzhaigou | 33.26 | 103.92 | EAU | CASC | | |
+CN | Huangshan | Huangshan sea of clouds | Monts Huangshan | Anhui | Huangshan | 30.13 | 118.17 | MONT | | randonnee_montagne | |
+CN | Tianjin Binhai Library | Tianjin Binhai Library | Bibliothèque de Binhai (Tianjin) | Tianjin | Tianjin | 39.04 | 117.70 | BIBL | | bibliotheques | |
+CN | Zhongshuge | Zhongshuge bookstore | Librairie Zhongshuge | - | Chengdu | 30.65 | 104.07 | BIBL | | librairies | |
+CN | Peking duck | Peking duck carving | Canard laqué de Pékin | Pékin | Pékin | 39.90 | 116.40 | GAST | | | |
+CN | Xiaolongbao | xiaolongbao dumplings making | Atelier de raviolis chinois | - | Shanghai | 31.23 | 121.47 | CUIS | GAST | cours_cuisine | Apprendre à plier des raviolis vapeur |
+CN | Sichuan cuisine | Sichuan hot pot | Fondue épicée du Sichuan | Sichuan | Chengdu | 30.66 | 104.06 | GAST | | | |
+CN | Harbin International Ice and Snow Sculpture Festival | Harbin Ice and Snow World | Festival de glace de Harbin | Heilongjiang | Harbin | 45.78 | 126.57 | FEST | GLAC | | Une ville de sculptures de glace illuminées | Saisonnier (janv.-fév.), grand froid
+CN | Shanghai Disneyland | Shanghai Disneyland castle | Shanghai Disneyland | Shanghai | Shanghai | 31.14 | 121.66 | PARC | | parc_attractions | |
+CN | Victoria Harbour | Victoria Harbour Hong Kong night | Baie de Hong Kong de nuit | Hong Kong | Hong Kong | 22.29 | 114.17 | VILLE | BATE | | |
+CN | Potala Palace | Potala Palace | Palais du Potala | Tibet | Lhassa | 29.66 | 91.12 | PALA | RELI | | | Haute altitude, permis spécial
+CN | Yellow Mountain | Mount Hua plank walk | Chemin de planches du mont Hua | Shaanxi | Huayin | 34.48 | 110.08 | MONT | | | Marcher sur un sentier suspendu à flanc de falaise | Vertige, âge minimum
+CN | Lantern Festival | Chinese Lantern Festival | Fête des lanternes | - | - | 31.20 | 121.50 | FEST | | festival_lanternes | |
+CN | Pingyao | Pingyao ancient city | Ville ancienne de Pingyao | Shanxi | Pingyao | 37.20 | 112.18 | VILLE | ARCH | | |
+CN | Chinese tea | Chinese tea ceremony | Cérémonie du thé chinoise | - | Hangzhou | 30.24 | 120.15 | ARTI | GAST | | Découvrir la culture du thé dans une plantation |
+# ---------- JAPON ----------
+JP | Shibuya Crossing | Shibuya Crossing | Carrefour de Shibuya | Kantō | Tokyo | 35.66 | 139.70 | VILLE | | | |
+JP | Senso-ji | Senso-ji Kaminarimon | Temple Sensō-ji | Kantō | Tokyo | 35.71 | 139.80 | RELI | | | |
+JP | Mount Fuji | Mount Fuji Chureito Pagoda | Mont Fuji et pagode Chūreitō | Chūbu | Fujiyoshida | 35.50 | 138.80 | MONT | RELI | | |
+JP | Fushimi Inari-taisha | Fushimi Inari torii | Torii du sanctuaire Fushimi Inari | Kansai | Kyoto | 34.97 | 135.77 | RELI | | | |
+JP | Kinkaku-ji | Kinkaku-ji | Pavillon d'or (Kinkaku-ji) | Kansai | Kyoto | 35.04 | 135.73 | RELI | | | |
+JP | Arashiyama | Arashiyama bamboo grove | Bambouseraie d'Arashiyama | Kansai | Kyoto | 35.02 | 135.67 | FORE | | | |
+JP | Cherry blossom | Hanami cherry blossom Japan | Cerisiers en fleurs (hanami) | - | - | 35.00 | 135.77 | FEST | PAYS | cerisiers | Pique-niquer sous les cerisiers en fleurs | Saisonnier (fin mars-avril)
+JP | Kiyomizu-dera | Kiyomizu-dera autumn | Temple Kiyomizu-dera en automne | Kansai | Kyoto | 35.00 | 135.78 | RELI | PAYS | feuillage_automne | |
+JP | Himeji Castle | Himeji Castle | Château de Himeji | Kansai | Himeji | 34.84 | 134.69 | PALA | | | |
+JP | Itsukushima Shrine | Itsukushima torii | Torii flottant de Miyajima | Chūgoku | Hatsukaichi | 34.30 | 132.32 | RELI | EAU | | |
+JP | Nara Park | Nara Park deer Todai-ji | Daims sacrés de Nara | Kansai | Nara | 34.68 | 135.84 | FAUN | RELI | | |
+JP | Dotonbori | Dotonbori Osaka night | Dōtonbori à Osaka | Kansai | Osaka | 34.67 | 135.50 | VILLE | GAST | cuisine_rue | |
+JP | Onsen | Japanese onsen outdoor | Bain thermal en plein air (onsen) | - | - | 36.20 | 138.25 | THER | | thermes | |
+JP | Jigokudani Monkey Park | Jigokudani snow monkeys | Macaques des neiges dans les sources chaudes | Chūbu | Yamanouchi | 36.73 | 138.46 | FAUN | THER | | |
+JP | Ryokan | Japanese ryokan tatami room | Nuit dans une auberge traditionnelle (ryokan) | - | - | 35.00 | 136.00 | HEBE | | hebergement_insolite | Dormir sur des tatamis dans une auberge traditionnelle |
+JP | Shinkansen | Shinkansen Mount Fuji | Train à grande vitesse Shinkansen | - | - | 35.10 | 138.70 | TRAI | | | |
+JP | Tsukiji fish market | Tsukiji outer market | Marché de Tsukiji | Kantō | Tokyo | 35.67 | 139.77 | MARC | GAST | | |
+JP | Sushi | sushi making class | Cours de sushis | - | Tokyo | 35.68 | 139.76 | CUIS | GAST | cours_cuisine | Apprendre à préparer des sushis avec un chef |
+JP | Ramen | ramen Japan bowl | Ramen japonais | - | - | 35.68 | 139.76 | GAST | | | |
+JP | TeamLab Planets | teamLab Planets Tokyo | Musée d'art numérique immersif | Kantō | Tokyo | 35.65 | 139.79 | SPEC | MUSE | | Un musée d'art numérique où l'on marche dans les œuvres |
+JP | Universal Studios Japan | Super Nintendo World Universal Studios Japan | Universal Studios Japan | Kansai | Osaka | 34.67 | 135.43 | PARC | | parc_attractions | |
+JP | Tokyo DisneySea | Tokyo DisneySea | Tokyo DisneySea | Kantō | Urayasu | 35.63 | 139.89 | PARC | | parc_attractions | |
+JP | Suzuka International Racing Course | Suzuka Circuit | Circuit de Suzuka | Chūbu | Suzuka | 34.84 | 136.54 | AUTO | | f1 | |
+JP | Toyota Automobile Museum | Toyota Automobile Museum | Musée de l'automobile Toyota | Chūbu | Nagakute | 35.17 | 137.07 | AUTO | MUSE | automobile | |
+JP | Shirakawa-go | Shirakawa-go winter | Village de Shirakawa-gō sous la neige | Chūbu | Shirakawa | 36.26 | 136.91 | PAYS | ARTI | | |
+JP | Tsutaya Books | Daikanyama T-Site Tsutaya | Librairie Tsutaya de Daikanyama | Kantō | Tokyo | 35.65 | 139.70 | BIBL | | librairies | |
+JP | Ghibli Museum | Ghibli Museum Mitaka | Musée Ghibli | Kantō | Mitaka | 35.70 | 139.57 | MUSE | SPEC | | |
+JP | Geisha | Gion geiko Kyoto | Quartier des geishas de Gion | Kansai | Kyoto | 35.00 | 135.78 | ARTI | VILLE | | |
+JP | Japanese tea ceremony | Japanese tea ceremony | Cérémonie du thé japonaise | - | Kyoto | 35.01 | 135.77 | ARTI | | | Participer à une cérémonie du thé traditionnelle |
+JP | Sumo | sumo tournament | Tournoi de sumo | Kantō | Tokyo | 35.70 | 139.79 | SPEC | FEST | | Assister à un tournoi de lutte traditionnelle | Dates fixes, à vérifier
+JP | Sapporo Snow Festival | Sapporo Snow Festival | Festival de la neige de Sapporo | Hokkaidō | Sapporo | 43.06 | 141.35 | FEST | GLAC | | | Saisonnier (février)
+JP | Kenroku-en | Kenrokuen garden | Jardin Kenroku-en | Chūbu | Kanazawa | 36.56 | 136.66 | PAYS | | | |
+# ---------- CORÉE DU SUD ----------
+KR | Gyeongbokgung | Gyeongbokgung hanbok | Palais Gyeongbokgung | - | Séoul | 37.58 | 126.98 | PALA | | | |
+KR | Bukchon Hanok Village | Bukchon Hanok Village | Quartier traditionnel de Bukchon | - | Séoul | 37.58 | 126.98 | VILLE | ARTI | | |
+KR | Starfield Library | Starfield Library COEX | Bibliothèque Starfield | - | Séoul | 37.51 | 127.06 | BIBL | | bibliotheques | |
+KR | Gamcheon Culture Village | Gamcheon Culture Village | Village culturel de Gamcheon | - | Busan | 35.10 | 129.01 | VILLE | | | |
+KR | Jeju Island | Seongsan Ilchulbong | Cratère de Seongsan Ilchulbong | Jeju | Jeju | 33.46 | 126.94 | VOLC | PLAG | | |
+KR | Korean barbecue | Korean barbecue | Barbecue coréen | - | Séoul | 37.56 | 126.98 | GAST | | barbecue | |
+KR | Gwangjang Market | Gwangjang Market | Marché de Gwangjang | - | Séoul | 37.57 | 127.00 | MARC | GAST | cuisine_rue | |
+KR | Lotte World | Lotte World | Parc Lotte World | - | Séoul | 37.51 | 127.10 | PARC | | parc_attractions | |
+KR | Bulguksa | Bulguksa temple | Temple Bulguksa | Gyeongsang | Gyeongju | 35.79 | 129.33 | RELI | | | |
+# ---------- TAÏWAN ----------
+TW | Taipei 101 | Taipei 101 | Taipei 101 | - | Taipei | 25.03 | 121.56 | VILLE | MONU | | |
+TW | Taroko National Park | Taroko Gorge | Gorges de Taroko | Hualien | - | 24.16 | 121.62 | GROT | MONT | | |
+TW | Jiufen | Jiufen night lanterns | Ruelles à lanternes de Jiufen | - | Jiufen | 25.11 | 121.84 | VILLE | | | |
+TW | Shilin Night Market | Shilin Night Market | Marché de nuit de Shilin | - | Taipei | 25.09 | 121.52 | MARC | GAST | marche_nuit | |
+TW | Sun Moon Lake | Sun Moon Lake | Lac du Soleil et de la Lune | Nantou | - | 23.86 | 120.92 | EAU | | velo | |
+TW | Pingxi Sky Lantern Festival | Pingxi sky lantern | Lâcher de lanternes célestes à Pingxi | - | Pingxi | 25.03 | 121.74 | FEST | | festival_lanternes | |
+# ---------- THAÏLANDE ----------
+TH | Wat Arun | Wat Arun | Temple de l'Aube (Wat Arun) | - | Bangkok | 13.74 | 100.49 | RELI | | | |
+TH | Grand Palace | Grand Palace Bangkok | Grand Palais de Bangkok | - | Bangkok | 13.75 | 100.49 | PALA | RELI | | |
+TH | Damnoen Saduak floating market | Damnoen Saduak floating market | Marché flottant | Ratchaburi | Damnoen Saduak | 13.52 | 99.96 | MARC | BATE | | |
+TH | Phi Phi Islands | Maya Bay Phi Phi | Îles Phi Phi | Krabi | - | 7.68 | 98.77 | PLAG | BATE | ile_tropicale | |
+TH | Railay Beach | Railay Beach | Plage de Railay | Krabi | Krabi | 8.01 | 98.84 | PLAG | MONT | | |
+TH | Phang Nga Bay | Phang Nga Bay kayak | Baie de Phang Nga | Phang Nga | - | 8.27 | 98.50 | BATE | PLAG | karst_bateau | |
+TH | Thai cuisine | Thai cooking class Chiang Mai | Cours de cuisine thaï | Chiang Mai | Chiang Mai | 18.79 | 98.98 | CUIS | GAST | cours_cuisine | Apprendre la cuisine locale après une visite au marché |
+TH | Pad thai | Bangkok street food stall | Cuisine de rue de Bangkok | - | Bangkok | 13.74 | 100.53 | GAST | MARC | cuisine_rue | |
+TH | Elephant Nature Park | Elephant Nature Park | Sanctuaire d'éléphants éthique | Chiang Mai | - | 19.21 | 98.86 | FAUN | | | Observer des éléphants recueillis dans un refuge, sans monte |
+TH | Yi Peng | Yi Peng lantern festival Chiang Mai | Fête des lanternes Yi Peng | Chiang Mai | Chiang Mai | 18.79 | 98.99 | FEST | | festival_lanternes | | Saisonnier (novembre)
+TH | Songkran (Thailand) | Songkran water festival | Fête de l'eau Songkran | - | - | 18.79 | 98.99 | FEST | | | Une gigantesque bataille d'eau pour le nouvel an | Saisonnier (avril)
+TH | Wat Rong Khun | Wat Rong Khun | Temple blanc de Chiang Rai | Chiang Rai | Chiang Rai | 19.82 | 99.76 | RELI | ARTI | | |
+TH | Ayutthaya Historical Park | Wat Mahathat Ayutthaya Buddha head tree | Ruines d'Ayutthaya | - | Ayutthaya | 14.36 | 100.57 | ARCH | RELI | | |
+TH | Muay Thai | Muay Thai stadium | Combat de boxe thaï | - | Bangkok | 13.76 | 100.52 | SPEC | | | |
+TH | Koh Tao | Koh Tao snorkeling | Snorkeling à Koh Tao | Surat Thani | Koh Tao | 10.09 | 99.84 | MARI | PLAG | plongee_recifs | |
+# ---------- CAMBODGE ----------
+KH | Angkor Wat | Angkor Wat sunrise | Angkor Vat au lever du soleil | Siem Reap | Siem Reap | 13.41 | 103.87 | ARCH | RELI | | |
+KH | Ta Prohm | Ta Prohm roots | Ta Prohm et ses racines géantes | Siem Reap | Siem Reap | 13.43 | 103.89 | ARCH | FORE | | |
+KH | Bayon | Bayon faces | Visages du Bayon | Siem Reap | Siem Reap | 13.44 | 103.86 | ARCH | RELI | | |
+KH | Tonlé Sap | Tonle Sap floating village | Villages flottants du Tonlé Sap | Siem Reap | - | 13.05 | 103.90 | BATE | ARTI | | |
+# ---------- VIETNAM ----------
+VN | Ha Long Bay | Ha Long Bay junk | Baie d'Ha Long en jonque | Quảng Ninh | Hạ Long | 20.91 | 107.18 | BATE | PLAG | karst_bateau | |
+VN | Hội An | Hoi An lanterns | Lanternes de Hội An | Quảng Nam | Hội An | 15.88 | 108.33 | VILLE | ARTI,FEST | | |
+VN | Golden Bridge (Vietnam) | Golden Bridge Ba Na Hills | Pont d'Or tenu par des mains géantes | Đà Nẵng | Đà Nẵng | 15.99 | 107.99 | MONU | MONT | | |
+VN | Sơn Đoòng cave | Hang Son Doong | Grotte de Sơn Đoòng | Quảng Bình | Phong Nha | 17.46 | 106.29 | GROT | | | Explorer la plus grande grotte du monde | Expédition très physique
+VN | Phong Nha-Kẻ Bàng National Park | Phong Nha cave boat | Grottes de Phong Nha | Quảng Bình | Phong Nha | 17.58 | 106.28 | GROT | BATE | | |
+VN | Sa Pa | Sapa rice terraces | Rizières de Sa Pa | Lào Cai | Sa Pa | 22.34 | 103.84 | PAYS | | rizieres | |
+VN | Tam Cốc | Tam Coc boat rice | Tam Cốc en barque | Ninh Bình | Ninh Bình | 20.21 | 105.93 | BATE | PAYS | karst_bateau | |
+VN | Phở | Pho bowl Hanoi | Soupe phở | - | Hanoï | 21.03 | 105.85 | GAST | | cuisine_rue | |
+VN | Mekong Delta | Cai Rang floating market | Marché flottant du Mékong | Cần Thơ | Cần Thơ | 10.00 | 105.75 | MARC | BATE | | |
+VN | Hanoi Train Street | Hanoi train street | Rue du train à Hanoï | - | Hanoï | 21.02 | 105.84 | TRAI | VILLE | | |
+VN | Hà Giang Loop | Ha Giang loop mountains | Boucle de Hà Giang | Hà Giang | - | 23.10 | 105.20 | MONT | AUTO | route_mythique | Parcourir des routes de montagne spectaculaires à moto ou en voiture |
+# ---------- LAOS ----------
+LA | Kuang Si Falls | Kuang Si Falls | Cascades de Kuang Si | Luang Prabang | Luang Prabang | 19.75 | 101.99 | CASC | | | |
+LA | Alms giving | Luang Prabang alms giving monks | Procession des moines à l'aube | Luang Prabang | Luang Prabang | 19.89 | 102.14 | RELI | | | Assister à une procession de moines à l'aube |
+LA | Vang Vieng | Vang Vieng karst | Paysages de Vang Vieng | Vientiane | Vang Vieng | 18.92 | 102.45 | PAYS | | | |
+# ---------- MALAISIE ----------
+MY | Petronas Towers | Petronas Towers | Tours Petronas | - | Kuala Lumpur | 3.16 | 101.71 | VILLE | MONU | | |
+MY | Batu Caves | Batu Caves | Grottes de Batu | Selangor | Gombak | 3.24 | 101.68 | RELI | GROT | | | 272 marches
+MY | Bornean orangutan | Sepilok orangutan | Orangs-outans de Bornéo | Sabah | Sandakan | 5.87 | 118.06 | FAUN | FORE | primates | |
+MY | Mount Kinabalu | Mount Kinabalu | Mont Kinabalu | Sabah | - | 6.08 | 116.56 | MONT | | | |
+MY | George Town, Penang | George Town Penang street food | Cuisine de rue de Penang | Penang | George Town | 5.41 | 100.33 | GAST | VILLE | cuisine_rue | |
+MY | Cameron Highlands | Cameron Highlands tea plantation | Plantations de thé des Cameron Highlands | Pahang | - | 4.47 | 101.38 | PAYS | | | |
+MY | Sipadan | Sipadan turtle reef | Tortues et récifs de Sipadan | Sabah | Semporna | 4.11 | 118.63 | MARI | | plongee_recifs | | Plongée, permis limités
+# ---------- SINGAPOUR ----------
+SG | Gardens by the Bay | Gardens by the Bay Supertree | Gardens by the Bay | - | Singapour | 1.28 | 103.86 | PAYS | SPEC | | |
+SG | Marina Bay Sands | Marina Bay Sands infinity pool | Marina Bay Sands | - | Singapour | 1.28 | 103.86 | HEBE | VILLE | | |
+SG | Jewel Changi Airport | Jewel Changi Rain Vortex | Cascade intérieure de Jewel Changi | - | Singapour | 1.36 | 103.99 | MONU | CASC | | |
+SG | Hawker centre | Singapore hawker centre | Centres de restauration populaire (hawker) | - | Singapour | 1.28 | 103.85 | GAST | | cuisine_rue | |
+SG | Night Safari, Singapore | Singapore Night Safari | Safari de nuit | - | Singapour | 1.40 | 103.79 | FAUN | PARC | | |
+SG | Marina Bay Street Circuit | Marina Bay Street Circuit night race | Circuit urbain de nuit de Marina Bay | - | Singapour | 1.29 | 103.86 | AUTO | FEST | f1 | |
+# ---------- INDONÉSIE ----------
+ID | Borobudur | Borobudur sunrise | Temple de Borobudur | Java central | Magelang | -7.61 | 110.20 | RELI | ARCH | | |
+ID | Prambanan | Prambanan | Temples de Prambanan | Yogyakarta | Yogyakarta | -7.75 | 110.49 | RELI | ARCH | | |
+ID | Mount Bromo | Mount Bromo sunrise | Volcan Bromo au lever du soleil | Java oriental | - | -7.94 | 112.95 | VOLC | | | |
+ID | Ijen | Ijen blue fire crater | Cratère et flammes bleues du Kawah Ijen | Java oriental | Banyuwangi | -8.06 | 114.24 | VOLC | | volcan_actif | | Gaz toxiques, marche nocturne
+ID | Tegallalang | Tegallalang rice terraces | Rizières en terrasses de Bali | Bali | Ubud | -8.43 | 115.28 | PAYS | | rizieres | |
+ID | Pura Ulun Danu Bratan | Pura Ulun Danu Bratan | Temple sur le lac Bratan | Bali | Bedugul | -8.28 | 115.17 | RELI | EAU | | |
+ID | Kecak | Kecak dance Uluwatu | Danse du Kecak au coucher du soleil | Bali | Uluwatu | -8.83 | 115.09 | SPEC | | | Un spectacle de danse traditionnelle au coucher du soleil |
+ID | Komodo dragon | Komodo dragon | Dragons de Komodo | Nusa Tenggara | Komodo | -8.55 | 119.49 | FAUN | | | |
+ID | Padar Island | Padar Island | Île de Padar | Nusa Tenggara | Komodo | -8.65 | 119.58 | PLAG | MONT | | |
+ID | Raja Ampat Islands | Raja Ampat | Archipel de Raja Ampat | Papouasie | - | -0.50 | 130.50 | MARI | PLAG | plongee_recifs | |
+ID | Kelingking Beach | Kelingking Beach Nusa Penida | Falaise de Kelingking | Bali | Nusa Penida | -8.75 | 115.47 | PLAG | | | |
+ID | Batik | batik making Yogyakarta | Atelier de batik | Yogyakarta | Yogyakarta | -7.80 | 110.36 | ARTI | | | S'initier à une technique traditionnelle de teinture à la cire |
+ID | Gili Islands | Gili turtle snorkeling | Tortues des îles Gili | Lombok | Gili | -8.35 | 116.04 | MARI | PLAG | tortues | |
+# ---------- PHILIPPINES ----------
+PH | Chocolate Hills | Chocolate Hills Bohol | Collines de Chocolat | Bohol | Carmen | 9.83 | 124.17 | PAYS | | | |
+PH | El Nido, Palawan | El Nido lagoon | Lagons d'El Nido | Palawan | El Nido | 11.18 | 119.39 | PLAG | BATE | ile_tropicale | |
+PH | Whale shark | whale shark Philippines | Nager avec des requins-baleines | - | - | 9.80 | 123.40 | MARI | | requins_baleines | Nager avec le plus grand poisson du monde | Savoir nager
+PH | Banaue Rice Terraces | Banaue Rice Terraces | Rizières de Banaue | Ifugao | Banaue | 16.92 | 121.06 | PAYS | | rizieres | |
+PH | Puerto Princesa Subterranean River National Park | Puerto Princesa Underground River | Rivière souterraine de Puerto Princesa | Palawan | Puerto Princesa | 10.17 | 118.92 | GROT | BATE | | |
+PH | Philippine tarsier | Philippine tarsier | Tarsiers de Bohol | Bohol | - | 9.70 | 124.00 | FAUN | FORE | | |
+PH | Kawasan Falls | Kawasan Falls | Cascades de Kawasan | Cebu | Badian | 9.80 | 123.37 | CASC | | | |
+# ---------- INDE ----------
+IN | Taj Mahal | Taj Mahal | Taj Mahal | Uttar Pradesh | Agra | 27.18 | 78.04 | MONU | | | |
+IN | Amber Fort | Amber Fort Jaipur | Fort d'Amber | Rajasthan | Jaipur | 26.99 | 75.85 | PALA | | | |
+IN | Hawa Mahal | Hawa Mahal | Palais des Vents | Rajasthan | Jaipur | 26.92 | 75.83 | PALA | VILLE | | |
+IN | Varanasi | Varanasi ghats Ganga aarti | Cérémonie au bord du Gange à Varanasi | Uttar Pradesh | Varanasi | 25.31 | 83.01 | RELI | FEST | | |
+IN | Golden Temple | Golden Temple Amritsar | Temple d'Or | Pendjab | Amritsar | 31.62 | 74.88 | RELI | | | |
+IN | Kerala backwaters | Kerala backwaters houseboat | Backwaters du Kerala en péniche | Kerala | Alleppey | 9.50 | 76.34 | BATE | HEBE | | Dormir sur une péniche traditionnelle au fil des canaux |
+IN | Jaisalmer | Jaisalmer Fort | Fort de Jaisalmer | Rajasthan | Jaisalmer | 26.91 | 70.91 | PALA | DESE | | |
+IN | Thar Desert | Thar desert camel safari | Dunes du désert du Thar | Rajasthan | Jaisalmer | 26.80 | 70.60 | DESE | | nuit_desert | |
+IN | Holi | Holi festival colours | Fête des couleurs (Holi) | - | - | 27.50 | 77.67 | FEST | | | Une fête où tout le monde se lance des poudres colorées | Saisonnier (mars)
+IN | Indian spices | Indian spice market | Marché aux épices indien | - | Delhi | 28.66 | 77.22 | MARC | GAST | marche_epices | |
+IN | Indian cuisine | Indian cooking class | Cours de cuisine indienne | - | - | 26.90 | 75.80 | CUIS | GAST | cours_cuisine | Apprendre à cuisiner currys et pains au tandoor |
+IN | Darjeeling Himalayan Railway | Darjeeling Himalayan Railway | Petit train de Darjeeling | Bengale-Occidental | Darjeeling | 27.04 | 88.26 | TRAI | MONT | train_panoramique | |
+IN | Ranthambore National Park | Ranthambore tiger | Tigres de Ranthambore | Rajasthan | Sawai Madhopur | 26.02 | 76.50 | FAUN | | safari | |
+IN | Ellora Caves | Kailasa temple Ellora | Temple troglodyte de Kailash (Ellora) | Maharashtra | Aurangabad | 20.02 | 75.18 | ARCH | RELI,GROT | | |
+IN | Hampi | Hampi Virupaksha boulders | Ruines de Hampi | Karnataka | Hampi | 15.33 | 76.46 | ARCH | | | |
+IN | Meenakshi Temple | Meenakshi Temple gopuram | Temple de Meenakshi | Tamil Nadu | Madurai | 9.92 | 78.12 | RELI | ARTI | | |
+IN | Ladakh | Pangong Lake | Lac Pangong au Ladakh | Ladakh | - | 33.75 | 78.65 | EAU | MONT | | | Très haute altitude
+IN | Mysore Palace | Mysore Palace illuminated | Palais de Mysore illuminé | Karnataka | Mysore | 12.31 | 76.65 | PALA | | | |
+# ---------- SRI LANKA ----------
+LK | Sigiriya | Sigiriya rock | Rocher du Lion de Sigiriya | Central | Sigiriya | 7.96 | 80.76 | ARCH | MONT | | | Nombreuses marches
+LK | Nine Arch Bridge | Nine Arch Bridge Ella train | Pont des Neuf Arches | Uva | Ella | 6.88 | 81.06 | TRAI | PAYS | train_panoramique | |
+LK | Sri Lankan elephant | Minneriya elephants | Rassemblement d'éléphants à Minneriya | Central-Nord | Minneriya | 8.03 | 80.90 | FAUN | | safari | |
+LK | Tea production in Sri Lanka | Sri Lanka tea pickers | Plantations de thé du Sri Lanka | Central | Nuwara Eliya | 6.95 | 80.78 | PAYS | ARTI | | |
+LK | Temple of the Tooth | Temple of the Tooth Kandy | Temple de la Dent | Central | Kandy | 7.29 | 80.64 | RELI | | | |
+LK | Galle Fort | Galle Fort lighthouse | Fort de Galle | Sud | Galle | 6.03 | 80.22 | VILLE | | | |
+# ---------- NÉPAL / BHOUTAN ----------
+NP | Annapurna Massif | Annapurna Poon Hill sunrise | Lever du soleil sur les Annapurnas | Gandaki | Pokhara | 28.40 | 83.70 | MONT | | randonnee_montagne | | Randonnée en altitude
+NP | Mount Everest | Mount Everest | Mont Everest | Koshi | - | 27.99 | 86.93 | MONT | | | | Très haute altitude
+NP | Bhaktapur Durbar Square | Bhaktapur Durbar Square | Place Durbar de Bhaktapur | Bagmati | Bhaktapur | 27.67 | 85.43 | VILLE | ARTI | | |
+NP | Boudhanath | Boudhanath stupa | Stupa de Boudhanath | Bagmati | Katmandou | 27.72 | 85.36 | RELI | | | |
+NP | Chitwan National Park | Chitwan rhinoceros | Rhinocéros de Chitwan | Bagmati | Sauraha | 27.50 | 84.33 | FAUN | | safari | |
+BT | Paro Taktsang | Paro Taktsang | Monastère du Nid du Tigre | Paro | Paro | 27.49 | 89.36 | RELI | MONT | | | Montée ~2-3 h
+# ---------- MONGOLIE ----------
+MN | Yurt | Mongolian ger steppe | Nuit sous la yourte dans la steppe | - | - | 47.50 | 104.00 | HEBE | PAYS | hebergement_insolite | Dormir sous une yourte chez des nomades |
+MN | Naadam | Naadam festival horse race | Festival du Naadam | - | Oulan-Bator | 47.92 | 106.92 | FEST | SPEC | | Courses de chevaux, lutte et tir à l'arc traditionnels | Saisonnier (juillet)
+MN | Gobi Desert | Khongoryn Els dunes | Dunes chantantes du Gobi | Ömnögovi | - | 43.77 | 102.25 | DESE | | nuit_desert | |
+MN | Golden eagle | Mongolian eagle hunter | Chasseurs à l'aigle kazakhs | Bayan-Ölgii | Ölgii | 48.97 | 89.96 | ARTI | FAUN | | Rencontrer des fauconniers qui chassent avec des aigles |
+# ---------- OUZBÉKISTAN / KAZAKHSTAN / KIRGHIZISTAN ----------
+UZ | Registan | Registan Samarkand | Place du Registan | Samarcande | Samarcande | 39.65 | 66.98 | MONU | ARCH | | |
+UZ | Shah-i-Zinda | Shah-i-Zinda | Nécropole de Shah-i-Zinda | Samarcande | Samarcande | 39.66 | 66.99 | RELI | ARTI | | |
+UZ | Itchan Kala | Itchan Kala Khiva | Ville fortifiée de Khiva | Khorezm | Khiva | 41.38 | 60.36 | VILLE | ARCH | | |
+UZ | Po-i-Kalyan | Po-i-Kalyan Bukhara | Minaret Kalon de Boukhara | Boukhara | Boukhara | 39.78 | 64.42 | RELI | VILLE | | |
+UZ | Plov | Uzbek plov | Plov ouzbek cuisiné en chaudron géant | - | Tachkent | 41.31 | 69.28 | GAST | | | |
+KZ | Charyn Canyon | Charyn Canyon | Canyon de Charyn | Almaty | - | 43.35 | 79.08 | GROT | DESE | | |
+KZ | Kolsai Lakes | Kolsai Lakes | Lacs de Kolsay | Almaty | - | 42.93 | 78.32 | EAU | MONT | | |
+KG | Song-Kul | Song Kol yurt | Lac Song-Köl et ses yourtes | Naryn | - | 41.83 | 75.12 | EAU | HEBE | | |

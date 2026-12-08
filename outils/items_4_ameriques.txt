@@ -1,0 +1,166 @@
+# ---------- ÉTATS-UNIS ----------
+US | Grand Canyon | Grand Canyon South Rim | Grand Canyon | Arizona | Grand Canyon Village | 36.06 | -112.14 | GROT | DESE,PAYS | | |
+US | Horseshoe Bend (Arizona) | Horseshoe Bend Arizona | Horseshoe Bend | Arizona | Page | 36.88 | -111.51 | GROT | EAU | | |
+US | Antelope Canyon | Antelope Canyon light beam | Antelope Canyon | Arizona | Page | 36.86 | -111.37 | GROT | | | |
+US | Monument Valley | Monument Valley | Monument Valley | Arizona/Utah | - | 36.98 | -110.10 | DESE | PAYS | route_mythique | |
+US | Sphere (venue) | Sphere Las Vegas exterior | La Sphere de Las Vegas | Nevada | Las Vegas | 36.12 | -115.17 | SPEC | MONU | | Un spectacle immersif sur un écran sphérique géant |
+US | Las Vegas Strip | Las Vegas Strip night | Le Strip de Las Vegas de nuit | Nevada | Las Vegas | 36.11 | -115.17 | VILLE | SPEC | | |
+US | Route 66 | Route 66 Arizona sign diner | Route 66 | Arizona | Seligman | 35.33 | -112.88 | AUTO | PAYS | route_mythique | Rouler sur une route mythique bordée de diners rétro |
+US | Arches National Park | Delicate Arch | Delicate Arch | Utah | Moab | 38.74 | -109.50 | DESE | MONT | | |
+US | Bryce Canyon National Park | Bryce Canyon hoodoos | Cheminées de fée de Bryce Canyon | Utah | - | 37.59 | -112.19 | GROT | MONT | | |
+US | Zion National Park | Zion Narrows | The Narrows à Zion | Utah | Springdale | 37.30 | -112.95 | GROT | EAU | | Remonter une rivière au fond d'un canyon étroit | Marche dans l'eau
+US | Yellowstone National Park | Grand Prismatic Spring | Source Grand Prismatic à Yellowstone | Wyoming | - | 44.52 | -110.84 | VOLC | | | |
+US | Old Faithful | Old Faithful geyser | Geyser Old Faithful | Wyoming | - | 44.46 | -110.83 | VOLC | | | |
+US | American bison | bison Yellowstone Lamar Valley | Bisons dans les grandes plaines | Wyoming | - | 44.90 | -110.20 | FAUN | | safari | |
+US | Death Valley National Park | Death Valley Mesquite dunes | Vallée de la Mort | Californie/Nevada | - | 36.50 | -117.08 | DESE | ASTR | voie_lactee | |
+US | Hoover Dam | Hoover Dam | Barrage Hoover | Nevada | Boulder City | 36.02 | -114.74 | MONU | | | |
+US | Texas barbecue | Texas barbecue brisket | Barbecue texan (brisket fumé) | Texas | Austin | 30.27 | -97.74 | GAST | CUIS | barbecue | Apprendre les secrets d'une viande fumée pendant douze heures |
+US | Rodeo | rodeo Texas bull riding | Rodéo texan | Texas | Fort Worth | 32.79 | -97.35 | SPEC | FEST | | Assister à un rodéo traditionnel |
+US | Ranch | Texas ranch horses cowboys | Séjour dans un ranch | Texas | - | 30.00 | -99.00 | HEBE | FAUN | equitation_ranch | Vivre quelques jours dans un ranch avec chevaux et bétail |
+US | Space Center Houston | Space Center Houston Saturn V | Centre spatial de Houston | Texas | Houston | 29.55 | -95.10 | MUSE | | | |
+US | Circuit of the Americas | Circuit of the Americas tower | Circuit des Amériques | Texas | Austin | 30.13 | -97.64 | AUTO | | f1 | |
+US | San Antonio River Walk | San Antonio River Walk | River Walk de San Antonio | Texas | San Antonio | 29.42 | -98.49 | VILLE | | | |
+US | Muscle car | classic muscle car show | Rassemblement de muscle cars | - | - | 33.00 | -97.00 | AUTO | FEST | automobile | Un rassemblement de voitures américaines de collection |
+US | Petersen Automotive Museum | Petersen Automotive Museum | Musée automobile Petersen | Californie | Los Angeles | 34.06 | -118.36 | AUTO | MUSE | automobile | |
+US | Kennedy Space Center | Kennedy Space Center rocket garden | Centre spatial Kennedy | Floride | Cap Canaveral | 28.52 | -80.68 | MUSE | | | |
+US | Everglades National Park | Everglades airboat alligator | Hydroglisseur dans les Everglades | Floride | - | 25.75 | -80.80 | FAUN | BATE | | |
+US | Walt Disney World | Magic Kingdom Cinderella Castle | Walt Disney World | Floride | Orlando | 28.42 | -81.58 | PARC | | parc_attractions | |
+US | Universal Orlando | Wizarding World of Harry Potter Hogsmeade | Universal Orlando et son monde de sorciers | Floride | Orlando | 28.47 | -81.47 | PARC | SPEC | parc_attractions | |
+US | Miami Beach, Florida | Miami Beach Art Deco Ocean Drive | Miami Beach et l'Art déco | Floride | Miami | 25.78 | -80.13 | PLAG | VILLE | | |
+US | Florida Keys | Seven Mile Bridge Florida Keys | Route des Keys | Floride | Marathon | 24.70 | -81.17 | PLAG | AUTO | route_mythique | |
+US | West Indian manatee | manatee Crystal River | Lamantins de Floride | Floride | Crystal River | 28.90 | -82.59 | MARI | | | Nager près de lamantins dans une eau limpide | Saisonnier (hiver)
+US | Statue of Liberty | Statue of Liberty | Statue de la Liberté | New York | New York | 40.69 | -74.04 | MONU | BATE | | |
+US | Rockefeller Center Christmas Tree | Rockefeller Center Christmas Tree | Sapin de Noël du Rockefeller Center | New York | New York | 40.76 | -73.98 | FEST | VILLE | marche_noel | | Saisonnier (déc.)
+US | Times Square | Times Square night | Times Square | New York | New York | 40.76 | -73.99 | VILLE | | | |
+US | Central Park | Central Park Bow Bridge | Central Park | New York | New York | 40.78 | -73.97 | VILLE | | | |
+US | Broadway theatre | Broadway musical theatre | Comédie musicale à Broadway | New York | New York | 40.76 | -73.99 | SPEC | | | Assister à une comédie musicale |
+US | New York Public Library Main Branch | Rose Main Reading Room | Salle de lecture de la New York Public Library | New York | New York | 40.75 | -73.98 | BIBL | | bibliotheques | |
+US | Metropolitan Museum of Art | Metropolitan Museum of Art Temple of Dendur | Metropolitan Museum of Art | New York | New York | 40.78 | -73.96 | MUSE | | | |
+US | Brooklyn Bridge | Brooklyn Bridge | Pont de Brooklyn | New York | New York | 40.71 | -74.00 | MONU | VILLE | | |
+US | Library of Congress | Library of Congress Main Reading Room | Bibliothèque du Congrès | District de Columbia | Washington | 38.89 | -77.00 | BIBL | | bibliotheques | |
+US | National Air and Space Museum | National Air and Space Museum | Musée de l'Air et de l'Espace | District de Columbia | Washington | 38.89 | -77.02 | MUSE | | | |
+US | New Orleans | New Orleans French Quarter jazz | Jazz dans le Vieux Carré de La Nouvelle-Orléans | Louisiane | La Nouvelle-Orléans | 29.96 | -90.06 | SPEC | VILLE | | |
+US | Mardi Gras in New Orleans | Mardi Gras New Orleans parade | Mardi Gras à La Nouvelle-Orléans | Louisiane | La Nouvelle-Orléans | 29.95 | -90.07 | FEST | | carnaval | | Saisonnier (février)
+US | Graceland | Graceland Memphis | Graceland | Tennessee | Memphis | 35.05 | -90.03 | MUSE | | | |
+US | Kīlauea | Kilauea lava | Volcan Kīlauea à Hawaï | Hawaï | - | 19.41 | -155.28 | VOLC | | volcan_actif | |
+US | Na Pali Coast State Wilderness Park | Na Pali Coast | Côte de Nā Pali | Hawaï | Kauai | 22.17 | -159.65 | PLAG | MONT | | |
+US | Mauna Kea Observatories | Mauna Kea observatories | Observatoires du Mauna Kea | Hawaï | - | 19.82 | -155.47 | ASTR | MONT | voie_lactee | | Très haute altitude, âge min. au sommet
+US | Glacier Bay National Park and Preserve | Glacier Bay Alaska | Glaciers de l'Alaska | Alaska | - | 58.67 | -136.90 | GLAC | BATE | glacier | |
+US | Denali | Denali | Mont Denali | Alaska | - | 63.07 | -151.01 | MONT | FAUN | | |
+US | Brown bear | Brooks Falls bear salmon | Ours pêchant le saumon | Alaska | Katmai | 58.55 | -155.78 | FAUN | | | | Saisonnier (juillet)
+US | Mount Rushmore | Mount Rushmore | Mont Rushmore | Dakota du Sud | Keystone | 43.88 | -103.46 | MONU | | | |
+# ---------- CANADA ----------
+CA | Horseshoe Falls | Horseshoe Falls Niagara | Chutes du Fer à cheval (Niagara) | Ontario | Niagara Falls | 43.08 | -79.08 | CASC | | | |
+CA | Moraine Lake | Moraine Lake | Lac Moraine | Alberta | Lake Louise | 51.32 | -116.19 | EAU | MONT | | |
+CA | Lake Louise | Lake Louise canoe | Lac Louise | Alberta | Lake Louise | 51.42 | -116.22 | EAU | MONT | kayak | |
+CA | Icefields Parkway | Icefields Parkway | Promenade des Glaciers | Alberta | Jasper | 52.20 | -117.20 | MONT | AUTO,GLAC | route_mythique | |
+CA | Rocky Mountaineer | Rocky Mountaineer train | Train panoramique des Rocheuses | Colombie-Britannique | - | 51.00 | -118.00 | TRAI | MONT | train_panoramique | |
+CA | Old Quebec | Chateau Frontenac | Château Frontenac et le Vieux-Québec | Québec | Québec | 46.81 | -71.20 | VILLE | PALA | | |
+CA | Quebec Winter Carnival | Quebec Winter Carnival | Carnaval d'hiver de Québec | Québec | Québec | 46.81 | -71.21 | FEST | GLAC | carnaval | | Saisonnier (février)
+CA | Montreal | Old Montreal Notre-Dame Basilica | Vieux-Montréal | Québec | Montréal | 45.50 | -73.56 | VILLE | | | |
+CA | Notre-Dame Basilica (Montreal) | Notre-Dame Basilica Montreal interior | Basilique Notre-Dame de Montréal | Québec | Montréal | 45.50 | -73.56 | RELI | SPEC | | |
+CA | Maple syrup | sugar shack Quebec maple taffy | Cabane à sucre | Québec | - | 46.00 | -72.50 | GAST | ARTI | | Goûter la tire d'érable sur la neige | Saisonnier (printemps)
+CA | Tadoussac | Tadoussac whale beluga | Baleines du Saint-Laurent | Québec | Tadoussac | 48.14 | -69.72 | MARI | BATE | baleines | | Saisonnier (été-automne)
+CA | Churchill, Manitoba | Churchill polar bears | Ours polaires de Churchill | Manitoba | Churchill | 58.77 | -94.17 | FAUN | GLAC | | | Saisonnier (octobre-novembre)
+CA | Yukon | aurora Yukon Whitehorse | Aurores boréales du Yukon | Yukon | Whitehorse | 60.72 | -135.06 | ASTR | | aurores | | Saisonnier
+CA | Bay of Fundy | Hopewell Rocks | Marées de la baie de Fundy | Nouveau-Brunswick | Hopewell Cape | 45.82 | -64.58 | PLAG | | | |
+CA | Pacific Rim National Park Reserve | Tofino Pacific Rim | Côte sauvage de Tofino | Colombie-Britannique | Tofino | 49.15 | -125.90 | PLAG | FORE | | |
+CA | CN Tower | CN Tower Toronto | Tour CN de Toronto | Ontario | Toronto | 43.64 | -79.39 | VILLE | MONU | | |
+CA | Hôtel de Glace | Hotel de Glace Quebec | Hôtel de glace de Québec | Québec | Québec | 46.86 | -71.34 | HEBE | GLAC | hebergement_insolite | | Saisonnier (hiver)
+# ---------- MEXIQUE ----------
+MX | Chichen Itza | Chichen Itza El Castillo | Chichén Itzá | Yucatán | - | 20.68 | -88.57 | ARCH | | | |
+MX | Tulum | Tulum ruins beach | Ruines de Tulum face à la mer | Quintana Roo | Tulum | 20.21 | -87.43 | ARCH | PLAG | | |
+MX | Cenote | Cenote Ik Kil | Baignade dans un cénote | Yucatán | - | 20.66 | -88.55 | GROT | EAU | cenote | Se baigner dans un puits naturel au milieu de la jungle |
+MX | Palenque | Palenque | Cité maya de Palenque | Chiapas | Palenque | 17.48 | -92.05 | ARCH | FORE | | |
+MX | Teotihuacan | Teotihuacan Pyramid of the Sun | Teotihuacan | Mexico | - | 19.69 | -98.84 | ARCH | | | |
+MX | Day of the Dead | Day of the Dead Mexico | Fête des morts (Día de Muertos) | - | Oaxaca | 17.06 | -96.73 | FEST | ARTI | | Une grande fête colorée en mémoire des ancêtres | Saisonnier (1-2 novembre)
+MX | Monarch Butterfly Biosphere Reserve | monarch butterflies Mexico | Forêts des papillons monarques | Michoacán | - | 19.60 | -100.27 | FAUN | FORE | | | Saisonnier (hiver), altitude
+MX | Copper Canyon | Copper Canyon Chepe train | Train El Chepe dans le Canyon du Cuivre | Chihuahua | - | 27.50 | -107.70 | TRAI | GROT | train_panoramique | |
+MX | Isla Holbox | Holbox whale shark | Requins-baleines de Holbox | Quintana Roo | Holbox | 21.52 | -87.38 | MARI | | requins_baleines | | Saisonnier (été), savoir nager
+MX | Mexican cuisine | Mexican cooking class mole | Cours de cuisine mexicaine | Oaxaca | Oaxaca | 17.06 | -96.72 | CUIS | GAST | cours_cuisine | Préparer tortillas et sauces traditionnelles avec une cuisinière locale |
+MX | Taco | tacos al pastor | Tacos de rue | - | Mexico | 19.43 | -99.13 | GAST | | cuisine_rue | |
+MX | Frida Kahlo Museum | Casa Azul Frida Kahlo | Maison bleue de Frida Kahlo | - | Mexico | 19.36 | -99.16 | MUSE | | | |
+MX | Biblioteca Vasconcelos | Biblioteca Vasconcelos | Bibliothèque Vasconcelos | - | Mexico | 19.45 | -99.15 | BIBL | | bibliotheques | |
+MX | Xcaret Park | Xcaret park | Parc écologique de Xcaret | Quintana Roo | Playa del Carmen | 20.58 | -87.12 | PARC | MARI,SPEC | parc_attractions | |
+MX | Guanajuato | Guanajuato colorful houses | Ville colorée de Guanajuato | Guanajuato | Guanajuato | 21.02 | -101.26 | VILLE | | | |
+MX | Gray whale | gray whale Baja California | Baleines grises de Basse-Californie | Basse-Californie du Sud | San Ignacio | 26.80 | -113.20 | MARI | BATE | baleines | | Saisonnier (janvier-avril)
+MX | Lucha libre | Lucha libre Arena Mexico | Combat de lucha libre | - | Mexico | 19.42 | -99.15 | SPEC | | | Assister à un spectacle de catch masqué |
+# ---------- AMÉRIQUE CENTRALE & CARAÏBES ----------
+CR | Arenal Volcano | Arenal Volcano | Volcan Arenal | Alajuela | La Fortuna | 10.46 | -84.70 | VOLC | THER | thermes | |
+CR | Monteverde Cloud Forest Reserve | Monteverde hanging bridges | Ponts suspendus de la forêt de nuages | Puntarenas | Monteverde | 10.30 | -84.80 | FORE | | | Marcher sur des ponts suspendus au-dessus de la canopée |
+CR | Sloth | sloth Costa Rica | Paresseux | - | - | 9.39 | -84.14 | FAUN | FORE | | |
+CR | Zip-line | zipline Costa Rica canopy | Tyrolienne au-dessus de la forêt | - | Monteverde | 10.30 | -84.82 | FORE | PARC | tyrolienne | Survoler la forêt tropicale suspendu à un câble | Poids et âge minimum
+CR | Tortuguero National Park | Tortuguero turtle | Tortues de Tortuguero | Limón | Tortuguero | 10.54 | -83.50 | FAUN | BATE | tortues | | Saisonnier
+CR | Manuel Antonio National Park | Manuel Antonio beach | Plage de Manuel Antonio | Puntarenas | Quepos | 9.39 | -84.14 | PLAG | FORE | | |
+CR | Red-eyed tree frog | red-eyed tree frog | Grenouilles de la forêt tropicale | - | - | 10.40 | -84.00 | FAUN | FORE | | |
+PA | Panama Canal | Miraflores Locks Panama Canal | Écluses du canal de Panama | Panamá | Panama | 9.02 | -79.59 | MONU | BATE | | |
+PA | San Blas Islands | San Blas Islands Guna Yala | Îles San Blas | Guna Yala | - | 9.57 | -78.82 | PLAG | ARTI | ile_tropicale | |
+GT | Tikal | Tikal temple | Tikal | Petén | - | 17.22 | -89.62 | ARCH | FORE | | |
+GT | Lake Atitlán | Lake Atitlan volcano | Lac Atitlán | Sololá | Panajachel | 14.70 | -91.20 | EAU | VOLC | | |
+GT | Antigua Guatemala | Antigua Guatemala arch volcano | Antigua Guatemala | Sacatepéquez | Antigua | 14.56 | -90.73 | VILLE | VOLC | | |
+BZ | Great Blue Hole | Great Blue Hole | Grand trou bleu | - | - | 17.32 | -87.53 | MARI | | plongee_recifs | |
+BZ | Belize Barrier Reef | Belize Barrier Reef snorkel | Barrière de corail du Belize | - | Caye Caulker | 17.75 | -88.02 | MARI | PLAG | plongee_recifs | |
+CU | Havana | Havana classic car | Voitures américaines anciennes de La Havane | - | La Havane | 23.14 | -82.36 | AUTO | VILLE | automobile | |
+CU | Viñales Valley | Vinales valley | Vallée de Viñales | Pinar del Río | Viñales | 22.62 | -83.71 | PAYS | ARTI | | |
+CU | Trinidad, Cuba | Trinidad Cuba street | Trinidad | Sancti Spíritus | Trinidad | 21.80 | -79.98 | VILLE | SPEC | | |
+# ---------- PÉROU ----------
+PE | Machu Picchu | Machu Picchu | Machu Picchu | Cusco | Aguas Calientes | -13.16 | -72.55 | ARCH | MONT | | |
+PE | Rainbow Mountain (Peru) | Vinicunca Rainbow Mountain | Montagne arc-en-ciel (Vinicunca) | Cusco | - | -13.87 | -71.30 | MONT | | | | Très haute altitude (5 000 m)
+PE | Lake Titicaca | Uros floating islands | Îles flottantes des Uros (lac Titicaca) | Puno | Puno | -15.82 | -69.97 | EAU | ARTI | | |
+PE | Nazca Lines | Nazca Lines hummingbird | Lignes de Nazca | Ica | Nazca | -14.70 | -75.13 | ARCH | DESE | | Survoler de mystérieux géoglyphes en petit avion |
+PE | Huacachina | Huacachina oasis | Oasis de Huacachina | Ica | Ica | -14.09 | -75.76 | DESE | | | |
+PE | Sacred Valley | Moray Inca terraces | Terrasses incas de Moray | Cusco | Maras | -13.33 | -72.20 | ARCH | PAYS | | |
+PE | Colca Canyon | Colca Canyon condor | Condors du canyon de Colca | Arequipa | Chivay | -15.61 | -71.88 | FAUN | GROT | | |
+PE | Ceviche | ceviche Peru | Cuisine péruvienne | - | Lima | -12.05 | -77.04 | GAST | CUIS | cours_cuisine | |
+PE | Amazon rainforest | Amazon rainforest Peru river | Forêt amazonienne | Madre de Dios | Puerto Maldonado | -12.60 | -69.19 | FORE | FAUN,BATE | | Explorer la jungle en pirogue avec un guide |
+PE | Inca Trail to Machu Picchu | Inca Trail | Chemin de l'Inca | Cusco | - | -13.20 | -72.50 | MONT | ARCH | randonnee_montagne | | Trek de 4 jours, permis
+# ---------- BOLIVIE ----------
+BO | Salar de Uyuni | Salar de Uyuni reflection | Salar d'Uyuni | Potosí | Uyuni | -20.13 | -67.49 | DESE | ASTR | | |
+BO | Laguna Colorada | Laguna Colorada flamingos | Laguna Colorada | Potosí | - | -22.20 | -67.78 | EAU | FAUN | | | Très haute altitude
+BO | Mi Teleférico | Mi Teleferico La Paz | Téléphériques de La Paz | La Paz | La Paz | -16.50 | -68.15 | VILLE | TRAI | | |
+BO | Uyuni train cemetery | Uyuni train cemetery | Cimetière de trains d'Uyuni | Potosí | Uyuni | -20.48 | -66.83 | TRAI | DESE | | |
+# ---------- CHILI ----------
+CL | Atacama Desert | Valle de la Luna Atacama | Vallée de la Lune (Atacama) | Antofagasta | San Pedro de Atacama | -22.91 | -68.27 | DESE | | | |
+CL | Paranal Observatory | Paranal Observatory Milky Way | Ciel de l'observatoire de Paranal | Antofagasta | - | -24.63 | -70.40 | ASTR | DESE | voie_lactee | Observer le ciel nocturne parmi les plus purs du monde |
+CL | El Tatio | El Tatio geysers | Geysers d'El Tatio | Antofagasta | - | -22.33 | -68.01 | VOLC | | | | Très haute altitude, lever très tôt
+CL | Torres del Paine National Park | Torres del Paine | Torres del Paine | Magallanes | - | -50.94 | -73.40 | MONT | EAU | randonnee_montagne | |
+CL | Moai | Moai Ahu Tongariki | Moaï de l'île de Pâques | Valparaíso | Hanga Roa | -27.13 | -109.28 | ARCH | | | |
+CL | Valparaíso | Valparaiso colourful hills | Collines colorées de Valparaíso | Valparaíso | Valparaíso | -33.05 | -71.62 | VILLE | | | |
+CL | Marble Caves | Marble Caves Chile | Cathédrales de marbre | Aysén | Puerto Río Tranquilo | -46.65 | -72.62 | GROT | BATE,EAU | kayak | |
+CL | Chilean wine | Chile vineyard Andes | Vignobles au pied des Andes | Santiago | - | -33.60 | -70.70 | PAYS | GAST | | |
+# ---------- ARGENTINE ----------
+AR | Iguazu Falls | Iguazu Falls Devil's Throat | Chutes d'Iguazú | Misiones | Puerto Iguazú | -25.69 | -54.44 | CASC | FORE | | |
+AR | Perito Moreno Glacier | Perito Moreno Glacier | Glacier Perito Moreno | Santa Cruz | El Calafate | -50.50 | -73.05 | GLAC | BATE | glacier | |
+AR | Mount Fitz Roy | Fitz Roy Laguna de los Tres | Mont Fitz Roy | Santa Cruz | El Chaltén | -49.27 | -73.04 | MONT | | randonnee_montagne | |
+AR | Tango | tango Buenos Aires San Telmo | Tango à Buenos Aires | - | Buenos Aires | -34.62 | -58.37 | SPEC | | | Assister à un spectacle ou prendre un cours de tango |
+AR | El Ateneo Grand Splendid | El Ateneo Grand Splendid | Librairie El Ateneo Grand Splendid | - | Buenos Aires | -34.60 | -58.39 | BIBL | | librairies | |
+AR | Asado | Argentine asado parrilla | Asado argentin | - | - | -34.60 | -58.40 | GAST | | barbecue | |
+AR | Quebrada de Humahuaca | Cerro de los Siete Colores Purmamarca | Montagne aux sept couleurs | Jujuy | Purmamarca | -23.74 | -65.50 | MONT | PAYS | | |
+AR | Ushuaia | Ushuaia Beagle Channel | Ushuaïa et le canal Beagle | Terre de Feu | Ushuaïa | -54.81 | -68.30 | BATE | FAUN | | |
+AR | Gaucho | gaucho estancia horses | Journée dans une estancia de gauchos | Buenos Aires | San Antonio de Areco | -34.25 | -59.47 | HEBE | FAUN | equitation_ranch | Partager la vie des cavaliers de la pampa |
+AR | Antarctica | Antarctica cruise penguins | Expédition en Antarctique | Antarctique | Ushuaïa | -64.00 | -62.00 | GLAC | FAUN,BATE | | Une expédition en bateau vers le continent blanc | Très coûteux, saison australe
+# ---------- BRÉSIL ----------
+BR | Christ the Redeemer (statue) | Christ the Redeemer Rio | Christ Rédempteur | Rio de Janeiro | Rio de Janeiro | -22.95 | -43.21 | MONU | VILLE | | |
+BR | Sugarloaf Mountain | Sugarloaf Mountain cable car | Pain de Sucre | Rio de Janeiro | Rio de Janeiro | -22.95 | -43.16 | MONT | VILLE | | |
+BR | Rio Carnival | Rio Carnival samba parade | Carnaval de Rio | Rio de Janeiro | Rio de Janeiro | -22.91 | -43.20 | FEST | SPEC | carnaval | | Saisonnier (février)
+BR | Lençóis Maranhenses National Park | Lencois Maranhenses lagoons | Lençóis Maranhenses | Maranhão | Barreirinhas | -2.48 | -43.13 | DESE | EAU | | |
+BR | Pantanal | Pantanal jaguar | Jaguars du Pantanal | Mato Grosso | - | -17.00 | -57.00 | FAUN | | safari | |
+BR | Amazon River | Meeting of Waters Manaus | Rencontre des eaux près de Manaus | Amazonas | Manaus | -3.13 | -59.90 | FORE | BATE | | |
+BR | Royal Portuguese Cabinet of Reading | Real Gabinete Portugues de Leitura | Cabinet royal portugais de lecture | Rio de Janeiro | Rio de Janeiro | -22.91 | -43.18 | BIBL | | bibliotheques | |
+BR | Fernando de Noronha | Fernando de Noronha | Archipel de Fernando de Noronha | Pernambouc | - | -3.85 | -32.42 | PLAG | MARI | dauphins | |
+BR | Escadaria Selarón | Escadaria Selaron | Escalier Selarón | Rio de Janeiro | Rio de Janeiro | -22.92 | -43.18 | ARTI | VILLE | | |
+BR | Bonito, Mato Grosso do Sul | Bonito Rio da Prata snorkeling | Rivières cristallines de Bonito | Mato Grosso do Sul | Bonito | -21.13 | -56.48 | EAU | MARI | | Flotter parmi les poissons dans une rivière cristalline |
+# ---------- COLOMBIE ----------
+CO | Cartagena, Colombia | Cartagena walled city | Ville fortifiée de Carthagène | Bolívar | Carthagène | 10.42 | -75.55 | VILLE | | | |
+CO | Cocora Valley | Cocora Valley wax palms | Palmiers à cire de la vallée de Cocora | Quindío | Salento | 4.64 | -75.49 | PAYS | FORE | | |
+CO | Caño Cristales | Cano Cristales | Rivière aux cinq couleurs (Caño Cristales) | Meta | La Macarena | 2.26 | -73.79 | EAU | | | | Saisonnier (juin-nov.)
+CO | Guatapé | Guatape colorful | Guatapé et le rocher El Peñol | Antioquia | Guatapé | 6.23 | -75.16 | VILLE | MONT | | |
+CO | Colombian coffee | Colombia coffee farm | Ferme de café colombienne | Quindío | - | 4.53 | -75.68 | ARTI | GAST | | Suivre le café de la cueillette à la tasse |
+CO | Tayrona National Natural Park | Tayrona park beach | Plages du parc Tayrona | Magdalena | Santa Marta | 11.31 | -74.03 | PLAG | FORE | | |
+# ---------- ÉQUATEUR / GALÁPAGOS ----------
+EC | Galápagos Islands | Galapagos sea lion | Îles Galápagos | Galápagos | Puerto Ayora | -0.74 | -90.31 | FAUN | MARI,BATE | | |
+EC | Galápagos tortoise | Galapagos giant tortoise | Tortues géantes des Galápagos | Galápagos | Santa Cruz | -0.69 | -90.33 | FAUN | | | |
+EC | Blue-footed booby | blue-footed booby | Fous à pattes bleues | Galápagos | - | -0.40 | -90.30 | FAUN | | | |
+EC | Cotopaxi | Cotopaxi | Volcan Cotopaxi | Cotopaxi | - | -0.68 | -78.44 | VOLC | MONT | | |
+EC | Quito | Basilica del Voto Nacional Quito | Centre historique de Quito | Pichincha | Quito | -0.22 | -78.51 | VILLE | RELI | | |
+EC | Middle of the World City | Mitad del Mundo | Monument de la Moitié du monde | Pichincha | San Antonio | -0.002 | -78.46 | MONU | | | |
