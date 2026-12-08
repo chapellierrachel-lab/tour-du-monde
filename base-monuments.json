@@ -5,7 +5,7 @@
   "titre": "Les monuments des grandes villes",
   "version_base": "1.0.0",
   "genere_le": "2026-12-08",
-  "nb_propositions": 152,
+  "nb_propositions": 150,
   "nb_series": 3,
   "participants": [
    {
@@ -2374,7 +2374,7 @@
   {
    "id": "M-0137",
    "num": 51,
-   "serie": 1,
+   "serie": 2,
    "nom": "Paroisse San Miguel Arcángel",
    "pays": "Mexique",
    "code_pays": "MX",
@@ -2876,41 +2876,8 @@
    }
   },
   {
-   "id": "M-0121",
-   "num": 66,
-   "serie": 2,
-   "nom": "Reunion Tower",
-   "pays": "États-Unis",
-   "code_pays": "US",
-   "continent": "Amérique du Nord",
-   "region": "Texas",
-   "ville": "Dallas",
-   "coord": [
-    32.78,
-    -96.8
-   ],
-   "coord_precision": "approximative",
-   "categorie": "MONU",
-   "categorie_label": "Monuments",
-   "categories_secondaires": [],
-   "type": "lieu",
-   "legende": null,
-   "unicite": "unique",
-   "experience": null,
-   "experience_label": null,
-   "destinations_similaires": [],
-   "contraintes": null,
-   "saison": null,
-   "source_doc": "https://en.wikipedia.org/wiki/Reunion_Tower",
-   "photo_recherche": {
-    "wiki": "Reunion Tower",
-    "commons": "Reunion Tower Dallas",
-    "priorite": "wiki"
-   }
-  },
-  {
    "id": "M-0066",
-   "num": 67,
+   "num": 66,
    "serie": 2,
    "nom": "Baie Victoria",
    "pays": "Chine",
@@ -2943,7 +2910,7 @@
   },
   {
    "id": "M-0001",
-   "num": 68,
+   "num": 67,
    "serie": 2,
    "nom": "Fontaine de Trevi",
    "pays": "Italie",
@@ -2979,7 +2946,7 @@
   },
   {
    "id": "M-0152",
-   "num": 69,
+   "num": 68,
    "serie": 2,
    "nom": "Cathédrale et Plaza de Armas",
    "pays": "Pérou",
@@ -3014,7 +2981,7 @@
   },
   {
    "id": "M-0076",
-   "num": 70,
+   "num": 69,
    "serie": 2,
    "nom": "Dōtonbori",
    "pays": "Japon",
@@ -3049,7 +3016,7 @@
   },
   {
    "id": "M-0046",
-   "num": 71,
+   "num": 70,
    "serie": 2,
    "nom": "Citadelle d'Amman (temple d'Hercule)",
    "pays": "Jordanie",
@@ -3084,7 +3051,7 @@
   },
   {
    "id": "M-0108",
-   "num": 72,
+   "num": 71,
    "serie": 2,
    "nom": "Cathédrale de l'Ascension",
    "pays": "Kazakhstan",
@@ -3119,7 +3086,7 @@
   },
   {
    "id": "M-0063",
-   "num": 73,
+   "num": 72,
    "serie": 2,
    "nom": "Caudan Waterfront",
    "pays": "Maurice",
@@ -3152,7 +3119,7 @@
   },
   {
    "id": "M-0143",
-   "num": 74,
+   "num": 73,
    "serie": 2,
    "nom": "Théâtre national",
    "pays": "Costa Rica",
@@ -3185,7 +3152,7 @@
   },
   {
    "id": "M-0157",
-   "num": 75,
+   "num": 74,
    "serie": 2,
    "nom": "Basilique du Vœu national",
    "pays": "Équateur",
@@ -3220,7 +3187,7 @@
   },
   {
    "id": "M-0030",
-   "num": 76,
+   "num": 75,
    "serie": 2,
    "nom": "Co-cathédrale Saint-Jean",
    "pays": "Malte",
@@ -3253,7 +3220,7 @@
   },
   {
    "id": "M-0057",
-   "num": 77,
+   "num": 76,
    "serie": 2,
    "nom": "Mosquée Zitouna",
    "pays": "Tunisie",
@@ -3286,7 +3253,7 @@
   },
   {
    "id": "M-0013",
-   "num": 78,
+   "num": 77,
    "serie": 2,
    "nom": "Parlement hongrois",
    "pays": "Hongrie",
@@ -3320,43 +3287,8 @@
    }
   },
   {
-   "id": "M-0123",
-   "num": 79,
-   "serie": 2,
-   "nom": "Honky-tonks de Broadway",
-   "pays": "États-Unis",
-   "code_pays": "US",
-   "continent": "Amérique du Nord",
-   "region": "Tennessee",
-   "ville": "Nashville",
-   "coord": [
-    36.16,
-    -86.78
-   ],
-   "coord_precision": "approximative",
-   "categorie": "MONU",
-   "categorie_label": "Monuments",
-   "categories_secondaires": [
-    "SPEC"
-   ],
-   "type": "lieu",
-   "legende": null,
-   "unicite": "unique",
-   "experience": null,
-   "experience_label": null,
-   "destinations_similaires": [],
-   "contraintes": null,
-   "saison": null,
-   "source_doc": "https://en.wikipedia.org/wiki/Lower_Broadway_(Nashville)",
-   "photo_recherche": {
-    "wiki": "Lower Broadway (Nashville)",
-    "commons": "Broadway Nashville neon",
-    "priorite": "wiki"
-   }
-  },
-  {
    "id": "M-0148",
-   "num": 80,
+   "num": 78,
    "serie": 2,
    "nom": "Caminito",
    "pays": "Argentine",
@@ -3391,7 +3323,7 @@
   },
   {
    "id": "M-0067",
-   "num": 81,
+   "num": 79,
    "serie": 2,
    "nom": "Hongyadong",
    "pays": "Chine",
@@ -3424,7 +3356,7 @@
   },
   {
    "id": "M-0008",
-   "num": 82,
+   "num": 80,
    "serie": 2,
    "nom": "Mole Antonelliana",
    "pays": "Italie",
@@ -3459,7 +3391,7 @@
   },
   {
    "id": "M-0029",
-   "num": 83,
+   "num": 81,
    "serie": 2,
    "nom": "Château de Bratislava",
    "pays": "Slovaquie",
@@ -3492,7 +3424,7 @@
   },
   {
    "id": "M-0092",
-   "num": 84,
+   "num": 82,
    "serie": 2,
    "nom": "Marina Bay Sands",
    "pays": "Singapour",
@@ -3525,7 +3457,7 @@
   },
   {
    "id": "M-0017",
-   "num": 85,
+   "num": 83,
    "serie": 2,
    "nom": "Casino de Monte-Carlo",
    "pays": "Monaco",
@@ -3560,7 +3492,7 @@
   },
   {
    "id": "M-0038",
-   "num": 86,
+   "num": 84,
    "serie": 2,
    "nom": "Cascade d'Erevan",
    "pays": "Arménie",
@@ -3593,7 +3525,7 @@
   },
   {
    "id": "M-0060",
-   "num": 87,
+   "num": 85,
    "serie": 2,
    "nom": "Centre de conférences Kenyatta",
    "pays": "Kenya",
@@ -3626,7 +3558,7 @@
   },
   {
    "id": "M-0158",
-   "num": 88,
+   "num": 86,
    "serie": 2,
    "nom": "Palacio Salvo",
    "pays": "Uruguay",
@@ -3659,7 +3591,7 @@
   },
   {
    "id": "M-0023",
-   "num": 89,
+   "num": 87,
    "serie": 2,
    "nom": "Vieille ville et baie de Kotor",
    "pays": "Monténégro",
@@ -3692,7 +3624,7 @@
   },
   {
    "id": "M-0093",
-   "num": 90,
+   "num": 88,
    "serie": 2,
    "nom": "Kraton de Yogyakarta",
    "pays": "Indonésie",
@@ -3727,7 +3659,7 @@
   },
   {
    "id": "M-0122",
-   "num": 91,
+   "num": 89,
    "serie": 2,
    "nom": "Centre spatial de Houston",
    "pays": "États-Unis",
@@ -3760,7 +3692,7 @@
   },
   {
    "id": "M-0020",
-   "num": 92,
+   "num": 90,
    "serie": 2,
    "nom": "Palais de Dioclétien",
    "pays": "Croatie",
@@ -3795,7 +3727,7 @@
   },
   {
    "id": "M-0064",
-   "num": 93,
+   "num": 91,
    "serie": 2,
    "nom": "Cité interdite",
    "pays": "Chine",
@@ -3830,7 +3762,7 @@
   },
   {
    "id": "M-0007",
-   "num": 94,
+   "num": 92,
    "serie": 2,
    "nom": "Cathédrale de Palerme",
    "pays": "Italie",
@@ -3863,7 +3795,7 @@
   },
   {
    "id": "M-0047",
-   "num": 95,
+   "num": 93,
    "serie": 2,
    "nom": "Maisons historiques d'Al-Balad",
    "pays": "Arabie saoudite",
@@ -3896,7 +3828,7 @@
   },
   {
    "id": "M-0095",
-   "num": 96,
+   "num": 94,
    "serie": 2,
    "nom": "Cathédrale de Manille",
    "pays": "Philippines",
@@ -3929,7 +3861,7 @@
   },
   {
    "id": "M-0089",
-   "num": 97,
+   "num": 95,
    "serie": 2,
    "nom": "Palais royal de Phnom Penh",
    "pays": "Cambodge",
@@ -3962,7 +3894,7 @@
   },
   {
    "id": "M-0138",
-   "num": 98,
+   "num": 96,
    "serie": 2,
    "nom": "Cathédrale de Mérida",
    "pays": "Mexique",
@@ -3995,7 +3927,7 @@
   },
   {
    "id": "M-0083",
-   "num": 99,
+   "num": 97,
    "serie": 2,
    "nom": "Grand Palais (Wat Phra Kaew)",
    "pays": "Thaïlande",
@@ -4030,7 +3962,7 @@
   },
   {
    "id": "M-0145",
-   "num": 100,
+   "num": 98,
    "serie": 2,
    "nom": "Cathédrale da Sé",
    "pays": "Brésil",
@@ -4063,7 +3995,7 @@
   },
   {
    "id": "M-0034",
-   "num": 101,
+   "num": 99,
    "serie": 2,
    "nom": "Hallgrímskirkja",
    "pays": "Islande",
@@ -4096,7 +4028,7 @@
   },
   {
    "id": "M-0113",
-   "num": 102,
+   "num": 100,
    "serie": 2,
    "nom": "Washington Monument",
    "pays": "États-Unis",
@@ -4131,7 +4063,7 @@
   },
   {
    "id": "M-0082",
-   "num": 103,
+   "num": 101,
    "serie": 3,
    "nom": "Taipei 101",
    "pays": "Taïwan",
@@ -4164,7 +4096,7 @@
   },
   {
    "id": "M-0036",
-   "num": 104,
+   "num": 102,
    "serie": 3,
    "nom": "Vieux port de Kaleiçi",
    "pays": "Turquie",
@@ -4199,7 +4131,7 @@
   },
   {
    "id": "M-0070",
-   "num": 105,
+   "num": 103,
    "serie": 3,
    "nom": "Pagode Leifeng et lac de l'Ouest",
    "pays": "Chine",
@@ -4234,7 +4166,7 @@
   },
   {
    "id": "M-0149",
-   "num": 106,
+   "num": 104,
    "serie": 3,
    "nom": "Palais de La Moneda",
    "pays": "Chili",
@@ -4269,7 +4201,7 @@
   },
   {
    "id": "M-0015",
-   "num": 107,
+   "num": 105,
    "serie": 3,
    "nom": "Pont de la Chapelle",
    "pays": "Suisse",
@@ -4304,7 +4236,7 @@
   },
   {
    "id": "M-0102",
-   "num": 108,
+   "num": 106,
    "serie": 3,
    "nom": "Mosquée rouge Jami Ul-Alfar",
    "pays": "Sri Lanka",
@@ -4337,7 +4269,7 @@
   },
   {
    "id": "M-0032",
-   "num": 109,
+   "num": 107,
    "serie": 3,
    "nom": "Bryggen",
    "pays": "Norvège",
@@ -4372,7 +4304,7 @@
   },
   {
    "id": "M-0103",
-   "num": 110,
+   "num": 108,
    "serie": 3,
    "nom": "Stupa de Boudhanath",
    "pays": "Népal",
@@ -4407,7 +4339,7 @@
   },
   {
    "id": "M-0022",
-   "num": 111,
+   "num": 109,
    "serie": 3,
    "nom": "Triple pont et église franciscaine",
    "pays": "Slovénie",
@@ -4440,7 +4372,7 @@
   },
   {
    "id": "M-0140",
-   "num": 112,
+   "num": 110,
    "serie": 3,
    "nom": "Capitole de La Havane",
    "pays": "Cuba",
@@ -4475,7 +4407,7 @@
   },
   {
    "id": "M-0126",
-   "num": 113,
+   "num": 111,
    "serie": 3,
    "nom": "Marché de Pike Place",
    "pays": "États-Unis",
@@ -4508,7 +4440,7 @@
   },
   {
    "id": "M-0090",
-   "num": 114,
+   "num": 112,
    "serie": 3,
    "nom": "Tours Petronas",
    "pays": "Malaisie",
@@ -4541,7 +4473,7 @@
   },
   {
    "id": "M-0062",
-   "num": 115,
+   "num": 113,
    "serie": 3,
    "nom": "Cathédrale de Saint-Denis",
    "pays": "La Réunion (France)",
@@ -4574,7 +4506,7 @@
   },
   {
    "id": "M-0011",
-   "num": 116,
+   "num": 114,
    "serie": 3,
    "nom": "Forteresse de Hohensalzburg",
    "pays": "Autriche",
@@ -4607,7 +4539,7 @@
   },
   {
    "id": "M-0107",
-   "num": 117,
+   "num": 115,
    "serie": 3,
    "nom": "Complexe Hazrati Imam",
    "pays": "Ouzbékistan",
@@ -4640,7 +4572,7 @@
   },
   {
    "id": "M-0019",
-   "num": 118,
+   "num": 116,
    "serie": 3,
    "nom": "Tour Blanche",
    "pays": "Grèce",
@@ -4673,7 +4605,7 @@
   },
   {
    "id": "M-0142",
-   "num": 119,
+   "num": 117,
    "serie": 3,
    "nom": "Arc de Santa Catalina",
    "pays": "Guatemala",
@@ -4708,7 +4640,7 @@
   },
   {
    "id": "M-0073",
-   "num": 120,
+   "num": 118,
    "serie": 3,
    "nom": "Jardin de l'Humble Administrateur",
    "pays": "Chine",
@@ -4741,7 +4673,7 @@
   },
   {
    "id": "M-0044",
-   "num": 121,
+   "num": 119,
    "serie": 3,
    "nom": "Musée d'art islamique",
    "pays": "Qatar",
@@ -4774,7 +4706,7 @@
   },
   {
    "id": "M-0040",
-   "num": 122,
+   "num": 120,
    "serie": 3,
    "nom": "Palais d'Hiver (Ermitage)",
    "pays": "Russie",
@@ -4809,7 +4741,7 @@
   },
   {
    "id": "M-0041",
-   "num": 123,
+   "num": 121,
    "serie": 3,
    "nom": "Portes de la ville",
    "pays": "Portugal (Açores)",
@@ -4842,7 +4774,7 @@
   },
   {
    "id": "M-0141",
-   "num": 124,
+   "num": 122,
    "serie": 3,
    "nom": "Écluses de Miraflores (canal de Panama)",
    "pays": "Panama",
@@ -4875,7 +4807,7 @@
   },
   {
    "id": "M-0053",
-   "num": 125,
+   "num": 123,
    "serie": 3,
    "nom": "Place Jemaa el-Fna",
    "pays": "Maroc",
@@ -4910,7 +4842,7 @@
   },
   {
    "id": "M-0125",
-   "num": 126,
+   "num": 124,
    "serie": 3,
    "nom": "Renaissance Center",
    "pays": "États-Unis",
@@ -4945,7 +4877,7 @@
   },
   {
    "id": "M-0153",
-   "num": 127,
+   "num": 125,
    "serie": 3,
    "nom": "Téléphérique Mi Teleférico",
    "pays": "Bolivie",
@@ -4980,7 +4912,7 @@
   },
   {
    "id": "M-0059",
-   "num": 128,
+   "num": 126,
    "serie": 3,
    "nom": "Pont Nelson-Mandela",
    "pays": "Afrique du Sud",
@@ -5013,7 +4945,7 @@
   },
   {
    "id": "M-0028",
-   "num": 129,
+   "num": 127,
    "serie": 3,
    "nom": "Cathédrale Alexandre-Nevski",
    "pays": "Bulgarie",
@@ -5048,7 +4980,7 @@
   },
   {
    "id": "M-0154",
-   "num": 130,
+   "num": 128,
    "serie": 3,
    "nom": "Sanctuaire de Monserrate",
    "pays": "Colombie",
@@ -5081,7 +5013,7 @@
   },
   {
    "id": "M-0099",
-   "num": 131,
+   "num": 129,
    "serie": 3,
    "nom": "Palais des Vents (Hawa Mahal)",
    "pays": "Inde",
@@ -5116,7 +5048,7 @@
   },
   {
    "id": "M-0045",
-   "num": 132,
+   "num": 130,
    "serie": 3,
    "nom": "Grande Mosquée du Sultan Qaboos",
    "pays": "Oman",
@@ -5149,7 +5081,7 @@
   },
   {
    "id": "M-0151",
-   "num": 133,
+   "num": 131,
    "serie": 3,
    "nom": "Cathédrale de Lima (Plaza Mayor)",
    "pays": "Pérou",
@@ -5184,7 +5116,7 @@
   },
   {
    "id": "M-0052",
-   "num": 134,
+   "num": 132,
    "serie": 3,
    "nom": "Temple de Philae",
    "pays": "Égypte",
@@ -5219,7 +5151,7 @@
   },
   {
    "id": "M-0130",
-   "num": 135,
+   "num": 133,
    "serie": 3,
    "nom": "Basilique Notre-Dame de Montréal",
    "pays": "Canada",
@@ -5252,7 +5184,7 @@
   },
   {
    "id": "M-0081",
-   "num": 136,
+   "num": 134,
    "serie": 3,
    "nom": "Village culturel de Gamcheon",
    "pays": "Corée du Sud",
@@ -5287,7 +5219,7 @@
   },
   {
    "id": "M-0043",
-   "num": 137,
+   "num": 135,
    "serie": 3,
    "nom": "Grande Mosquée Cheikh Zayed",
    "pays": "Émirats arabes unis",
@@ -5320,7 +5252,7 @@
   },
   {
    "id": "M-0119",
-   "num": 138,
+   "num": 136,
    "serie": 3,
    "nom": "Capitole du Texas",
    "pays": "États-Unis",
@@ -5355,7 +5287,7 @@
   },
   {
    "id": "M-0087",
-   "num": 139,
+   "num": 137,
    "serie": 3,
    "nom": "Pont couvert japonais",
    "pays": "Vietnam",
@@ -5390,7 +5322,7 @@
   },
   {
    "id": "M-0012",
-   "num": 140,
+   "num": 138,
    "serie": 3,
    "nom": "Pont Charles",
    "pays": "République tchèque",
@@ -5423,7 +5355,7 @@
   },
   {
    "id": "M-0061",
-   "num": 141,
+   "num": 139,
    "serie": 3,
    "nom": "Monument de la Renaissance africaine",
    "pays": "Sénégal",
@@ -5456,7 +5388,7 @@
   },
   {
    "id": "M-0078",
-   "num": 142,
+   "num": 140,
    "serie": 3,
    "nom": "Jardin Kenroku-en",
    "pays": "Japon",
@@ -5491,7 +5423,7 @@
   },
   {
    "id": "M-0027",
-   "num": 143,
+   "num": 141,
    "serie": 3,
    "nom": "Église Noire et place du Conseil",
    "pays": "Roumanie",
@@ -5524,7 +5456,7 @@
   },
   {
    "id": "M-0111",
-   "num": 144,
+   "num": 142,
    "serie": 3,
    "nom": "Le Strip de Las Vegas",
    "pays": "États-Unis",
@@ -5559,7 +5491,7 @@
   },
   {
    "id": "M-0009",
-   "num": 145,
+   "num": 143,
    "serie": 3,
    "nom": "Arènes de Vérone",
    "pays": "Italie",
@@ -5592,7 +5524,7 @@
   },
   {
    "id": "M-0115",
-   "num": 146,
+   "num": 144,
    "serie": 3,
    "nom": "Independence Hall",
    "pays": "États-Unis",
@@ -5625,7 +5557,7 @@
   },
   {
    "id": "M-0120",
-   "num": 147,
+   "num": 145,
    "serie": 3,
    "nom": "River Walk",
    "pays": "États-Unis",
@@ -5658,7 +5590,7 @@
   },
   {
    "id": "M-0128",
-   "num": 148,
+   "num": 146,
    "serie": 3,
    "nom": "Palais des Gouverneurs",
    "pays": "États-Unis",
@@ -5693,7 +5625,7 @@
   },
   {
    "id": "M-0117",
-   "num": 149,
+   "num": 147,
    "serie": 3,
    "nom": "Château de Cendrillon",
    "pays": "États-Unis",
@@ -5728,7 +5660,7 @@
   },
   {
    "id": "M-0110",
-   "num": 150,
+   "num": 148,
    "serie": 3,
    "nom": "Statue de la Liberté",
    "pays": "États-Unis",
@@ -5761,7 +5693,7 @@
   },
   {
    "id": "M-0124",
-   "num": 151,
+   "num": 149,
    "serie": 3,
    "nom": "Beale Street",
    "pays": "États-Unis",
@@ -5796,7 +5728,7 @@
   },
   {
    "id": "M-0127",
-   "num": 152,
+   "num": 150,
    "serie": 3,
    "nom": "Amphithéâtre de Red Rocks",
    "pays": "États-Unis",
