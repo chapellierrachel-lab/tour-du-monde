@@ -22,8 +22,6 @@ HR | Diocletian's Palace | Diocletian's Palace Split Peristyle | Palais de Diocl
 HR | St. Mark's Church, Zagreb | St. Mark's Church Zagreb | Église Saint-Marc | - | Zagreb | 45.81 | 15.98 | MONU |  |  |  | 
 SI | Triple Bridge | Triple Bridge Ljubljana Franciscan Church | Triple pont et église franciscaine | - | Ljubljana | 46.05 | 14.51 | MONU |  |  |  | 
 ME | Kotor | Kotor old town bay | Vieille ville et baie de Kotor | - | Kotor | 42.42 | 18.77 | MONU |  |  |  | 
-BA | Sebilj in Sarajevo | Sebilj Sarajevo | Fontaine Sebilj (Baščaršija) | - | Sarajevo | 43.86 | 18.41 | MONU |  |  |  | 
-RS | Church of Saint Sava | Church of Saint Sava Belgrade | Temple de Saint-Sava | - | Belgrade | 44.82 | 20.46 | MONU |  |  |  | 
 RO | Palace of the Parliament | Palace of the Parliament Bucharest | Palais du Parlement | - | Bucarest | 44.43 | 26.10 | MONU |  |  |  | 
 RO | Black Church | Black Church Brasov | Église Noire et place du Conseil | Transylvanie | Brașov | 45.64 | 25.59 | MONU |  |  |  | 
 BG | Alexander Nevsky Cathedral, Sofia | Alexander Nevsky Cathedral Sofia | Cathédrale Alexandre-Nevski | - | Sofia | 42.70 | 23.32 | MONU | RELI |  |  | 
@@ -31,11 +29,9 @@ SK | Bratislava Castle | Bratislava Castle | Château de Bratislava | - | Bratis
 MT | St. John's Co-Cathedral | St. John's Co-Cathedral Valletta | Co-cathédrale Saint-Jean | - | La Valette | 35.90 | 14.51 | MONU |  |  |  | 
 NO | Oslo Opera House | Oslo Opera House | Opéra d'Oslo | - | Oslo | 59.91 | 10.75 | MONU |  |  |  | 
 NO | Bryggen | Bryggen Bergen | Bryggen | Vestland | Bergen | 60.39 | 5.32 | MONU | EAU |  |  | 
-SE | Stortorget | Stortorget Stockholm | Stortorget (Gamla stan) | - | Stockholm | 59.33 | 18.07 | MONU | EAU |  |  | 
 IS | Hallgrímskirkja | Hallgrímskirkja | Hallgrímskirkja | - | Reykjavik | 64.15 | -21.94 | MONU |  |  |  | 
 TR | Hagia Sophia | Hagia Sophia | Sainte-Sophie | - | Istanbul | 41.01 | 28.97 | MONU | RELI,MARC |  |  | 
 TR | Kaleiçi | Kaleiçi Antalya harbour | Vieux port de Kaleiçi | Antalya | Antalya | 36.88 | 30.70 | MONU | PLAG |  |  | 
-GE | Narikala | Narikala Tbilisi | Forteresse de Narikala | - | Tbilissi | 41.69 | 44.80 | MONU |  |  |  | 
 AM | Yerevan Cascade | Yerevan Cascade | Cascade d'Erevan | - | Erevan | 40.18 | 44.51 | MONU |  |  |  | 
 RU | Saint Basil's Cathedral | Saint Basil's Cathedral | Cathédrale Saint-Basile | - | Moscou | 55.75 | 37.62 | MONU |  |  |  | 
 RU | Winter Palace | Winter Palace Saint Petersburg | Palais d'Hiver (Ermitage) | - | Saint-Pétersbourg | 59.94 | 30.31 | MONU | PALA |  |  | 
@@ -86,7 +82,6 @@ TH | Wat Phra That Doi Suthep | Wat Phra That Doi Suthep | Wat Phra That Doi Sut
 VN | Temple of Literature, Hanoi | Temple of Literature Hanoi | Temple de la Littérature | - | Hanoï | 21.03 | 105.85 | MONU | GAST |  |  | 
 VN | Notre-Dame Cathedral Basilica of Saigon | Notre-Dame Cathedral Saigon | Cathédrale Notre-Dame de Saïgon | - | Hô Chi Minh-Ville | 10.78 | 106.70 | MONU |  |  |  | 
 VN | Japanese Covered Bridge | Japanese Covered Bridge Hoi An | Pont couvert japonais | Quảng Nam | Hội An | 15.88 | 108.33 | MONU | ARTI |  |  | 
-LA | Wat Xieng Thong | Wat Xieng Thong | Wat Xieng Thong | Luang Prabang | Luang Prabang | 19.89 | 102.14 | MONU | RELI |  |  | 
 KH | Royal Palace, Phnom Penh | Royal Palace Phnom Penh | Palais royal de Phnom Penh | - | Phnom Penh | 11.56 | 104.93 | MONU |  |  |  | 
 MY | Petronas Towers | Petronas Towers | Tours Petronas | - | Kuala Lumpur | 3.15 | 101.70 | MONU |  |  |  | 
 MY | Christ Church, Malacca | Christ Church Malacca | Église rouge (place hollandaise) | Malacca | Malacca | 2.20 | 102.25 | MONU |  |  |  | 
@@ -102,7 +97,6 @@ IN | City Palace, Udaipur | City Palace Udaipur Lake Pichola | City Palace sur l
 IN | Howrah Bridge | Howrah Bridge | Pont Howrah | Bengale-Occidental | Calcutta | 22.57 | 88.36 | MONU |  |  |  | 
 LK | Jami Ul-Alfar Mosque | Jami Ul-Alfar Mosque Colombo | Mosquée rouge Jami Ul-Alfar | - | Colombo | 6.93 | 79.85 | MONU |  |  |  | 
 NP | Boudhanath | Boudhanath stupa | Stupa de Boudhanath | - | Katmandou | 27.70 | 85.31 | MONU | RELI |  |  | 
-MN | Gandantegchinlen Monastery | Gandan Monastery Ulaanbaatar | Monastère de Gandan | - | Oulan-Bator | 47.92 | 106.92 | MONU |  |  |  | 
 UZ | Registan | Registan Samarkand | Place du Registan | Samarcande | Samarcande | 39.65 | 66.96 | MONU | ARCH |  |  | 
 UZ | Kalyan Minaret | Po-i-Kalyan Bukhara | Minaret Kalon | Boukhara | Boukhara | 39.77 | 64.42 | MONU | ARCH |  |  | 
 UZ | Khast Imam Complex | Khast Imam Tashkent | Complexe Hazrati Imam | - | Tachkent | 41.30 | 69.24 | MONU |  |  |  | 
