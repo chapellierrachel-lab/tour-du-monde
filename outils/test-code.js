@@ -1,7 +1,7 @@
 // Test du code de transfert (WhatsApp / copier-coller)
 const { chromium, devices } = require('/opt/node-tools/node_modules/playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
-const APP = '/home/user/q1/app'; const JPG = fs.readFileSync('/home/user/q1/test.jpg');
+const APP = process.env.APP || '/home/user/q1/app'; const JPG = fs.readFileSync('/home/user/q1/test.jpg');
 const srv = http.createServer((req, res) => { let p = decodeURIComponent(req.url.split('?')[0]); const f = path.join(APP, p); if (!fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, {'Content-Type': {'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png'}[path.extname(f)] || 'application/octet-stream'}); fs.createReadStream(f).pipe(res); }).listen(8769);
 const R = []; const ok = (n, c, i) => R.push([c ? 'OK ' : 'ÉCHEC', n, i || '']);
 async function mock(ctx) {

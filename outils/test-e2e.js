@@ -1,7 +1,7 @@
 // Tests de bout en bout avec un réseau Wikimedia SIMULÉ (le bac à sable n'a pas accès à Wikimedia).
 const { chromium, devices } = require('/opt/node-tools/node_modules/playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
-const APP = '/home/user/q1/app';
+const APP = process.env.APP || '/home/user/q1/app';
 const JPG = fs.readFileSync('/home/user/q1/test.jpg');
 const results = [];
 const ok = (name, cond, info) => { results.push([cond ? 'OK ' : 'ÉCHEC', name, info || '']); };

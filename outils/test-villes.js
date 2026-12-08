@@ -1,0 +1,36 @@
+const { chromium, devices } = require('/opt/node-tools/node_modules/playwright');
+const http = require('http'), fs = require('fs'), path = require('path');
+const APP = process.env.APP || '/home/user/q1/app'; const JPG = fs.readFileSync('/home/user/q1/test.jpg');
+const srv = http.createServer((req, res) => { let p = decodeURIComponent(req.url.split('?')[0]); const f = path.join(APP, p); if (!fs.existsSync(f)) { res.writeHead(404); return res.end(); } res.writeHead(200, {'Content-Type': {'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.csv':'text/csv'}[path.extname(f)] || 'application/octet-stream'}); fs.createReadStream(f).pipe(res); }).listen(8768);
+const R = []; const ok = (n, c, i) => R.push([c ? 'OK ' : 'ÉCHEC', n, i || '']);
+(async () => {
+  const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+  const ctx = await b.newContext(Object.assign({}, devices['iPhone 13'], { acceptDownloads: true }));
+  await ctx.route(/fonts|cdnjs|openstreetmap/, r => r.fulfill({ status: 200, body: '' }));
+  await ctx.route(/upload\.wikimedia\.org/, r => r.fulfill({ status: 200, contentType: 'image/jpeg', body: JPG }));
+  await ctx.route(/api\.php/, r => { const q = Object.fromEntries(new URL(r.request().url()).searchParams); const info = (t,i) => ({ title: t, index: i, imageinfo: [{ thumburl: 'https://upload.wikimedia.org/' + encodeURIComponent(t), url: 'https://upload.wikimedia.org/x', width: 3000, height: 2000, mime: 'image/jpeg', extmetadata: {} }] }); const body = q.prop === 'pageimages' ? { query: { pages: q.titles.split('|').map(t => ({ title: t, pageimage: t + '.jpg' })) } } : { query: { pages: (q.titles ? q.titles.split('|') : ['File:' + q.gsrsearch + '.jpg']).map(info) } }; r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(body) }); });
+  const errs = []; const p = await ctx.newPage(); p.on('pageerror', e => errs.push(e.message));
+  await p.goto('http://localhost:8768/index.html');
+  ok('Lien vers les villes depuis l\'accueil', await p.isVisible('a[href="villes.html"]'));
+  await p.click('a[href="villes.html"]'); await p.waitForURL(/villes/);
+  await p.click('[data-pid=P3]'); await p.waitForSelector('#photo.on');
+  ok('Villes : total', (await p.textContent('#qTot')) === '207', await p.textContent('#qTot'));
+  await p.click('.vote[data-v="3"]'); await p.waitForTimeout(450);
+  const v = await p.evaluate(() => JSON.parse(localStorage.getItem('tdm_qv_v1_P3')));
+  ok('Villes : réponse enregistrée sous un identifiant V-', Object.keys(v.reponses)[0].startsWith('V-') && v.questionnaire === 'QV');
+  ok('Villes : questionnaire 1 non touché', (await p.evaluate(() => localStorage.getItem('tdm_q1_v1_P3'))) === null);
+  await p.click('[data-act=open-goto]'); ok('Villes : 4 séries', (await p.$$('#series .ser')).length === 4);
+  await p.click('#goto [data-act=open-libres]'); ok('Villes : 3 questions libres', (await p.$$('#libresForm textarea')).length === 3);
+  await p.click('#libres [data-act=back-quiz]'); await p.click('[data-act=open-goto]'); await p.click('#goto [data-act=open-save]');
+  const [dl] = await Promise.all([p.waitForEvent('download'), p.click('[data-act=share-json]')]); await dl.saveAs('/home/user/q1/test/v_P3.json');
+  ok('Villes : export nommé QV', dl.suggestedFilename().includes('_QV_'), dl.suggestedFilename());
+  const d = await ctx.newPage(); d.on('pageerror', e => errs.push('DASH ' + e.message));
+  await d.goto('http://localhost:8768/tableau-de-bord-villes.html');
+  await d.setInputFiles('#files', '/home/user/q1/test/v_P3.json'); await d.waitForFunction(() => document.querySelector('#srcInfo').textContent.includes('Angelina'));
+  for (const t of ['prog','fam','pers','pays','exp','simul','conf','libres','photos','export']) { await d.click('#tabs [data-tab=' + t + ']'); await d.waitForTimeout(150); ok('Tableau villes : ' + t, !(await d.textContent('#t-' + t)).includes('Erreur d\'affichage')); }
+  await d.goto('http://localhost:8768/tableau-de-bord.html'); await d.click('#tabs [data-tab=prog]');
+  await d.setInputFiles('#files', '/home/user/q1/test/v_P3.json'); await d.waitForTimeout(300);
+  ok('Tableau Q1 refuse un fichier villes', (await d.textContent('#srcInfo')).includes('autre projet ou questionnaire'), await d.textContent('#srcInfo'));
+  ok('Aucune erreur JS', errs.length === 0, errs.join(' | '));
+  await b.close(); srv.close(); R.forEach(r => console.log(r.join(' | ')));
+})();

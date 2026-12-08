@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="icon-192.png">
-<title>Tableau de bord villes — Tour du monde</title>
+<title>Tableau de bord villes et monuments — Tour du monde</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
@@ -81,9 +81,10 @@ textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,monospace;border-radius:10p
 <body>
 <header class="top">
   <h1>Tableau de bord — Grandes villes et monuments</h1>
-  <p>Réservé à l'analyse : ne pas montrer aux participants avant qu'ils aient terminé.</p>
+  <p><a href="tableau-de-bord.html" style="color:#ffd9c9">← Tableau de bord « Découverte du monde »</a><br>Réservé à l'analyse : ne pas montrer aux participants avant qu'ils aient terminé.</p>
   <div class="src">
-    <label class="btn file">Importer des fichiers de réponses<input type="file" id="files" accept=".json,application/json" multiple></label>
+    <label class="btn file">Importer des fichiers de réponses<input type="file" id="files" accept=".json,.txt,application/json,text/plain" multiple></label>
+    <button class="btn" id="pasteCodes">Coller des codes reçus par WhatsApp</button>
     <button class="btn ghost" id="useLocal">Profils de cet appareil</button>
     <button class="btn ghost" id="useSync" hidden>Sauvegarde en ligne</button>
     <button class="btn ghost" id="clearData">Vider le tableau de bord</button>
@@ -106,11 +107,11 @@ textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,monospace;border-radius:10p
 </main>
 <div class="modal" id="modal" hidden><div class="box" id="mbox"></div></div>
 <script>window.TDM_Q = 'QV';</script>
-<script src="config.js"></script>
-<script src="data-villes.js"></script>
-<script src="photos-villes.js"></script>
-<script src="common.js"></script>
+<script src="config.js?v=20261208b"></script>
+<script src="data-villes.js?v=20261208b"></script>
+<script src="photos-villes.js?v=20261208b"></script>
+<script src="common.js?v=20261208b"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="dash.js"></script>
+<script src="dash.js?v=20261208b"></script>
 </body>
 </html>
