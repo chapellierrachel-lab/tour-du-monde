@@ -5,7 +5,7 @@ const T = window.TDM, DB = T.DB, ITEMS = DB.items, byId = T.byId, esc = T.esc;
 const P = DB.meta.participants;                    // [{id:'P1', nom:'Rachel'}, …]
 const CAT = DB.meta.categories, EXP = DB.meta.experiences;
 const $ = s => document.querySelector(s);
-const IMPORT_KEY = 'tdm_q1_dash_imports_v1', DEC_KEY = 'tdm_q1_decisions_v1';
+const IMPORT_KEY = 'tdm_' + T.Q.toLowerCase() + '_dash_imports_v1', DEC_KEY = 'tdm_' + T.Q.toLowerCase() + '_decisions_v1';
 // Centres d'intérêt déjà connus (pour repérer les « surprises »)
 const CONNUS = {
   P1: ['ARCH', 'RELI', 'MONU', 'PLAG', 'MARC', 'FEST', 'ASTR', 'ARTI', 'PAYS', 'PALA', 'SPEC'],
@@ -278,7 +278,7 @@ function renderPhotos() {
   const resolved = all.filter(it => T.photoFor(it)).length;
   const files = {}; all.forEach(it => { const p = T.photoFor(it); if (p) (files[p.fichier] = files[p.fichier] || []).push(it.id); });
   const dups = new Set(Object.values(files).filter(a => a.length > 1).flat());
-  const frozen = Object.keys(window.Q1_PHOTOS || {}).length;
+  const frozen = Object.keys(window[T.Q + '_PHOTOS'] || {}).length;
   let list = all.filter(it => photoSerie === 'all' || String(it.serie) === photoSerie);
   if (photoFilter === 'none') list = list.filter(it => !T.photoFor(it));
   if (photoFilter === 'dup') list = list.filter(it => dups.has(it.id));
@@ -308,12 +308,12 @@ function renderPhotos() {
   $('#freeze').onclick = () => {
     const man = {};
     for (const it of ITEMS) { const p = T.photoFor(it); if (p) man[it.id] = { fichier: p.fichier, url: p.url, page: p.page, auteur: p.auteur, licence: p.licence, licence_url: p.licence_url, origine: p.origine || '' }; }
-    T.download('photos.js', '/* Manifeste des photos figées — ' + new Date().toLocaleString('fr-BE') + ' — ' + Object.keys(man).length + ' photos */\nwindow.Q1_PHOTOS = ' + JSON.stringify(man, null, 1).replace(/</g, '\\u003c') + ';\n', 'text/javascript');
+    T.download(T.Q === 'QV' ? 'photos-villes.js' : 'photos.js', '/* Manifeste des photos figées — ' + new Date().toLocaleString('fr-BE') + ' — ' + Object.keys(man).length + ' photos */\nwindow.' + T.Q + '_PHOTOS = ' + JSON.stringify(man, null, 1).replace(/</g, '\\u003c') + ';\n', 'text/javascript');
   };
   $('#credits').onclick = () => {
     const rows = ['id;proposition;fichier;auteur;licence;page'];
     for (const it of ITEMS) { const p = T.photoFor(it); if (p) rows.push([it.id, it.nom, p.fichier, p.auteur, p.licence, p.page].map(s => String(s || '').replace(/;/g, ',')).join(';')); }
-    T.download('credits-photos-Q1.csv', '﻿' + rows.join('\n'), 'text/csv');
+    T.download('credits-photos-' + T.Q + '.csv', '﻿' + rows.join('\n'), 'text/csv');
   };
 }
 async function choosePhotoFile(id) {
@@ -349,7 +349,7 @@ const PARAMS = {
 function summary() {
   const top = (arr, n) => arr.slice(0, n).map(x => '- ' + x.it.id + ' ' + x.it.nom + ' (' + x.it.pays + ') : ' + A.pids.map(p => nom(p) + ' ' + (x.v[p] ?? '·')).join(', '));
   const L = [];
-  L.push('# Résultats du Questionnaire 1 — ' + new Date().toLocaleDateString('fr-BE'));
+  L.push('# Résultats du questionnaire ' + T.Q + ' (' + DB.meta.titre + ') — ' + new Date().toLocaleDateString('fr-BE'));
   L.push('Participants : ' + A.pids.map(p => nom(p) + ' (' + A.stats[p].n + ' réponses, ' + A.stats[p].coeurs + ' coups de cœur)').join(' ; '));
   L.push('\n## Appréciées par tous (≥ Beaucoup)'); L.push(...top(A.items.filter(x => x.n && x.c2 === A.pids.length).sort((a, b) => b.zmoy - a.zmoy), 40));
   L.push('\n## Rêves individuels'); L.push(...top(A.items.filter(x => x.c3 === 1 && x.c2 === 1).sort((a, b) => b.zmoy - a.zmoy), 40));
@@ -363,9 +363,9 @@ function backup() {
   const photos = {}; ITEMS.forEach(it => { const p = T.photoFor(it); if (p) photos[it.id] = { fichier: p.fichier, url: p.url, page: p.page, auteur: p.auteur, licence: p.licence }; });
   return {
     format: 'tdm-projet/1', projet: DB.meta.projet, exporte_le: new Date().toISOString(),
-    instructions_reprise: 'Projet « Notre tour du monde en famille ». Ce fichier contient tout le projet : base de données des propositions (identifiants permanents Q1-xxxx), réponses individuelles (échelle 0-3, une photo passée n\'est PAS une réponse 0), analyses, décisions, rêves à préserver et paramètres du voyage. Étape suivante prévue : analyser le Questionnaire 1 puis construire le Questionnaire 2 (sélection des destinations) à partir des résultats réels. Ne jamais renuméroter les identifiants ; les nouvelles propositions reçoivent de nouveaux numéros. Ne pas proposer d\'itinéraire avant les questionnaires 2 à 5.',
+    instructions_reprise: 'Projet « Notre tour du monde en famille ». Ce fichier contient tout le projet : base de données des propositions (identifiants permanents Q1-xxxx pour le questionnaire de découverte, V-xxxx pour les grandes villes), réponses individuelles (échelle 0-3, une photo passée n\'est PAS une réponse 0), analyses, décisions, rêves à préserver et paramètres du voyage. Étape suivante prévue : analyser le questionnaire de découverte et celui des grandes villes, puis construire le Questionnaire 2 (sélection des destinations) à partir des résultats réels. Ne jamais renuméroter les identifiants ; les nouvelles propositions reçoivent de nouveaux numéros. Ne pas proposer d\'itinéraire avant les questionnaires 2 à 5.',
     parametres_voyage: PARAMS,
-    questionnaires: [{ id: 'Q1', titre: DB.meta.titre, version_base: DB.meta.version_base, statut: A.pids.every(p => STATES[p] && STATES[p].termine) && A.pids.length === 4 ? 'terminé' : 'en cours' }],
+    questionnaires: [{ id: T.Q, titre: DB.meta.titre, version_base: DB.meta.version_base, statut: A.pids.every(p => STATES[p] && STATES[p].termine) && A.pids.length === 4 ? 'terminé' : 'en cours' }],
     base: DB, photos, reponses: P.map(p => STATES[p.id]).filter(Boolean),
     analyses: A.pids.length ? { resume_texte: summary(), pays: Object.values(A.pays).map(c => ({ pays: c.pays, score: c.score, couverture: c.couverture, coeurs: c.coeurs, diversite: c.diversite, par_personne: c.par })), categories: Object.values(A.cats).map(c => ({ categorie: c.label, famille: c.fam, par_personne: c.par })) } : null,
     decisions: DEC.pays, reves_a_preserver: Object.keys(DEC.reves), journal_decisions: DEC.journal,
@@ -379,7 +379,7 @@ function wideCsv() {
 }
 function q2Seed() {
   const L = Object.values(A.pays).filter(c => c.score != null).sort((a, b) => b.score - a.score);
-  return { format: 'tdm-q2-preparation/1', projet: DB.meta.projet, cree_le: new Date().toISOString(), source: 'Q1',
+  return { format: 'tdm-q2-preparation/1', projet: DB.meta.projet, cree_le: new Date().toISOString(), source: T.Q,
     note: 'Base pour construire le Questionnaire 2 (sélection des destinations). Aucun pays n\'est éliminé sans validation de la famille.',
     pays: L.map(c => ({ pays: c.pays, continent: c.continent, score: c.score, couverture: c.couverture, coeurs: c.coeurs, decision: (DEC.pays[c.pays] || {}).statut || null,
       photos_appreciees: c.items.filter(x => x.c2 > 0).map(x => ({ id: x.it.id, nom: x.it.nom, votes: x.v })) })),
@@ -396,9 +396,9 @@ function renderExport() {
     '<div class="sub"><h3>Résumé à copier dans une conversation avec Claude</h3><textarea id="sumTxt" readonly></textarea><p><button class="btn ghost" id="cpSum">Copier</button></p></div>';
   $('#sumTxt').value = A.pids.length ? summary() : 'Pas encore de réponses.';
   $('#exBackup').onclick = () => T.download('tour-du-monde_sauvegarde-projet_' + T.stamp() + '.json', JSON.stringify(backup(), null, 1));
-  $('#exCsv').onclick = () => T.download('tour-du-monde_Q1_toutes-reponses_' + T.stamp() + '.csv', wideCsv(), 'text/csv');
-  $('#exDb').onclick = () => T.download('tour-du-monde_base-Q1_v' + DB.meta.version_base + '.json', JSON.stringify(DB, null, 1));
-  $('#exDbCsv').onclick = async () => { const r = await fetch('base-q1.csv'); T.download('tour-du-monde_base-Q1_v' + DB.meta.version_base + '.csv', await r.text(), 'text/csv'); };
+  $('#exCsv').onclick = () => T.download('tour-du-monde_' + T.Q + '_toutes-reponses_' + T.stamp() + '.csv', wideCsv(), 'text/csv');
+  $('#exDb').onclick = () => T.download('tour-du-monde_base-' + T.Q + '_v' + DB.meta.version_base + '.json', JSON.stringify(DB, null, 1));
+  $('#exDbCsv').onclick = async () => { const r = await fetch(T.Q === 'QV' ? 'base-villes.csv' : 'base-q1.csv'); T.download('tour-du-monde_base-' + T.Q + '_v' + DB.meta.version_base + '.csv', await r.text(), 'text/csv'); };
   $('#exQ2').onclick = () => T.download('tour-du-monde_preparation-Q2_' + T.stamp() + '.json', JSON.stringify(q2Seed(), null, 1));
   $('#cpSum').onclick = () => { navigator.clipboard.writeText($('#sumTxt').value).then(() => { $('#cpSum').textContent = 'Copié ✓'; }, () => { $('#sumTxt').select(); }); };
 }
@@ -444,7 +444,9 @@ $('#files').onchange = async e => {
   const msgs = [];
   for (const f of e.target.files) {
     try {
-      const o = JSON.parse(await f.text());
+      const txt = await f.text();
+      if (!txt.trim().startsWith('{')) { msgs.push(f.name + ' : ' + importCodes(txt).join(', ')); continue; }
+      const o = JSON.parse(txt);
       if (o.format === 'tdm-projet/1') { (o.reponses || []).forEach(s => { if (!T.validateImport(s)) addState(s); }); if (o.decisions) DEC.pays = Object.assign({}, o.decisions, DEC.pays); (o.reves_a_preserver || []).forEach(id => DEC.reves[id] = true); saveDec(); msgs.push(f.name + ' : sauvegarde générale importée'); continue; }
       const err = T.validateImport(o); if (err) throw new Error(err);
       addState(o); msgs.push(f.name + ' : ' + nom(o.participant) + ' ✓');
@@ -452,6 +454,21 @@ $('#files').onchange = async e => {
   }
   persistImports(); e.target.value = '';
   renderAll(); $('#srcInfo').textContent = msgs.join(' · ');
+};
+function importCodes(text) {
+  const re = /TDM1\.[A-Z0-9]+\.P[1-4]\.[0-3s-]+\.[A-Za-z0-9_-]*\.[01]/g;
+  const codes = String(text || '').replace(/\s+/g, ' ').match(re) || [];
+  const msgs = [];
+  for (const c of codes) {
+    try { const s = T.fromCode(c); addState(s); msgs.push(nom(s.participant) + ' : ' + Object.keys(s.reponses).length + ' réponses ✓'); }
+    catch (e) { msgs.push('Code refusé : ' + e.message); }
+  }
+  return codes.length ? msgs : ['Aucun code reconnu (il commence par TDM1.)'];
+}
+$('#pasteCodes').onclick = () => {
+  openBox('<div class="in"><h3>Coller des codes de réponses</h3><p class="muted">Dans WhatsApp, appuie longuement sur le message reçu → Copier, puis colle-le ici. Tu peux coller plusieurs messages à la suite.</p><textarea id="codesIn" rows="8"></textarea><p><button class="btn" id="codesGo">Importer</button> <button class="btn ghost" id="codesClose">Fermer</button></p><p id="codesMsg" class="muted"></p></div>');
+  $('#codesClose').onclick = closeBox;
+  $('#codesGo').onclick = () => { const m = importCodes($('#codesIn').value); persistImports(); renderAll(); $('#codesMsg').textContent = m.join(' · '); $('#srcInfo').textContent = m.join(' · '); };
 };
 $('#useLocal').onclick = () => { const l = T.allLocalStates(); l.forEach(addState); persistImports(); renderAll(); $('#srcInfo').textContent = l.length + ' profil(s) local(aux) chargé(s)'; };
 if (T.Sync.enabled) {

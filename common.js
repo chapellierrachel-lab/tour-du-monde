@@ -2,10 +2,13 @@
    Format des fichiers : voir LISEZMOI.md. Ne jamais changer les clés de stockage ni les identifiants. */
 (function () {
   'use strict';
-  const DB = window.Q1_DB;
+  const Q = window.TDM_Q || 'Q1';                 // questionnaire de la page : 'Q1' ou 'QV'
+  const DB = window[Q + '_DB'];
+  const q = Q.toLowerCase();
   const CFG = Object.assign({ syncUrl: '' }, window.TDM_CONFIG || {});
-  const PREFIX = 'tdm_q1_v1_';
-  const PHOTO_CACHE = 'tdm_q1_photos_v1';
+  const PREFIX = 'tdm_' + q + '_v1_';
+  const PHOTO_CACHE = 'tdm_' + q + '_photos_v1';
+  const CHOIX_KEY = 'tdm_' + q + '_photo_choix_v1';
   const SCHEMA = 'tdm-reponses/1';
   const byId = new Map(DB.items.map(i => [i.id, i]));
 
@@ -76,7 +79,7 @@
   }
   async function shareFile(name, text, mime, title) {
     try {
-      const f = new File([text], name, { type: mime || 'application/json' });
+      const f = new File([text], name, { type: (mime && mime !== 'application/json') ? mime : 'text/plain' });
       if (navigator.canShare && navigator.canShare({ files: [f] })) {
         await navigator.share({ files: [f], title: title || name });
         return true;
@@ -99,14 +102,55 @@
     return '﻿' + rows.join('\n');
   }
 
+  /* ---------- Code de transfert (texte court, envoyable par WhatsApp) ----------
+     Format : TDM1.<questionnaire>.<participant>.<réponses>.<libres>.<termine>
+     <réponses> : un caractère par photo dans l'ordre d'affichage : 0-3 = réponse, s = passée, - = rien.
+     <libres> : JSON {q1:"…"} encodé en base64 (UTF-8, variante URL). */
+  const b64e = str => { const b = new TextEncoder().encode(str); let bin = ''; b.forEach(x => bin += String.fromCharCode(x)); return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+  const b64d = str => { str = str.replace(/-/g, '+').replace(/_/g, '/'); while (str.length % 4) str += '='; const bin = atob(str); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); };
+  function toCode(s) {
+    const ans = DB.items.map(it => { const r = s.reponses[it.id]; return r ? String(r.v) : s.passees[it.id] ? 's' : '-'; }).join('');
+    const lib = {}; for (const [k, v] of Object.entries(s.libres || {})) if ((v.texte || '').trim()) lib[k] = v.texte;
+    return ['TDM1', DB.meta.questionnaire, s.participant, ans, Object.keys(lib).length ? b64e(JSON.stringify(lib)) : '', s.termine ? '1' : '0'].join('.');
+  }
+  function fromCode(code) {
+    const m = String(code || '').replace(/\s+/g, '').match(/TDM1\.([A-Z0-9]+)\.(P[1-4])\.([0-3s-]+)\.([A-Za-z0-9_-]*)\.([01])/);
+    if (!m) return null;
+    if (m[1] !== DB.meta.questionnaire) throw new Error('ce code concerne un autre questionnaire (' + m[1] + ')');
+    if (m[3].length !== DB.items.length) throw new Error('code incomplet (' + m[3].length + ' réponses au lieu de ' + DB.items.length + ')');
+    const s = emptyState(m[2]); const t = nowIso();
+    DB.items.forEach((it, i) => { const c = m[3][i]; if (/[0-3]/.test(c)) s.reponses[it.id] = { v: +c, t, photo: null, via: 'code' }; else if (c === 's') s.passees[it.id] = t; });
+    if (m[4]) { const lib = JSON.parse(b64d(m[4])); for (const [k, v] of Object.entries(lib)) s.libres[k] = { question: '', texte: v, t }; }
+    s.termine = m[5] === '1'; s.cree_le = t;
+    return s;
+  }
+  /* Lit un texte collé ou un fichier : sauvegarde JSON ou code de transfert. */
+  function parseAny(text) {
+    const t = String(text || '').trim();
+    if (t.startsWith('{')) return JSON.parse(t);
+    const s = fromCode(t);
+    if (!s) throw new Error('texte non reconnu (ni fichier de sauvegarde, ni code de transfert)');
+    return s;
+  }
+  /* Fusion d'un code : le code ne contient pas d'horodatage, ses réponses ne remplacent pas une réponse déjà présente plus récente que l'import. */
+  function mergeCode(target, s) {
+    if (!target) return s;
+    const out = JSON.parse(JSON.stringify(target));
+    for (const [id, r] of Object.entries(s.reponses)) if (!out.reponses[id]) { out.reponses[id] = r; delete out.passees[id]; }
+    for (const [id, t] of Object.entries(s.passees)) if (!out.reponses[id] && !out.passees[id]) out.passees[id] = t;
+    for (const [k, v] of Object.entries(s.libres)) if (!out.libres[k] || !(out.libres[k].texte || '').trim()) out.libres[k] = Object.assign({}, v, { question: (out.libres[k] || {}).question || '' });
+    out.termine = out.termine || s.termine;
+    return out;
+  }
+
   /* ---------- Photos (Wikipédia / Wikimedia Commons) ---------- */
   const WIDTH = 1280;
   const BAD = /(\b(map|carte|locator|location map|logo|flag|coat of arms|montage|collage|mosaic|diagram|icon|emblem|signature|stamp|banknote|coin)\b|\.(svg|png|gif|tiff?|pdf|djvu)$)/i;
   let cache = {};
   try { cache = JSON.parse(lsGet(PHOTO_CACHE) || '{}') || {}; } catch (e) { cache = {}; }
   const saveCache = () => { lsSet(PHOTO_CACHE, JSON.stringify(cache)); };
-  const FROZEN = window.Q1_PHOTOS || {};   // manifeste figé (photos.js), prioritaire
-  const overrides = () => { try { return JSON.parse(lsGet('tdm_q1_photo_choix_v1') || '{}'); } catch (e) { return {}; } };
+  const FROZEN = window[Q + '_PHOTOS'] || {};   // manifeste figé (photos.js), prioritaire
+  const overrides = () => { try { return JSON.parse(lsGet(CHOIX_KEY) || '{}'); } catch (e) { return {}; } };
 
   const strip = h => { const d = document.createElement('div'); d.innerHTML = h || ''; return (d.textContent || '').replace(/\s+/g, ' ').trim(); };
   function infoFromImageinfo(page) {
@@ -213,7 +257,7 @@
   function setOverride(id, info) {
     const ov = overrides();
     if (info) ov[id] = info; else delete ov[id];
-    lsSet('tdm_q1_photo_choix_v1', JSON.stringify(ov));
+    lsSet(CHOIX_KEY, JSON.stringify(ov));
   }
   function candidates(it) { const c = cache[it.id]; return c ? c.candidats || [] : []; }
   function hasPhotoState(it) { return !!(FROZEN[it.id] || overrides()[it.id] || cache[it.id]); }
@@ -233,27 +277,27 @@
       let s = this.pending; this.pending = null; this.set('envoi');
       if (JSON.stringify(s).length > 170000) s = Object.assign({}, s, { historique: [] }); // limite d'une cellule Google Sheets
       try {
-        const r = await fetch(CFG.syncUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'save', participant: s.participant, data: s }) });
+        const r = await fetch(CFG.syncUrl, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action: 'save', participant: s.participant, questionnaire: Q, data: s }) });
         const j = await r.json();
         this.set(j && j.ok ? 'ok' : 'erreur');
       } catch (e) { this.set('erreur'); this.pending = this.pending || s; clearTimeout(this.timer); this.timer = setTimeout(() => this.flush(), 30000); }
     },
     async fetchAll() {
-      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=all');
+      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=all&questionnaire=' + Q);
       const j = await r.json();
       return (j && j.data) || [];
     },
     async fetchOne(pid) {
-      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=get&participant=' + encodeURIComponent(pid));
+      const r = await fetch(CFG.syncUrl + (CFG.syncUrl.includes('?') ? '&' : '?') + 'action=get&questionnaire=' + Q + '&participant=' + encodeURIComponent(pid));
       const j = await r.json();
       return j && j.data ? j.data : null;
     },
   };
-  window.addEventListener('pagehide', () => { if (Sync.pending && navigator.sendBeacon) { try { navigator.sendBeacon(CFG.syncUrl, new Blob([JSON.stringify({ action: 'save', participant: Sync.pending.participant, data: Sync.pending })], { type: 'text/plain' })); Sync.pending = null; } catch (e) {} } });
+  window.addEventListener('pagehide', () => { if (Sync.pending && navigator.sendBeacon) { try { navigator.sendBeacon(CFG.syncUrl, new Blob([JSON.stringify({ action: 'save', participant: Sync.pending.participant, questionnaire: Q, data: Sync.pending })], { type: 'text/plain' })); Sync.pending = null; } catch (e) {} } });
 
   async function askPersist() { try { if (navigator.storage && navigator.storage.persist) return await navigator.storage.persist(); } catch (e) {} return false; }
 
-  window.TDM = { DB, CFG, byId, esc, nowIso, stamp, LABELS, PREFIX, SCHEMA,
+  window.TDM = { toCode, fromCode, parseAny, mergeCode, Q, DB, CFG, byId, esc, nowIso, stamp, LABELS, PREFIX, SCHEMA,
     emptyState, loadState, saveState, allLocalStates, mergeStates, validateImport,
     download, shareFile, participantJson, participantCsv,
     resolveItems, photoFor, nextCandidate, setOverride, candidates, hasPhotoState, Sync, askPersist, lsGet, lsSet };

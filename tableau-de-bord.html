@@ -83,7 +83,8 @@ textarea{width:100%;font:14px/1.4 ui-monospace,Menlo,monospace;border-radius:10p
   <h1>Tableau de bord — Questionnaire 1</h1>
   <p>Réservé à l'analyse : ne pas montrer aux participants avant qu'ils aient terminé.</p>
   <div class="src">
-    <label class="btn file">Importer des fichiers de réponses<input type="file" id="files" accept=".json,application/json" multiple></label>
+    <label class="btn file">Importer des fichiers de réponses<input type="file" id="files" accept=".json,.txt,application/json,text/plain" multiple></label>
+    <button class="btn" id="pasteCodes">Coller des codes reçus par WhatsApp</button>
     <button class="btn ghost" id="useLocal">Profils de cet appareil</button>
     <button class="btn ghost" id="useSync" hidden>Sauvegarde en ligne</button>
     <button class="btn ghost" id="clearData">Vider le tableau de bord</button>
