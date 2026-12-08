@@ -117,14 +117,17 @@ def candidats(ids=None):
     linfo = file_infos([f.replace('_', ' ') for f in leads.values()])
     for k, it in enumerate(items):
         q = req.get(it['id'], it['photo_recherche']['commons'])
+        seul_gen = q.startswith('!')  # '!' : ignorer les galeries FP/QI (résultats hors sujet)
+        q = q.lstrip('!')
         found, seen = [], set()
         def add(lst):
             for c in lst:
                 if c['fichier'] not in seen and len(found) < NCAND:
                     seen.add(c['fichier']); found.append(c)
         try:
-            add(search(q + ' incategory:Featured_pictures_on_Wikimedia_Commons', 'FP'))
-            add(search(q + ' incategory:Quality_images', 'QI'))
+            if not seul_gen:
+                add(search(q + ' incategory:Featured_pictures_on_Wikimedia_Commons', 'FP'))
+                add(search(q + ' incategory:Quality_images', 'QI'))
             w = it['photo_recherche']['wiki']
             if w and w in leads:
                 c = linfo.get(leads[w].replace('_', ' '))
