@@ -1,152 +1,203 @@
 {
-"M-0001": 1,
-"M-0002": 2,
-"M-0003": 2,
-"M-0004": 3,
-"M-0005": 1,
-"M-0007": 1,
-"M-0008": 1,
-"M-0010": 4,
-"M-0011": 2,
-"M-0012": 1,
-"M-0013": 2,
-"M-0014": 3,
-"M-0015": 1,
-"M-0016": 4,
-"M-0018": 1,
-"M-0019": 2,
-"M-0020": 3,
-"M-0021": 4,
-"M-0022": 3,
-"M-0023": 3,
-"M-0026": 1,
-"M-0027": 2,
-"M-0028": 2,
-"M-0029": 5,
-"M-0030": 2,
-"M-0031": 3,
-"M-0032": 2,
-"M-0035": 1,
-"M-0036": 1,
-"M-0038": 5,
-"M-0039": 2,
-"M-0040": 1,
-"M-0041": 2,
-"M-0042": 3,
-"M-0044": 2,
-"M-0046": 2,
-"M-0047": 1,
-"M-0048": 3,
-"M-0049": 1,
-"M-0050": 2,
-"M-0051": 5,
-"M-0052": 1,
-"M-0053": 4,
-"M-0054": 2,
-"M-0056": 2,
-"M-0057": 4,
-"M-0059": 3,
-"M-0060": 2,
-"M-0061": 3,
-"M-0062": 1,
-"M-0063": 3,
-"M-0064": 1,
-"M-0065": 1,
-"M-0066": 4,
-"M-0067": 1,
-"M-0068": 3,
-"M-0070": 1,
-"M-0071": 1,
-"M-0072": 2,
-"M-0073": 2,
-"M-0074": 3,
-"M-0075": 3,
-"M-0076": 4,
-"M-0077": 2,
-"M-0078": 1,
-"M-0079": 5,
-"M-0080": 1,
-"M-0081": 1,
-"M-0082": 1,
-"M-0083": 1,
-"M-0084": 2,
-"M-0085": 1,
-"M-0086": 3,
-"M-0087": 3,
-"M-0089": 3,
-"M-0090": 2,
-"M-0091": 2,
-"M-0092": 3,
-"M-0093": 5,
-"M-0095": 5,
-"M-0096": 1,
-"M-0097": 1,
-"M-0098": 1,
-"M-0099": 2,
-"M-0100": 5,
-"M-0101": 3,
-"M-0102": 2,
-"M-0103": 4,
-"M-0105": 4,
-"M-0106": 5,
-"M-0108": 3,
-"M-0110": 5,
-"M-0111": 2,
-"M-0112": 3,
-"M-0113": 4,
-"M-0114": 1,
-"M-0115": 5,
-"M-0116": 5,
-"M-0117": 4,
-"M-0118": 1,
-"M-0119": 5,
-"M-0120": 3,
-"M-0122": 5,
-"M-0124": 5,
-"M-0125": 1,
-"M-0126": 5,
-"M-0127": 4,
-"M-0128": 2,
-"M-0129": 3,
-"M-0130": 5,
-"M-0131": 1,
-"M-0132": 1,
-"M-0133": 1,
-"M-0134": 2,
-"M-0135": 3,
-"M-0136": 2,
-"M-0137": 3,
-"M-0138": 1,
-"M-0139": 1,
-"M-0140": 2,
-"M-0141": 3,
-"M-0142": 4,
-"M-0143": 2,
-"M-0144": 4,
-"M-0145": 2,
-"M-0146": 1,
-"M-0147": 3,
-"M-0148": 1,
-"M-0149": 2,
-"M-0151": 1,
-"M-0152": 2,
-"M-0153": 4,
-"M-0155": 1,
-"M-0156": 2,
-"M-0157": 5,
-"M-0158": 1,
-"M-0006": 1,
-"M-0009": 1,
-"M-0017": 1,
-"M-0034": 1,
-"M-0045": 4,
-"M-0055": 1,
-"M-0058": 1,
-"M-0069": 4,
-"M-0094": 3,
-"M-0107": 4,
-"M-0109": 2,
-"M-0154": 1,
-"M-0043": 1,
-"M-0150": 3
+"M-0270": {
+"fichier": "Beale Street, Memphis (15761855275).jpg"
+},
+"M-0163": {
+"fichier": "Castel dell' Ovo.jpg"
+},
+"M-0248": {
+"fichier": "Hawa Mahal 2011.jpg"
+},
+"M-0205": {
+"fichier": "Citadel of Qaitbay, Alexandria, Egypt.jpg"
+},
+"M-0237": {
+"fichier": "Hội An, Chùa Cầu, 2020-01 CN-03.jpg"
+},
+"M-0267": {
+"fichier": "Texas State Capitol building-front left front oblique view.JPG"
+},
+"M-0221": {
+"fichier": "Leifeng Pagoda DJI 0593 (2).jpg"
+},
+"M-0246": {
+"fichier": "Jama Masjid, Delhi.jpg"
+},
+"M-0286": {
+"fichier": "Redentor Over Clouds 1.jpg"
+},
+"M-0279": {
+"fichier": "Vancouver (BC, Canada), Canada Place -- 2022 -- 1906 (bw).jpg"
+},
+"M-0193": {
+"fichier": "Moscow - 2025 - Daytime view of St. Basil's Cathedral from Vasilyevsky Spusk.jpg"
+},
+"M-0206": {
+"fichier": "File, Asuán, Egipto, 2022-04-01, DD 144.jpg"
+},
+"M-0277": {
+"fichier": "Chateau Frontenac at dusk in Quebec City.jpg"
+},
+"M-0256": {
+"fichier": "Zenkov cathedral.jpg"
+},
+"M-0212": {
+"fichier": "Mandela Bridge, Johannesburg, Gauteng, South Africa.jpg"
+},
+"M-0265": {
+"fichier": "Cinderella Castle, Magic Kingdom (2026).jpg"
+},
+"M-0229": {
+"fichier": "Sapporo Clock Tower (16144265946).jpg"
+},
+"M-0178": {
+"fichier": "Peristyle of Diocletian's Palace - Split - 51388319116.jpg"
+},
+"M-0276": {
+"fichier": "Basílica de Notre-Dame, Montreal, Canadá, 2017-08-12, DD 28-30 HDR.jpg"
+},
+"M-0233": {
+"fichier": "Temple of the Emerald Buddha.jpg"
+},
+"M-0240": {
+"fichier": "2016 Malakka, Kościół Chrystusowy (04).jpg"
+},
+"M-0297": {
+"fichier": "Puerta del Reloj, Cartagena 03.jpg"
+},
+"M-0235": {
+"fichier": "Main gate of the Temple of Literature, Hanoi, Vietnam, 20240123 0929 3068.jpg"
+},
+"M-0264": {
+"fichier": "Ocean Drive in the Miami Beach Art Deco Historic District.jpg"
+},
+"M-0218": {
+"fichier": "202308 Hongya Cave at night from Qiansimen Bridge.jpg"
+},
+"M-0230": {
+"fichier": "Gyeonghoeru (Royal Banquet Hall) at Gyeongbokgung Palace, Seoul.jpg"
+},
+"M-0189": {
+"fichier": "Hallgrímskirkja, Reykjavík - main facade (black and white).jpg"
+},
+"M-0287": {
+"fichier": "Catedral da Sé em São Paulo.jpg"
+},
+"M-0247": {
+"fichier": "Chhatrapati Shivaji Terminus (Victoria Terminus).jpg"
+},
+"M-0253": {
+"fichier": "Самарканд. Площадь-Регистан.jpg"
+},
+"M-0198": {
+"fichier": "View of the Persian Gulf and the Museum of Islamic Art in Qatar at dusk.jpg"
+},
+"M-0223": {
+"fichier": "Humble Administrator's Garden Suzhou November 2017 010.jpg"
+},
+"M-0192": {
+"fichier": "2014 Erywań, Kaskady (03).jpg"
+},
+"M-0252": {
+"fichier": "Boudhanath stupa, Kathmandu 01.jpg"
+},
+"M-0200": {
+"fichier": "Temple of Hercules - Amman citadel.jpg"
+},
+"M-0251": {
+"fichier": "Jami Ul Alfar Mosque 2012 - panoramio.jpg"
+},
+"M-0244": {
+"fichier": "Catedral de la Inmaculada Concepción, Manila, Filipinas, 2023-08-26, DD 21.jpg"
+},
+"M-0283": {
+"fichier": "National-Capitol-and-classic-cars-in-Havana-Cuba-225-031-061A.jpg"
+},
+"M-0175": {
+"fichier": "The Casino, Monte Carlo - panoramio cropped.jpg"
+},
+"M-0294": {
+"fichier": "Línea Roja de Mi Teleférico en La Paz, Bolivia.jpg"
+},
+"M-0203": {
+"fichier": "All Gizah Pyramids.jpg"
+},
+"M-0190": {
+"fichier": "Hagia Sophia Mars 2013.jpg"
+},
+"M-0183": {
+"fichier": "Kronstadt - Schwarze Kirche un Synagoge.jpg"
+},
+"M-0299": {
+"fichier": "Montevideo Palacio Salvo-20110506-RM-114438.jpg"
+},
+"M-0177": {
+"fichier": "Λευκός Πύργος 4014.jpg"
+},
+"M-0271": {
+"fichier": "Renaissance Center, Detroit, Michigan from S 2014-12-07.jpg"
+},
+"M-0220": {
+"fichier": "Wenshu Monastery - 55394328213.jpg"
+},
+"M-0284": {
+"fichier": "06. Canal de Panama (17).JPG"
+},
+"M-0269": {
+"fichier": "Saturn V Rocket -- Johnson Space Center.jpg"
+},
+"M-0209": {
+"fichier": "Kasbah, Tánger, Marruecos, 2015-12-11, DD 27.JPG"
+},
+"M-0179": {
+"fichier": "St. Mark's Church, Zagreb by Pudelek.jpg"
+},
+"M-0168": {
+"fichier": "Wien - Stephansdom (1).JPG"
+},
+"M-0213": {
+"fichier": "Kenyatta International Convention Centre, Nairobi, by Karl Henrik Nøstvik architect, general.jpg"
+},
+"M-0234": {
+"fichier": "Phra That Doi Suthep 01.jpg"
+},
+"M-0296": {
+"fichier": "Medellín, Plaza Botero, 2023-07 CN-01.jpg"
+},
+"M-0201": {
+"fichier": "Old Jeddah (Al Balad) architecture 3 Feb 2022.jpg"
+},
+"M-0263": {
+"fichier": "Independence Hall.jpg"
+},
+"M-0188": {
+"fichier": "Bryggen, Bergen, Noruega, 2019-09-08, DD 115-117 PAN.jpg"
+},
+"M-0167": {
+"fichier": "Arena-XE3F2406a.jpg"
+},
+"M-0231": {
+"fichier": "Colorful houses in Gamcheon Culture Village at sunset in Busan South Korea.jpg"
+},
+"M-0245": {
+"fichier": "Lotus Temple in New Delhi 03-2016.jpg"
+},
+"M-0262": {
+"fichier": "Massachusetts State House Boston November 2016.jpg"
+},
+"M-0236": {
+"fichier": "Ho Chi Minh City, Notre-Dame Basilica, 2020-01 CN-01.jpg"
+},
+"M-0266": {
+"fichier": "Jackson Square.jpg"
+},
+"M-0272": {
+"fichier": "Pike Place Market Seattle.jpg"
+},
+"M-0273": {
+"fichier": "Red Rocks Amphitheatre, Colorado 31.jpg"
+},
+"M-0274": {
+"fichier": "Palace of the Governors at night.jpg"
+}
 }
