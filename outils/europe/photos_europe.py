@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 UA = 'TourDuMondeFamille/1.0 (questionnaire familial non commercial)'
 S = requests.Session(); S.headers['User-Agent'] = UA
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
-NU, NC = 12, 8
+NU, NC = 8, 12
 BAD = re.compile(r"(\b(map|carte|locator|logo|flag|coat of arms|montage|collage|diagram|icon|emblem|stamp|coin|plan)\b|\.(svg|png|gif|tiff?|pdf|djvu)$)", re.I)
 
 
@@ -61,12 +61,12 @@ def unsplash(q):
 
 
 def openverse(q):
-    r = get('https://api.openverse.org/v1/images/', dict(q=q, page_size=20, aspect_ratio='wide', size='large', mature='false'),
+    r = get('https://api.openverse.org/v1/images/', dict(q=q, page_size=20, source='flickr', mature='false'),
             headers={'Accept': 'application/json'})
     res = []
     for p in r.json().get('results', []):
         w, h = p.get('width') or 0, p.get('height') or 0
-        if w and h and (min(w, h) < 1000 or not (1.2 <= w / h <= 2.1)): continue
+        if w and h and (min(w, h) < 900 or not (1.2 <= w / h <= 2.1)): continue
         if p.get('source') == 'wikimedia': continue
         res.append({'src': 'O', 'id': p['id'], 'w': w, 'h': h, 'thumb': p.get('thumbnail') or p['url'], 'raw': p['url'],
                     'page': p.get('foreign_landing_url') or '', 'auteur': p.get('creator') or 'Auteur non indiqué',
@@ -81,9 +81,13 @@ def strip(h):
 
 
 def commons(q, extra, n=25):
-    j = get(COMMONS, dict(action='query', generator='search', gsrsearch=q + ' filetype:bitmap' + extra, gsrnamespace='6', gsrlimit=str(n),
-                          prop='imageinfo', iiprop='url|size|mime|extmetadata', iiurlwidth='400',
-                          iiextmetadatafilter='Artist|LicenseShortName|LicenseUrl', format='json', formatversion='2')).json()
+    for essai in range(5):
+        j = get(COMMONS, dict(action='query', generator='search', gsrsearch=q + ' filetype:bitmap' + extra, gsrnamespace='6', gsrlimit=str(n),
+                              prop='imageinfo', iiprop='url|size|mime|extmetadata', iiurlwidth='400', maxlag='5',
+                              iiextmetadatafilter='Artist|LicenseShortName|LicenseUrl', format='json', formatversion='2')).json()
+        if 'error' not in j: break
+        print('COMMONS attente', q, j['error'].get('code'), flush=True); time.sleep(10 * (essai + 1))
+    time.sleep(1)
     res = []
     for p in sorted((j.get('query') or {}).get('pages') or [], key=lambda p: p.get('index', 0)):
         ii = (p.get('imageinfo') or [None])[0]
@@ -132,9 +136,9 @@ def candidats(ids):
         except Exception as e: print('OPENVERSE ERREUR', v['id'], e, flush=True)
         time.sleep(1.5)
         seen = set()
-        for extra in (' incategory:Featured_pictures_on_Wikimedia_Commons', ' incategory:Quality_images', ''):
+        for extra, qc in [(e, q) for e in (' incategory:Featured_pictures_on_Wikimedia_Commons', ' incategory:Quality_images', '') for q in v['qc'].split('|')]:
             try:
-                for c in commons(v['qc'], extra):
+                for c in commons(qc, extra):
                     if c['id'] not in seen and sum(1 for x in cands if x['src'] == 'C') < NC:
                         seen.add(c['id']); cands.append(c)
             except Exception as e: print('COMMONS ERREUR', v['id'], e, flush=True)
