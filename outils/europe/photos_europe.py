@@ -110,7 +110,7 @@ def font(sz):
 
 def planche(v, cands):
     os.makedirs(os.path.join(HERE, 'planches'), exist_ok=True)
-    CW, CH, COLS = 400, 260, 4
+    CW, CH, COLS = 400, 260, 5
     rows = max(1, (len(cands) + COLS - 1) // COLS)
     im = Image.new('RGB', (COLS * (CW + 8) + 8, 50 + rows * (CH + 34)), (245, 240, 230))
     d = ImageDraw.Draw(im); F, Fs = font(26), font(18)
@@ -126,30 +126,66 @@ def planche(v, cands):
     im.save(os.path.join(HERE, 'planches', v['id'] + '.jpg'), quality=70)
 
 
+WIKI = 'https://en.wikipedia.org/w/api.php'
+IIP = dict(prop='imageinfo', iiprop='url|size|mime|extmetadata', iiurlwidth='400',
+           iiextmetadatafilter='Artist|LicenseShortName|LicenseUrl', format='json', formatversion='2', maxlag='5')
+
+
+def q_api(base, **p):
+    p.update(IIP)
+    for essai in range(5):
+        j = get(base, p).json()
+        if 'error' not in j: return j
+        print('API attente', j['error'].get('code'), flush=True); time.sleep(10 * (essai + 1))
+    return {}
+
+
+def to_cand(p, tier):
+    ii = (p.get('imageinfo') or [None])[0]
+    if not ii or 'jpeg' not in ii.get('mime', '') or BAD.search(p['title']): return None
+    w, h = ii.get('width') or 0, ii.get('height') or 0
+    if min(w, h) < 1000 or not (1.15 <= w / max(h, 1) <= 2.2): return None
+    m = ii.get('extmetadata') or {}
+    return {'src': 'C', 'tier': tier, 'id': p['title'].split(':', 1)[1], 'w': w, 'h': h, 'thumb': ii.get('thumburl'), 'raw': ii.get('url'),
+            'page': 'https://commons.wikimedia.org/wiki/' + p['title'].replace(' ', '_'),
+            'auteur': strip((m.get('Artist') or {}).get('value'))[:150] or 'Auteur non indiqué',
+            'licence': (m.get('LicenseShortName') or {}).get('value', ''), 'licence_url': (m.get('LicenseUrl') or {}).get('value', '')}
+
+
+def fp_categorie(nom):
+    j = q_api(COMMONS, action='query', generator='categorymembers', gcmtitle='Category:Featured pictures of ' + nom, gcmtype='file', gcmlimit='60')
+    return [c for c in (to_cand(p, 'FP') for p in (j.get('query') or {}).get('pages') or []) if c]
+
+
+def images_article(titre):
+    j = q_api(WIKI, action='query', generator='images', titles=titre, gimlimit='60', redirects='1')
+    return [c for c in (to_cand(p, 'WP') for p in (j.get('query') or {}).get('pages') or []) if c]
+
+
 def candidats(ids):
     path = os.path.join(HERE, 'candidats.json')
     allc = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
     for v in villes():
         if ids and v['id'] not in ids: continue
+        fp, wp, seen = [], [], set()
+        for cat in v['qc'].split('|'):
+            try: fp += fp_categorie(cat)
+            except Exception as e: print('FP ERREUR', v['id'], cat, e, flush=True)
+        for art in v['qu'].split('|'):
+            try: wp += images_article(art)
+            except Exception as e: print('WP ERREUR', v['id'], art, e, flush=True)
+        # Les images d'articles sur le monument d'abord ; les FP de la ville (souvent nombreuses) mêlées ensuite
+        fp.sort(key=lambda c: -c['w'] * c['h'])
         cands = []
-        try: cands += openverse(v['qu'])
-        except Exception as e: print('OPENVERSE ERREUR', v['id'], e, flush=True)
-        time.sleep(1.5)
-        seen = set()
-        for extra, qc in [(e, q) for e in (' incategory:Featured_pictures_on_Wikimedia_Commons', ' incategory:Quality_images', '') for q in v['qc'].split('|')]:
-            try:
-                for c in commons(qc, extra):
-                    if c['id'] not in seen and sum(1 for x in cands if x['src'] == 'C') < NC:
-                        seen.add(c['id']); cands.append(c)
-            except Exception as e: print('COMMONS ERREUR', v['id'], e, flush=True)
-        nu = nc = 0
-        for c in cands:
-            if c['src'] in 'UO': nu += 1; c['cle'] = '%s%d' % (c['src'], nu)
-            else: nc += 1; c['cle'] = 'C%d' % nc
+        for c in wp[:10] + fp[:10] + wp[10:] + fp[10:]:
+            if c['id'] not in seen and len(cands) < 20:
+                seen.add(c['id']); cands.append(c)
+        for k, c in enumerate(cands): c['cle'] = '%s%d' % ('F' if c['tier'] == 'FP' else 'W', k + 1)
         allc[v['id']] = cands
-        print(v['id'], v['ville'], 'Openverse', nu, 'Commons', nc, flush=True)
+        print(v['id'], v['ville'], 'FP', len(fp), 'articles', len(wp), '->', len(cands), flush=True)
         planche(v, cands)
         json.dump(allc, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        time.sleep(0.5)
 
 
 def final():

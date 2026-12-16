@@ -1,64 +1,64 @@
-# id;pays;ville;recherche Unsplash;recherche Commons
-E-001;Italie;Rome;rome colosseum;Colosseum Rome night|Colosseum
-E-002;Italie;Venise;venice grand canal;Grand Canal Venice|Santa Maria della Salute|Venice gondolas
-E-003;Italie;Florence;florence duomo;Florence Cathedral|Florence skyline Duomo|Ponte Vecchio
-E-004;Italie;Milan;milan duomo;Milan Cathedral|Duomo di Milano|Galleria Vittorio Emanuele II
-E-005;Italie;Naples;naples vesuvius;Naples Vesuvius|Naples bay|Castel dell'Ovo
-E-006;Italie;Pise;pisa tower;Leaning Tower of Pisa|Piazza dei Miracoli
-E-007;Italie;Sienne;siena piazza del campo;Piazza del Campo|Siena skyline|Siena Cathedral
-E-008;Italie;Vérone;verona;Verona Arena|Verona Adige|Verona skyline
-E-009;Italie;Bologne;bologna;Bologna Piazza Maggiore|Two Towers Bologna|Bologna skyline
-E-010;Italie;Turin;turin mole antonelliana;Mole Antonelliana|Turin skyline Alps|Piazza Castello Turin
-E-011;Italie;Palerme;palermo;Palermo Cathedral|Palermo|Teatro Massimo Palermo
-E-012;Italie;Matera;matera;Matera Sassi|Matera
-E-013;Italie;Côme et son lac;lake como;Lake Como Varenna|Bellagio Lake Como|Lake Como
-E-014;Italie;Positano (côte amalfitaine);positano;Positano|Amalfi Coast
-E-015;Italie;Cinque Terre;cinque terre manarola;Manarola|Vernazza|Riomaggiore
-E-016;Grèce;Athènes;athens acropolis;Acropolis of Athens|Parthenon|Athens Acropolis night
-E-017;Grèce;Santorin;santorini oia;Oia Santorini|Santorini caldera|Fira Santorini
-E-018;Grèce;Mykonos;mykonos;Mykonos windmills|Little Venice Mykonos|Mykonos town
-E-019;Grèce;Thessalonique;thessaloniki white tower;White Tower of Thessaloniki|Thessaloniki waterfront|Hagios Demetrios
-E-020;Grèce;Nauplie;nafplio;Nafplio|Palamidi|Bourtzi
-E-021;Grèce;Rhodes;rhodes old town;Rhodes Old Town|Palace of the Grand Master Rhodes|Lindos
-E-022;Grèce;La Canée (Crète);chania crete harbour;Chania harbour|Chania lighthouse|Chania
-E-023;Grèce;Corfou;corfu town;Corfu town|Kanoni Corfu|Old Fortress Corfu
-E-024;Turquie;Istanbul;istanbul hagia sophia;Hagia Sophia|Blue Mosque Istanbul|Istanbul skyline
-E-025;Turquie;Cappadoce (Göreme);cappadocia balloons;Cappadocia balloons|Göreme|Cappadocia
-E-026;Turquie;Antalya;antalya old town;Antalya Kaleiçi|Antalya harbour|Antalya
-E-027;Turquie;Izmir;izmir;Izmir clock tower|Izmir|Konak Square
-E-028;Turquie;Bodrum;bodrum;Bodrum Castle|Bodrum
-E-029;Hongrie;Budapest;budapest parliament;Hungarian Parliament Building|Budapest Chain Bridge|Fisherman's Bastion
-E-030;République tchèque;Prague;prague charles bridge;Charles Bridge Prague|Prague Castle|Prague Old Town Square
-E-031;République tchèque;Český Krumlov;cesky krumlov;Český Krumlov|Český Krumlov Castle
-E-032;Autriche;Vienne;vienna;Schönbrunn Palace|Vienna State Opera|St. Stephen's Cathedral Vienna|Belvedere Vienna
-E-033;Autriche;Salzbourg;salzburg;Salzburg old town|Hohensalzburg Fortress|Salzburg
-E-034;Autriche;Hallstatt;hallstatt;Hallstatt
-E-035;Autriche;Innsbruck;innsbruck;Innsbruck|Innsbruck old town Nordkette
-E-036;Suisse;Lucerne;lucerne chapel bridge;Chapel Bridge Lucerne|Lucerne
-E-037;Suisse;Zurich;zurich;Zurich old town|Zurich Grossmünster|Zurich
-E-038;Suisse;Genève;geneva jet d'eau;Jet d'Eau|Geneva
-E-039;Suisse;Berne;bern old town;Bern old town|Bern Aare|Zytglogge
-E-040;Suisse;Zermatt et le Cervin;zermatt matterhorn;Matterhorn Zermatt|Matterhorn
-E-041;Suisse;Interlaken;interlaken;Interlaken|Jungfrau|Lake Brienz
-E-042;Croatie;Dubrovnik;dubrovnik;Dubrovnik old town|Dubrovnik walls|Dubrovnik
-E-043;Croatie;Split;split croatia;Diocletian's Palace Split|Split Croatia|Split riva
-E-044;Croatie;Zagreb;zagreb;Zagreb St. Mark's Church|Zagreb Cathedral|Zagreb
-E-045;Slovénie;Ljubljana;ljubljana;Ljubljana Triple Bridge|Ljubljana Castle|Ljubljana
-E-046;Slovénie;Bled;lake bled;Lake Bled|Bled Island
-E-047;Slovaquie;Bratislava;bratislava;Bratislava Castle|Bratislava old town|Bratislava
-E-048;Monténégro;Kotor;kotor;Kotor bay|Kotor|Perast
-E-049;Malte;La Valette;valletta malta;Valletta|Valletta Grand Harbour|Valletta skyline
-E-050;Bulgarie;Sofia;sofia alexander nevsky;Alexander Nevsky Cathedral Sofia|Sofia Bulgaria
-E-051;Bulgarie;Plovdiv;plovdiv;Plovdiv old town|Plovdiv Roman theatre|Plovdiv
-E-052;Roumanie;Bucarest;bucharest;Palace of the Parliament Bucharest|Romanian Athenaeum|Bucharest
-E-053;Roumanie;Brașov;brasov;Brașov|Brașov Council Square|Black Church Brașov
-E-054;Roumanie;Sibiu;sibiu;Sibiu Grand Square|Sibiu
-E-055;Macédoine du Nord;Ohrid;ohrid kaneo;Church of St. John at Kaneo|Ohrid|Lake Ohrid
-E-056;Macédoine du Nord;Skopje;skopje;Skopje|Skopje Stone Bridge|Skopje Fortress
-E-057;Islande;Reykjavik;reykjavik hallgrimskirkja;Hallgrímskirkja|Reykjavík|Harpa Reykjavík
-E-058;Norvège;Oslo;oslo opera house;Oslo Opera House|Oslo|Oslo harbour
-E-059;Norvège;Bergen;bergen bryggen;Bryggen|Bergen|Bergen harbour
-E-060;Portugal (Açores);Ponta Delgada (São Miguel);sete cidades azores;Sete Cidades|Ponta Delgada|São Miguel Azores
-E-061;Russie;Saint-Pétersbourg;saint petersburg church of the savior on spilled blood;Church of the Savior on Spilled Blood|Winter Palace|Saint Petersburg
-E-062;Russie;Moscou;moscow red square;Saint Basil's Cathedral|Red Square Moscow|Moscow Kremlin
-E-063;Chypre;Paphos;paphos cyprus;Paphos harbour|Paphos|Paphos Castle
+# id;pays;ville;articles Wikipédia (en) séparés par |;catégories Commons « Featured pictures of … » séparées par |
+E-001;Italie;Rome;Colosseum|Roman Forum|Trevi Fountain;Rome|Colosseum
+E-002;Italie;Venise;Grand Canal (Venice)|Venice|Rialto Bridge;Venice
+E-003;Italie;Florence;Florence Cathedral|Florence|Ponte Vecchio;Florence
+E-004;Italie;Milan;Milan Cathedral|Galleria Vittorio Emanuele II;Milan
+E-005;Italie;Naples;Naples|Castel dell'Ovo|Gulf of Naples;Naples
+E-006;Italie;Pise;Leaning Tower of Pisa|Piazza dei Miracoli;Pisa
+E-007;Italie;Sienne;Piazza del Campo|Siena;Siena
+E-008;Italie;Vérone;Verona Arena|Verona;Verona
+E-009;Italie;Bologne;Bologna|Piazza Maggiore|Two Towers, Bologna;Bologna
+E-010;Italie;Turin;Mole Antonelliana|Turin;Turin
+E-011;Italie;Palerme;Palermo Cathedral|Palermo;Palermo
+E-012;Italie;Matera;Sassi di Matera|Matera;Matera
+E-013;Italie;Côme et son lac;Lake Como|Varenna|Bellagio, Lombardy;Lake Como
+E-014;Italie;Positano (côte amalfitaine);Positano|Amalfi Coast;Amalfi Coast|Positano
+E-015;Italie;Cinque Terre;Cinque Terre|Manarola|Vernazza;Cinque Terre
+E-016;Grèce;Athènes;Acropolis of Athens|Parthenon|Athens;Athens|Acropolis of Athens
+E-017;Grèce;Santorin;Oia, Greece|Santorini|Fira;Santorini
+E-018;Grèce;Mykonos;Mykonos|Mykonos (town);Mykonos
+E-019;Grèce;Thessalonique;White Tower of Thessaloniki|Thessaloniki;Thessaloniki
+E-020;Grèce;Nauplie;Nafplio|Palamidi;Nafplio
+E-021;Grèce;Rhodes;Medieval city of Rhodes|Rhodes (city)|Lindos;Rhodes
+E-022;Grèce;La Canée (Crète);Chania|Old Venetian Harbour of Chania;Chania|Crete
+E-023;Grèce;Corfou;Corfu (city)|Old Fortress, Corfu;Corfu
+E-024;Turquie;Istanbul;Hagia Sophia|Blue Mosque|Istanbul;Istanbul
+E-025;Turquie;Cappadoce (Göreme);Cappadocia|Göreme;Cappadocia
+E-026;Turquie;Antalya;Kaleiçi|Antalya;Antalya
+E-027;Turquie;Izmir;İzmir Clock Tower|İzmir;Izmir
+E-028;Turquie;Bodrum;Bodrum Castle|Bodrum;Bodrum
+E-029;Hongrie;Budapest;Hungarian Parliament Building|Széchenyi Chain Bridge|Fisherman's Bastion|Budapest;Budapest
+E-030;République tchèque;Prague;Charles Bridge|Prague Castle|Old Town Square|Prague;Prague
+E-031;République tchèque;Český Krumlov;Český Krumlov|Český Krumlov Castle;Český Krumlov
+E-032;Autriche;Vienne;Schönbrunn Palace|Vienna State Opera|St. Stephen's Cathedral, Vienna|Vienna;Vienna
+E-033;Autriche;Salzbourg;Salzburg|Hohensalzburg Fortress;Salzburg
+E-034;Autriche;Hallstatt;Hallstatt;Hallstatt
+E-035;Autriche;Innsbruck;Innsbruck;Innsbruck
+E-036;Suisse;Lucerne;Kapellbrücke|Lucerne;Lucerne
+E-037;Suisse;Zurich;Zürich|Grossmünster;Zürich|Zurich
+E-038;Suisse;Genève;Jet d'Eau|Geneva;Geneva
+E-039;Suisse;Berne;Bern|Zytglogge|Old City of Bern;Bern
+E-040;Suisse;Zermatt et le Cervin;Matterhorn|Zermatt;Matterhorn|Zermatt
+E-041;Suisse;Interlaken;Interlaken|Jungfrau|Lake Brienz;Interlaken|Bernese Oberland
+E-042;Croatie;Dubrovnik;Dubrovnik|Walls of Dubrovnik;Dubrovnik
+E-043;Croatie;Split;Diocletian's Palace|Split, Croatia;Split
+E-044;Croatie;Zagreb;St. Mark's Church, Zagreb|Zagreb Cathedral|Zagreb;Zagreb
+E-045;Slovénie;Ljubljana;Ljubljana|Triple Bridge|Ljubljana Castle;Ljubljana
+E-046;Slovénie;Bled;Lake Bled|Bled Island|Bled Castle;Bled|Lake Bled
+E-047;Slovaquie;Bratislava;Bratislava Castle|Bratislava;Bratislava
+E-048;Monténégro;Kotor;Kotor|Bay of Kotor|Perast;Kotor|Bay of Kotor
+E-049;Malte;La Valette;Valletta|Grand Harbour;Valletta|Malta
+E-050;Bulgarie;Sofia;Alexander Nevsky Cathedral, Sofia|Sofia;Sofia
+E-051;Bulgarie;Plovdiv;Plovdiv|Plovdiv Roman theatre;Plovdiv
+E-052;Roumanie;Bucarest;Palace of the Parliament|Romanian Athenaeum|Bucharest;Bucharest
+E-053;Roumanie;Brașov;Brașov|Black Church|Council Square, Brașov;Brașov
+E-054;Roumanie;Sibiu;Sibiu|Grand Square, Sibiu;Sibiu
+E-055;Macédoine du Nord;Ohrid;Church of St. John at Kaneo|Ohrid|Lake Ohrid;Ohrid
+E-056;Macédoine du Nord;Skopje;Skopje|Stone Bridge, Skopje;Skopje
+E-057;Islande;Reykjavik;Hallgrímskirkja|Reykjavík|Harpa (concert hall);Reykjavík
+E-058;Norvège;Oslo;Oslo Opera House|Oslo;Oslo
+E-059;Norvège;Bergen;Bryggen|Bergen;Bergen
+E-060;Portugal (Açores);Ponta Delgada (São Miguel);Sete Cidades|Ponta Delgada|São Miguel Island;Azores
+E-061;Russie;Saint-Pétersbourg;Church of the Savior on Spilled Blood|Winter Palace|Saint Petersburg;Saint Petersburg
+E-062;Russie;Moscou;Saint Basil's Cathedral|Red Square|Moscow Kremlin;Moscow
+E-063;Chypre;Paphos;Paphos|Paphos Castle;Paphos|Cyprus
