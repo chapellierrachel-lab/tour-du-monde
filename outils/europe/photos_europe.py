@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 UA = 'TourDuMondeFamille/1.0 (questionnaire familial non commercial)'
 S = requests.Session(); S.headers['User-Agent'] = UA
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
-NU, NC = 12, 4
+NU, NC = 12, 8
 BAD = re.compile(r"(\b(map|carte|locator|logo|flag|coat of arms|montage|collage|diagram|icon|emblem|stamp|coin|plan)\b|\.(svg|png|gif|tiff?|pdf|djvu)$)", re.I)
 
 
@@ -61,7 +61,7 @@ def unsplash(q):
 
 
 def openverse(q):
-    r = get('https://api.openverse.org/v1/images/', dict(q=q, page_size=40, aspect_ratio='wide', size='large', mature='false'),
+    r = get('https://api.openverse.org/v1/images/', dict(q=q, page_size=20, aspect_ratio='wide', size='large', mature='false'),
             headers={'Accept': 'application/json'})
     res = []
     for p in r.json().get('results', []):
