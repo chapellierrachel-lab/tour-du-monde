@@ -211,8 +211,12 @@ def final():
             elif c['src'] == 'O':
                 u = c['raw']
             else:
-                u = c['thumb'].replace('/400px-', '/1600px-') if '/400px-' in c['thumb'] else c['raw']
-            img = Image.open(io.BytesIO(get(u).content)).convert('RGB'); img.thumbnail((1600, 1600))
+                u = re.sub(r'/\d+px-', '/1920px-', c['thumb'].split('?')[0]) if re.search(r'/\d+px-', c['thumb'] or '') else c['raw']
+            try:
+                img = Image.open(io.BytesIO(get(u).content)).convert('RGB'); img.thumbnail((1600, 1600))
+            except Exception as e:
+                print('ECHEC TELECHARGEMENT', v['id'], u, e, flush=True); continue
+            time.sleep(1)
             img.save(dest, quality=84, optimize=True, progressive=True)
             time.sleep(0.3)
         man[v['id']] = {'id': c['id'], 'url': fn, 'page': c['page'], 'auteur': c['auteur'], 'licence': c['licence'],
