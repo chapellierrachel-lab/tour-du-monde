@@ -197,7 +197,12 @@ def final():
     man = {}
     for v in villes():
         cle = choix.get(v['id'])
-        c = next((x for x in allc.get(v['id'], []) if x['cle'] == cle), None)
+        if isinstance(cle, dict):  # fichier Commons choisi à la main : {"fichier": "Nom.jpg"}
+            j = q_api(COMMONS, action='query', titles='File:' + cle['fichier'])
+            c = next((to_cand(pg, 'man') for pg in (j.get('query') or {}).get('pages') or []), None)
+            if c: c['thumb'] = c['thumb'] or c['raw']
+        else:
+            c = next((x for x in allc.get(v['id'], []) if x['cle'] == cle), None)
         if not c: print('SANS CHOIX', v['id']); continue
         fn = 'photos/%s.jpg' % v['id']; dest = os.path.join(ROOT, fn)
         if not (os.path.exists(dest) and prev.get(v['id'], {}).get('id') == c['id']):
@@ -206,7 +211,7 @@ def final():
             elif c['src'] == 'O':
                 u = c['raw']
             else:
-                u = c['thumb'].replace('/400px-', '/1600px-')
+                u = c['thumb'].replace('/400px-', '/1600px-') if '/400px-' in c['thumb'] else c['raw']
             img = Image.open(io.BytesIO(get(u).content)).convert('RGB'); img.thumbnail((1600, 1600))
             img.save(dest, quality=84, optimize=True, progressive=True)
             time.sleep(0.3)
