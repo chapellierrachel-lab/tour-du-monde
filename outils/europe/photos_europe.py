@@ -5,7 +5,7 @@ Lancement via outils/photos/commande.txt :
   europe candidats [E-001,E-002]  -> outils/europe/candidats.json + outils/europe/planches/E-xxx.jpg
   europe final                    -> photos/E-xxx.jpg + photos-europe.js (d'après outils/europe/choix.json)
 
-Sources : Unsplash (licence Unsplash, photos de voyage « carte postale ») puis Wikimedia Commons
+Sources : Openverse (photos Flickr sous licence libre ; Unsplash refuse les robots) puis Wikimedia Commons
 (Featured pictures > Quality images > recherche générale). Choix fait à la main sur les planches.
 """
 import json, os, re, sys, time, io, html
@@ -60,11 +60,27 @@ def unsplash(q):
     return res
 
 
+def openverse(q):
+    r = get('https://api.openverse.org/v1/images/', dict(q=q, page_size=40, aspect_ratio='wide', size='large', mature='false'),
+            headers={'Accept': 'application/json'})
+    res = []
+    for p in r.json().get('results', []):
+        w, h = p.get('width') or 0, p.get('height') or 0
+        if w and h and (min(w, h) < 1000 or not (1.2 <= w / h <= 2.1)): continue
+        if p.get('source') == 'wikimedia': continue
+        res.append({'src': 'O', 'id': p['id'], 'w': w, 'h': h, 'thumb': p.get('thumbnail') or p['url'], 'raw': p['url'],
+                    'page': p.get('foreign_landing_url') or '', 'auteur': p.get('creator') or 'Auteur non indiqué',
+                    'licence': ('CC ' + (p.get('license') or '').upper() + ' ' + (p.get('license_version') or '')).strip().replace('CC PDM', 'Domaine public').replace('CC CC0', 'CC0'),
+                    'licence_url': p.get('license_url') or '', 'desc': (p.get('title') or '')[:120]})
+        if len(res) >= NU: break
+    return res
+
+
 def strip(h):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', h or ''))).strip()
 
 
-def commons(q, extra, n=10):
+def commons(q, extra, n=25):
     j = get(COMMONS, dict(action='query', generator='search', gsrsearch=q + ' filetype:bitmap' + extra, gsrnamespace='6', gsrlimit=str(n),
                           prop='imageinfo', iiprop='url|size|mime|extmetadata', iiurlwidth='400',
                           iiextmetadatafilter='Artist|LicenseShortName|LicenseUrl', format='json', formatversion='2')).json()
@@ -73,7 +89,7 @@ def commons(q, extra, n=10):
         ii = (p.get('imageinfo') or [None])[0]
         if not ii or 'jpeg' not in ii.get('mime', '') or BAD.search(p['title']): continue
         w, h = ii.get('width') or 0, ii.get('height') or 0
-        if min(w, h) < 1200 or not (1.2 <= w / max(h, 1) <= 2.0): continue
+        if min(w, h) < 1000 or not (1.15 <= w / max(h, 1) <= 2.2): continue
         m = ii.get('extmetadata') or {}
         res.append({'src': 'C', 'id': p['title'][5:], 'w': w, 'h': h, 'thumb': ii.get('thumburl'), 'raw': ii.get('url'),
                     'page': ii.get('descriptionurl'),
@@ -112,8 +128,9 @@ def candidats(ids):
     for v in villes():
         if ids and v['id'] not in ids: continue
         cands = []
-        try: cands += unsplash(v['qu'])
-        except Exception as e: print('UNSPLASH ERREUR', v['id'], e, flush=True)
+        try: cands += openverse(v['qu'])
+        except Exception as e: print('OPENVERSE ERREUR', v['id'], e, flush=True)
+        time.sleep(1.5)
         seen = set()
         for extra in (' incategory:Featured_pictures_on_Wikimedia_Commons', ' incategory:Quality_images', ''):
             try:
@@ -123,10 +140,10 @@ def candidats(ids):
             except Exception as e: print('COMMONS ERREUR', v['id'], e, flush=True)
         nu = nc = 0
         for c in cands:
-            if c['src'] == 'U': nu += 1; c['cle'] = 'U%d' % nu
+            if c['src'] in 'UO': nu += 1; c['cle'] = '%s%d' % (c['src'], nu)
             else: nc += 1; c['cle'] = 'C%d' % nc
         allc[v['id']] = cands
-        print(v['id'], v['ville'], 'Unsplash', nu, 'Commons', nc, flush=True)
+        print(v['id'], v['ville'], 'Openverse', nu, 'Commons', nc, flush=True)
         planche(v, cands)
         json.dump(allc, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
@@ -146,13 +163,15 @@ def final():
         if not (os.path.exists(dest) and prev.get(v['id'], {}).get('id') == c['id']):
             if c['src'] == 'U':
                 u = c['raw'] + ('&' if '?' in c['raw'] else '?') + 'w=1600&q=85&fm=jpg'
+            elif c['src'] == 'O':
+                u = c['raw']
             else:
                 u = c['thumb'].replace('/400px-', '/1600px-')
             img = Image.open(io.BytesIO(get(u).content)).convert('RGB'); img.thumbnail((1600, 1600))
             img.save(dest, quality=84, optimize=True, progressive=True)
             time.sleep(0.3)
         man[v['id']] = {'id': c['id'], 'url': fn, 'page': c['page'], 'auteur': c['auteur'], 'licence': c['licence'],
-                        'licence_url': c['licence_url'], 'origine': 'Unsplash' if c['src'] == 'U' else 'Wikimedia Commons'}
+                        'licence_url': c['licence_url'], 'origine': {'U': 'Unsplash', 'O': 'Flickr (via Openverse)'}.get(c['src'], 'Wikimedia Commons')}
         print(v['id'], cle, flush=True)
     json.dump(man, open(fpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     js = '/* Photos du questionnaire Europe (%d). Généré par outils/europe/photos_europe.py */\nwindow.QE_PHOTOS = %s;\n' % (
